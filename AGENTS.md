@@ -4,7 +4,7 @@
 - ChatGPT: 설계·정본·기억/관계·계약·검토. Codex: 실제 코드 분석·구현·작은 이관·검증·로컬 커밋. 설계 문서가 코드 구현의 증거는 아니다.
 - 시작할 때 branch/HEAD/status/worktree/stash와 관련 파일을 확인한다. 기존 스태시 자동 적용·미커밋 덮어쓰기 금지.
 - 현재 기준: qa/chapter1-p1i-macos-input@673dd1a의 G0.5.19+분리된 제1장 모듈. docs/handoffs의 P1-I 등은 과거 제1장 작업 단계명이며 새 Core P1과 구분한다.
-- main 직접 수정/병합, 원격 push/PR 생성은 별도 사용자 지시 없이 하지 않는다. 작업 브랜치는 feature/core-modular-architecture.
+- main 직접 수정/병합, 원격 push/PR 생성은 별도 사용자 지시 없이 하지 않는다. 목적별 작업 브랜치를 사용하며 현재 작업은 docs/CODEX_HANDOFF.md의 최신 안내를 확인한다.
 - 이번 허용 범위 P0와 제한적 P1. 세계 저장 v23·RPC 계약·기존 게임 루프를 일괄 교체하지 않는다. 큰 변경은 영향·이관·복구 계획부터 문서화한다.
 - Core는 콘텐츠 이름/ID를 참조하지 않는다. Godot Node/Scene/Signal/Resource/ENet을 재사용한다. 불필요한 ECS·Manager·Autoload 추가 금지.
 - 기존 investigation.gd(사망/유품)와 story/chapter1_*(고정 제1장)를 덮어쓰지 않는다.

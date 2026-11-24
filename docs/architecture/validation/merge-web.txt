@@ -1,0 +1,19 @@
+
+> test
+> node --test
+
+✔ crafting consumes actual ore and writes a daily journal (1.096042ms)
+✔ offline crafting stops when resources run out (0.094792ms)
+✔ natural lifetime is 480 real days and death only happens once (0.200167ms)
+✔ new life does not inherit skill and living duplicates are forbidden (0.146458ms)
+✔ invalid movement and invalid policies cannot alter state (0.101458ms)
+✔ a long absence reaches the end of life and stops there (0.08775ms)
+✔ basic offline training never reduces advanced skill (0.0705ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.190875

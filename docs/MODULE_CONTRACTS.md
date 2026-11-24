@@ -56,3 +56,6 @@ chapter1_interaction_adapter.candidate(world, actor)는 조회 전용 {target_id
 
 ## P1-C 저장 시도 상태 (구현)
 SaveCheckpoint.attempt(world,path,role,writer)는 single/server에서 기존 writer(world,path)의 bool 결과를 반환하고 경로별 pending을 갱신한다. client/빈 월드/빈 경로는 writer 호출 전 거부한다. pending(path)는 마지막 실패 상태이며 일반 dirty flag/영구 이벤트가 아니다. main은 실행 월드의 모든 기존 저장 호출을 이 경계로 통일한다. 싱글 재시도는 현재 상태만 checkpoint하며 도메인 행동을 반복하지 않는다. 상세 및 멀티 안내 제한: handoffs/core-save-status.md.
+
+## 현재 ENet 송신 경계
+서버 시작 시 SceneMultiplayer.server_relay=false. 플레이어 목록은 world snapshot, 전송 연결은 client↔server로 구분한다. 서버 응답은 등록 peer/실제 ENet CONNECTED/활성/채널 할당을 확인한다. 저장/RPC 인자 변경 없음. 상세: handoffs/enet-disconnect-fix.md.

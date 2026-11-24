@@ -1,3 +1,5 @@
+> 최신 작업 (2026-11-24): **동시 종료 ENet 송신 오류 수정·재현 검증 완료**. 브랜치 `codex/save-status-network-qa`. [원인·최소 수정·회귀 결과](handoffs/enet-disconnect-fix.md) 참조. 동시/미저장/순차 종료4회 및 각각 재접속, 전체1072 검사·기존 ENet 통과. 로컬 커밋, main0647798 유지.
+
 > 최신 작업 (2026-11-24): **main 병합0647798 및 저장 상태 네트워크/렌더 QA**. 후속 브랜치 `codex/save-status-network-qa`. [병합·검증·발견한 종료 경쟁 조건](handoffs/save-status-network-qa.md) 참조. 순차 종료 QA PASS, 동시 종료 ENet 송신 오류는 미해결.
 
 > 최신 작업 (2026-11-24): **미저장 상태·저장 재시도 구현**. [결과와 한계](handoffs/core-save-status.md) 참조. 전체1072 검사 및 정상 ENet 재접속 통과. 실제 UI 배치와 멀티 실패 안내 주입 검증은 후속. 로컬 커밋, 원격 b545155 유지.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "simultaneous": true,
+  "disconnect_pending": false,
+  "checks": [
+    "two peers notified; durable primary unchanged",
+    "late joiner notified of pending save",
+    "autosave recovery delivered to all peers; evidence preserved once in v23",
+    "same identity reconnect succeeds with evidence and clean session"
+  ]
+}

@@ -18,9 +18,13 @@ var who := "a"
 var sent := false
 var ready := false
 var verified := false
+var exit_on_failure := false
+var reconnect := false
 var started := 0
 func _initialize() -> void: call_deferred("start")
 func start() -> void:
+	exit_on_failure = "--exit-on-failure" in OS.get_cmdline_user_args()
+	reconnect = "--reconnect" in OS.get_cmdline_user_args()
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--fixture="):
 			var w := World.fresh()
@@ -56,8 +60,26 @@ func _process(_delta: float) -> bool:
 		return false
 	if game.mode != "client": return false
 	if not ready:
+		var peers: PackedInt32Array = game.multiplayer.get_peers()
+		if peers.size() != 1 or not peers.has(1):
+			push_error("Client must use server-only transport topology")
+			quit(1)
+			return false
 		ready = true
 		print("SAVE_CLIENT_READY")
+	if reconnect:
+		var records: Dictionary = game.world.people[game.me].get("story", {}).get("evidence", {})
+		if records.size() == 1 and game.dialogue_session_token.is_empty() and not game.failed_notice:
+			print("PASS: reconnect after concurrent disconnect retains evidence and resets session")
+			quit(0)
+		else:
+			push_error("Reconnect state mismatch")
+			quit(1)
+		return false
+	if exit_on_failure and game.failed_notice and FileAccess.file_exists(control + ".exit-" + who):
+		print("PASS: disconnect while save pending ", who)
+		quit(0)
+		return false
 	if who == "a" and not sent and FileAccess.file_exists(control):
 		sent = true
 		game.command.rpc_id(1,"chapter1_inspect","last_promise")

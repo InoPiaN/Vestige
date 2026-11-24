@@ -165,6 +165,9 @@ func start_server() -> void:
 		push_error("서버 저장을 복원할 수 없습니다: "+save_path)
 		get_tree().quit(1)
 		return
+	# All gameplay RPCs are client <-> server. Do not relay peer lifecycle packets
+	# to other clients whose ENet channels may already be closed in the same poll.
+	multiplayer.server_relay=false
 	multiplayer.multiplayer_peer=net
 	multiplayer.peer_disconnected.connect(disconnected)
 	print("Vestige server ready · UDP 27180 · ",ProjectSettings.globalize_path(save_path))
@@ -259,7 +262,11 @@ func register_player(token: String, display_name: String, look_json: String="{}"
 		remote_message.rpc_id(peer,"서버에 미저장 내용이 있습니다. 자동 저장으로 재시도 중입니다.")
 
 func can_send_to_peer(peer: int) -> bool:
-	return mode=="server" and peers.has(peer) and multiplayer.multiplayer_peer!=null and peer in multiplayer.get_peers()
+	if mode!="server" or not peers.has(peer) or peer not in multiplayer.get_peers(): return false
+	var transport := multiplayer.multiplayer_peer as ENetMultiplayerPeer
+	if transport == null or transport.get_connection_status() != MultiplayerPeer.CONNECTION_CONNECTED: return false
+	var link := transport.get_peer(peer)
+	return link != null and link.is_active() and link.get_state() == ENetPacketPeer.STATE_CONNECTED and link.get_channels() > 0
 
 func send_snapshot(peer: int) -> void:
 	if not can_send_to_peer(peer): return

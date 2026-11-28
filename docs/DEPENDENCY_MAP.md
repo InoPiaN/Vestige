@@ -36,3 +36,6 @@ main → story/chapter1_interaction_adapter → 기존 chapter1_bridge/investiga
 
 ## 독립 지속성 실험
 core/module_store → core/module_runtime → core/game_module. 테스트 프로브가 observation_module을 등록한다. main/world/store는 ModuleStore를 참조하지 않으며 기존 콘텐츠 역참조를 추가하지 않았다.
+
+## 통합 envelope 구성 계층
+persistence/world_module_bundle → world_store + core/module_runtime + core/module_store(read). main에서는 참조하지 않는다. Core → world/content 역참조는 없다. 테스트가 v23 source와 등록된 실험 모듈을 제공한다.

@@ -7,3 +7,10 @@
 - 기존 WorldStore는 제1장 등 콘텐츠 validator에 의존하므로 Core에서 preload하지 않는다. 실험 저장소는 최소 I/O만 담당하고 모듈별 검증을 Runtime에 위임한다.
 - 실제 테스트 서버를 중지하고 새 프로세스로 재시작해 상태/영수증 복원, 같은 이벤트의 중복 거절, 새 이벤트 저장을 검사한다. 이는 실제 게임 서버의 월드+Core 원자적 저장 성공을 의미하지 않는다.
 - 실제 게임 도입 전 선택: 월드와 모듈을 하나의 버전 관리 envelope에 저장하는 방식 우선 검토. 별도 sidecar 동시 저장은 crash 시 세계/모듈 불일치가 있으므로 도입하지 않는다. 기존 v23 읽기/명시적 이관/롤백 원본 보존 정책이 선행 조건이다.
+
+## 2026-11-28: 통합 envelope 이관 실험
+실험 형식은 {format:"vestige.world_modules", envelope_version:1, world:<v23>, modules:<Runtime format1>}로 고정한다. 이는 기존 world.version을24로 올리는 변경이 아니다. 구앱은 이 파일을 직접 열지 않는다.
+composition 계층의 persistence/world_module_bundle이 기존 WorldStore.valid와 Runtime.accepts_snapshot을 결합한다. Core는 WorldStore나 콘텐츠를 참조하지 않는다.
+이관은 원본 v23을 읽고 **새 디렉터리를 독점 생성**한 뒤 그 안에 bundle.json을 쓴다. 이미 존재하는 목적지/손상 원본/미래 버전은 거부한다. 원본 경로에 쓰거나 자동으로 .bak을 복원하지 않는다. 실패한 새 디렉터리가 남을 수 있으며 자동 삭제/덮어쓰기하지 않는다.
+적용 시 세계와 모듈을 먼저 전체 검증하고 비활성 Runtime에 복원한 뒤 새 world Dictionary를 반환한다. 호출자가 성공한 경우에만 기존 world를 교체한다. 실험 파일만 검증하며 main의 자동 저장/불러오기 경로에는 아직 연결하지 않는다.
+현재 v1~22 직접 이관은 범위 밖이며 별도 검증이 필요하다. 롤백은 보존된 v23 원본으로 구앱을 시작하는 방식이다. 새 형식에서 쌓인 진행을 v23으로 역변환하는 기능은 없다. 모듈 비활성화는 상태를 보존하며 미등록 모듈을 조용히 버리지 않는다.

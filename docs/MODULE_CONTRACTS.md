@@ -62,3 +62,6 @@ SaveCheckpoint.attempt(world,path,role,writer)는 single/server에서 기존 wri
 
 ## 독립 모듈 파일 저장 (실험 구현)
 Runtime.accepts_snapshot(data)는 비변이 검증, can_checkpoint()는 신뢰된 single/server 역할과 재진입 여부를 확인한다. ModuleStore.save(runtime,path)는 기존 파일의 호환성과 새 snapshot을 검증하고 staging 후 교체한다. ModuleStore.restore(runtime,path)는 모듈 등록 후 비활성 Runtime에만 복원한다. 누락/손상/미래 파일은 거부하며 원본을 보존한다. 활성 설정은 자동 복원하지 않는다. production v23 sidecar로 사용하지 않는다. 상세: handoffs/core-module-persistence.md.
+
+## 월드+모듈 envelope (구성 계층 실험)
+WorldModuleBundle은 기존 v23 validator와 Runtime validator를 주입 없이 구성 계층에서 결합한다. 새 디렉터리로만 export하며 기존 경로에 쓰지 않는다. 전체 검증/비활성 Runtime 복원 성공 후에만 반환 world를 채택한다. 활성 모듈/누락·미등록·미래 모듈은 거부한다. production 자동 저장에는 미연결. 상세: handoffs/world-module-bundle.md.

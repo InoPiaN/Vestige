@@ -41,3 +41,6 @@
 
 ## 독립 모듈 지속성 — 검증 완료 (2026-11-28 마무리)
 ModuleStore와 Runtime 검증 계약, 모듈 전용 ENet 서버 종료·재시작을 검증했다(전체1086 검사). 실제 게임 world+modules 통합은 미구현. [결과와 다음 단계](handoffs/core-module-persistence.md), [이관 경계](CORE_PERSISTENCE_PLAN.md) 참조.
+
+## 통합 envelope 복사 이관 — 검증 완료 (2026-11-28)
+기존 v23 원본/백업을 보존하며 새로운 디렉터리로 world+modules를 묶는 실험과20개 검사를 추가했다. 전체1106 검사 통과. [상세](handoffs/world-module-bundle.md). 다음은 통합 파일의 backup/복구 계약이며 production 연결은 아직 미착수다.

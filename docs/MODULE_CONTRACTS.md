@@ -65,3 +65,9 @@ Runtime.accepts_snapshot(data)는 비변이 검증, can_checkpoint()는 신뢰�
 
 ## 월드+모듈 envelope (구성 계층 실험)
 WorldModuleBundle은 기존 v23 validator와 Runtime validator를 주입 없이 구성 계층에서 결합한다. 새 디렉터리로만 export하며 기존 경로에 쓰지 않는다. 전체 검증/비활성 Runtime 복원 성공 후에만 반환 world를 채택한다. 활성 모듈/누락·미등록·미래 모듈은 거부한다. production 자동 저장에는 미연결. 상세: handoffs/world-module-bundle.md.
+
+## ACT I 결합 계약 — 2026-11-28
+상태: IN_PROGRESS. 현재 chapter1 상태 소유권은 유지한다. 별도 후보 main_story_contract/director는 개인 상태 검증·조건부 이벤트·중복 방지·공개 snapshot 재사용 후보이며 현재 브랜치에 없다. 두 story 저장 영역의 관계를 확정하기 전 자동 병합/동시 기록을 하지 않는다.
+후속 어댑터는 신뢰된 실행 역할과 actor/life/room/거리/세션을 검사하고, 임의 클라이언트 이벤트 ID를 받지 않아야 한다. 이벤트 성공과 영구 저장 성공은 구분한다. 모듈 비활성 시 상호작용과 대화도 접근을 거부해야 하며 기존 저장 데이터를 삭제하지 않는다. 실제 활성/비활성·저장 통합 검증은 후속이다.
+새 NPC/증거/장소 이름은 Content에 두고 Core에 넣지 않는다. 정적 리터럴 경계는 `scripts/verify_core_boundaries.py`로 검사한다. 이것은 런타임 권한/동적 참조/데이터 무결성 검사 대체가 아니다.
+아트는 Presentation의 논리 키 매핑으로 연결한다. 서버 상태/저장에 Texture 인스턴스나 파일 경로를 저장하지 않는 방향이며 manifest/로더는 아직 제안이다. [아트 파이프라인](ASSET_PIPELINE.md) 참조.

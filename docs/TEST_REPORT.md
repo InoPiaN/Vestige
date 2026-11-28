@@ -1,0 +1,27 @@
+# ACT I Baseline Test Report
+2026-11-28 · codex/act1-integration-baseline (게임 코드 기준39fc3e5). Godot4.5.1. 실제 사용자 저장을 테스트에 사용하지 않았다.
+
+| 대상 | 실행/결과 | 증거 |
+|---|---|---|
+| 현재 Godot 규칙·회귀 | verify_rules.py, 1106 PASS, failures=[] | architecture/validation/act1-baseline/current-rules.txt |
+| 별도 길표식9235e4a 격리 archive | verify_rules.py, 기존1072 PASS, failures=[] + 신규 스토리4 suite PASS | waymarker-rules.txt 및 test_main_story_*.txt |
+| Core 정적 의존 경계 | Core4 파일, 리터럴 참조2개, 오류0 | core-boundaries.json |
+| 경계 검사기 단위 검사 | 5 tests OK | boundary-tests.txt |
+
+길표식 신규4 suite는 성공 문구가 `: PASS`이고 runner는 `PASS:`만 세므로 요약의 passed=0은 미실행이 아니다. contract/director/act1_foundation/waymarker 각각 종료0과 원본 PASS를 확인했다. 정확한 assertion 수는 합산하지 않았다. 후보에는 현재의 후속 Core 검사가 없으므로 1106과1072의 차이를 회귀 실패로 해석하지 않는다. 격리 archive 검사로 실제 사용자 root/worktree를 바꾸지 않았다.
+
+## 재현
+현재 worktree에서:
+```sh
+GODOT_BIN=/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot python3 scripts/verify_rules.py
+python3 scripts/verify_core_boundaries.py
+python3 -m unittest discover -s scripts/tests -p 'test_core_boundaries.py'
+```
+후보 검사는 origin/feature/main-story-waymarker-interaction-v1@9235e4a의 archive를 임시 디렉터리에 풀고 같은 Godot runner로 실행했다. 로그의 임시 경로는 재현 시 달라진다.
+
+## 범위와 미실행
+- 이번 변경은 문서와 Python 검사 도구다. 기존 GDScript/씬/RPC/저장/런타임 자산은 변경하지 않았다.
+- 정적 검사는 desktop/core 바로 아래 GDScript의 리터럴 res:// 및 상대 .gd load/preload 경로를 검사한다. GDScript parser가 아니며 동적 경로/Callable/런타임 공유 상태는 판정하지 않는다.
+- 실제 GUI 조작, 신규 길표식 전체 ENet 플레이, ACT I 완주, 세라 아트 반입/렌더, 새 Mac/Windows 빌드는 이번에 실행하지 않았다. 미실행은 실패와 구분한다.
+- 이전 ENet/렌더/독립 프로브 재시작 결과는 각 기존 handoff의 증거이며 이번 재실행 결과로 합산하지 않는다.
+- 정본 연결 미확정과 아트 원본 부재는 콘텐츠 통합 BLOCKED 사유다. 자동 검사 성공이 해당 승인을 대신하지 않는다.

@@ -109,25 +109,37 @@ func snapshot() -> Dictionary:
 		modules[id] = {"state_version":_versions[id], "state":state_for(id), "processed_event_ids":_receipts[id].duplicate()}
 	return {"format_version":1, "modules":modules}
 
-func restore(data: Dictionary) -> bool:
-	if _busy or not _active.is_empty() or not json_value(data): return false
-	if data.get("format_version") != 1 or not data.get("modules") is Dictionary: return false
-	if data.modules.size() != _modules.size(): return false
+func can_checkpoint() -> bool:
+	return not _busy and _role in ["single", "server"]
+
+func accepts_snapshot(data: Dictionary) -> bool:
+	return not _validated_snapshot(data).is_empty()
+
+func _validated_snapshot(data: Dictionary) -> Dictionary:
+	if not json_value(data): return {}
+	if data.get("format_version") != 1 or not data.get("modules") is Dictionary: return {}
+	if data.modules.size() != _modules.size(): return {}
 	var states := {}
 	var receipts := {}
 	for id in _order:
 		var entry: Variant = data.modules.get(id)
-		if not entry is Dictionary or entry.get("state_version") != _versions[id]: return false
-		if not entry.get("state") is Dictionary or not _modules[id].valid_state(entry.state.duplicate(true)): return false
-		if not entry.get("processed_event_ids") is Array or entry.processed_event_ids.size() > MAX_RECEIPTS: return false
+		if not entry is Dictionary or entry.get("state_version") != _versions[id]: return {}
+		if not entry.get("state") is Dictionary or not _modules[id].valid_state(entry.state.duplicate(true)): return {}
+		if not entry.get("processed_event_ids") is Array or entry.processed_event_ids.size() > MAX_RECEIPTS: return {}
 		var seen := {}
 		for receipt in entry.processed_event_ids:
-			if not receipt is String or receipt.is_empty() or seen.has(receipt): return false
+			if not receipt is String or receipt.is_empty() or seen.has(receipt): return {}
 			seen[receipt] = true
 		states[id] = entry.state.duplicate(true)
 		receipts[id] = entry.processed_event_ids.duplicate()
-	_states = states
-	_receipts = receipts
+	return {"states":states, "receipts":receipts}
+
+func restore(data: Dictionary) -> bool:
+	if _busy or not _active.is_empty(): return false
+	var validated := _validated_snapshot(data)
+	if validated.is_empty(): return false
+	_states = validated.states
+	_receipts = validated.receipts
 	return true
 
 func shutdown() -> void:

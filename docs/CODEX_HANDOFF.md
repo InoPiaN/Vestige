@@ -1,3 +1,5 @@
+> 최신 작업 (2026-11-28): **Core 독립 모듈 저장·실제 프로브 서버 재시작 검증 마무리**. 브랜치 `codex/core-module-persistence`. [구현·검증·통합 전 제한](handoffs/core-module-persistence.md) 참조. 전체1086 검사 및 프로브 재시작 PASS. 실제 게임 v23과의 통합 저장은 미구현. 로컬 커밋만 수행.
+
 > 최신 작업 (2026-11-24): **동시 종료 ENet 송신 오류 수정·재현 검증 완료**. 브랜치 `codex/save-status-network-qa`. [원인·최소 수정·회귀 결과](handoffs/enet-disconnect-fix.md) 참조. 동시/미저장/순차 종료4회 및 각각 재접속, 전체1072 검사·기존 ENet 통과. 로컬 커밋, main0647798 유지.
 
 > 최신 작업 (2026-11-24): **main 병합0647798 및 저장 상태 네트워크/렌더 QA**. 후속 브랜치 `codex/save-status-network-qa`. [병합·검증·발견한 종료 경쟁 조건](handoffs/save-status-network-qa.md) 참조. 순차 종료 QA PASS, 동시 종료 ENet 송신 오류는 미해결.

@@ -38,3 +38,6 @@
 
 ## ENet 종료 안정화 — 재현 범위 검증 완료 (2026-11-24)
 동시 종료 오류를 수정 전 재현했고, 사용하지 않는 서버 중계 비활성화·실제 연결 상태 검사로 보강했다. 수정 후 동시/미저장/순차 종료와 재접속4개 시나리오 통과. [상세 및 한계](handoffs/enet-disconnect-fix.md). 다음은 모듈 저장·서버 재시작 지속성 계약이다.
+
+## 독립 모듈 지속성 — 검증 완료 (2026-11-28 마무리)
+ModuleStore와 Runtime 검증 계약, 모듈 전용 ENet 서버 종료·재시작을 검증했다(전체1086 검사). 실제 게임 world+modules 통합은 미구현. [결과와 다음 단계](handoffs/core-module-persistence.md), [이관 경계](CORE_PERSISTENCE_PLAN.md) 참조.

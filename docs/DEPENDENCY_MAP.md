@@ -33,3 +33,6 @@ main/world/store/기존 콘텐츠 → 새 core 참조는 **추가하지 않는�
 
 ## P1-B 추가 의존
 main → story/chapter1_interaction_adapter → 기존 chapter1_bridge/investigation. Core에는 콘텐츠 참조를 추가하지 않았다. 저장/규칙 소유권은 기존 world.people[actor].story와 Investigation에 유지한다. 어댑터가 Core 이벤트를 발행하거나 별도 증거 상태를 소유하지 않는다.
+
+## 독립 지속성 실험
+core/module_store → core/module_runtime → core/game_module. 테스트 프로브가 observation_module을 등록한다. main/world/store는 ModuleStore를 참조하지 않으며 기존 콘텐츠 역참조를 추가하지 않았다.

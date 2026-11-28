@@ -59,3 +59,6 @@ SaveCheckpoint.attempt(world,path,role,writer)는 single/server에서 기존 wri
 
 ## 현재 ENet 송신 경계
 서버 시작 시 SceneMultiplayer.server_relay=false. 플레이어 목록은 world snapshot, 전송 연결은 client↔server로 구분한다. 서버 응답은 등록 peer/실제 ENet CONNECTED/활성/채널 할당을 확인한다. 저장/RPC 인자 변경 없음. 상세: handoffs/enet-disconnect-fix.md.
+
+## 독립 모듈 파일 저장 (실험 구현)
+Runtime.accepts_snapshot(data)는 비변이 검증, can_checkpoint()는 신뢰된 single/server 역할과 재진입 여부를 확인한다. ModuleStore.save(runtime,path)는 기존 파일의 호환성과 새 snapshot을 검증하고 staging 후 교체한다. ModuleStore.restore(runtime,path)는 모듈 등록 후 비활성 Runtime에만 복원한다. 누락/손상/미래 파일은 거부하며 원본을 보존한다. 활성 설정은 자동 복원하지 않는다. production v23 sidecar로 사용하지 않는다. 상세: handoffs/core-module-persistence.md.

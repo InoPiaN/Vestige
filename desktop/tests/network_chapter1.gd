@@ -32,7 +32,7 @@ func start() -> void:
 			w.wolf.respawn = 999999.0
 			var p: Dictionary = w.people[A]
 			p.room = "village"
-			for clue in ["chapel_traces","device_log"]:
+			for clue in ["chapel_traces","device_log","kael_token","device_key"]:
 				p.x = Clues.EVIDENCE[clue].x
 				p.y = Clues.EVIDENCE[clue].y
 				if not Bridge.inspect(w,A,clue).contains("증거 기록"):
@@ -98,7 +98,7 @@ func primary_steps(p: Dictionary) -> bool:
 		if not check(p.story.chapter1.evidence_links.has("E05") and p.story.chapter1.evidence_links.has("E07"),"authorized player received own E05/E07"):
 			return false
 		game.chapter1_board_pending_request=1
-		game.chapter1_reconstruct.rpc_id(1,"E05","E07",1)
+		game.chapter1_reconstruct.rpc_id(1,"E05","E07",1,p.life)
 		next_stage()
 	elif stage==1 and game.chapter1_board_pending_request==0 and p.story.chapter1.inferences.has("I03"):
 		if not check(p.story.chapter1.inferences.has("I03"),"server accepted only owned I03"):
@@ -131,7 +131,46 @@ func primary_steps(p: Dictionary) -> bool:
 	elif stage==6 and p.story.iren_missing_rumor:
 		if not check(p.story.visits.sera and p.story.chapter1.inferences.has("I03"),"Sera source-scoped rumor and inference persisted"):
 			return false
-		# Deliberately disconnect with an open server dialogue session: it must not survive reconnect.
+		game.chapter1_dialogue_end.rpc_id(1,game.dialogue_session_token)
+		game.dialogue_session_token = ""
+		next_stage()
+	elif stage==7:
+		var delta: Vector2 = Vector2(NPC.NPCS.kael.x,NPC.NPCS.kael.y)-Vector2(p.x,p.y)
+		if delta.length()>0.65: game.movement.rpc_id(1,delta.normalized())
+		else:
+			game.movement.rpc_id(1,Vector2.ZERO)
+			next_stage()
+	elif stage==8 and Time.get_ticks_msec()-stage_time>300:
+		game.chapter1_dialogue_open.rpc_id(1,p.life)
+		next_stage()
+	elif stage==9 and game.dialogue_npc=="kael" and not game.dialogue_session_token.is_empty():
+		game.chapter1_dialogue_choose.rpc_id(1,game.dialogue_session_token,"kael_token","old-life")
+		next_stage()
+	elif stage==10 and Time.get_ticks_msec()-stage_time>300:
+		if not check(not p.story.evidence.has("kael_statement"),"old-life dialogue cannot create E08"): return false
+		game.chapter1_dialogue_choose.rpc_id(1,game.dialogue_session_token,"kael_token",p.life)
+		next_stage()
+	elif stage==11 and p.story.evidence.has("kael_statement"):
+		if not check(p.story.chapter1.evidence_links.has("E08"),"authenticated Kael session records E08"): return false
+		pending_id = p.events.size()
+		game.chapter1_dialogue_choose.rpc_id(1,game.dialogue_session_token,"kael_token",p.life)
+		next_stage()
+	elif stage==12 and Time.get_ticks_msec()-stage_time>300:
+		if not check(p.events.size()==pending_id,"repeated statement has no duplicate event"): return false
+		game.chapter1_board_pending_request = 2
+		game.chapter1_reconstruct.rpc_id(1,"E06","E08",2,"old-life")
+		next_stage()
+	elif stage==13 and game.chapter1_board_pending_request==0:
+		if not check(not p.story.chapter1.inferences.has("I04"),"old-life combination rejected"): return false
+		game.chapter1_board_pending_request = 3
+		game.chapter1_reconstruct.rpc_id(1,"E06","E08",3,p.life)
+		next_stage()
+	elif stage==14 and p.story.chapter1.inferences.has("I04") and Time.get_ticks_msec()-stage_time>150:
+		game.chapter1_board_pending_request = 4
+		game.chapter1_reconstruct.rpc_id(1,"E07","E13",4,p.life)
+		next_stage()
+	elif stage==15 and p.story.chapter1.inferences.has("I07"):
+		if not check(p.story.chapter1.inferences.has("I03") and p.story.chapter1.inferences.has("I04"),"all three existing combinations recorded"): return false
 		print("PASS: ENet Chapter I primary evidence reconstruction, server-only NPC session, forged token rejection")
 		quit(0)
 	return false
@@ -141,7 +180,7 @@ func observer_steps(p: Dictionary) -> bool:
 		if not check(p.get("story",{}).get("chapter1",{}).get("evidence_links",{}).is_empty(),"observer starts without source evidence"):
 			return false
 		game.chapter1_board_pending_request=1
-		game.chapter1_reconstruct.rpc_id(1,"E05","E07",1)
+		game.chapter1_reconstruct.rpc_id(1,"E05","E07",1,p.life)
 		next_stage()
 	elif stage==1 and game.chapter1_board_pending_request==0:
 		if not check(p.get("story",{}).get("chapter1",{}).get("inferences",{}).is_empty(),"observer cannot borrow E05/E07 logical IDs"):
@@ -181,6 +220,7 @@ func reconnect_steps(p: Dictionary) -> bool:
 			return false
 		if not check(game.dialogue_session_token.is_empty() and game.dialogue_npc.is_empty(),"new connection has no inherited NPC dialogue UI"):
 			return false
+		if not check(p.story.evidence.has("kael_statement") and p.story.chapter1.inferences.has("I04") and p.story.chapter1.inferences.has("I07"),"reconnect retains E08 and all existing combinations"): return false
 		game.chapter1_dialogue_choose.rpc_id(1,"stale-session-token","rumor",p.life)
 		next_stage()
 	elif stage==1 and Time.get_ticks_msec()-stage_time>400:

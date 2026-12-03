@@ -1,0 +1,13 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: unregistered status
+PASS: life mismatch status
+PASS: distance status
+PASS: region status
+PASS: wolf prerequisite status
+PASS: inactive generic message has no internal IDs
+PASS: success status
+PASS: duplicate status
+PASS: disabled overlapping content does not block normal forge
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)

@@ -1,0 +1,24 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: unowned evidence cannot infer
+PASS: old life inference rejected
+PASS: other actor life cannot infer
+PASS: disabled inference rejects without mutation
+PASS: disabled inference removes Sera review choices
+PASS: reactivated inference restores Sera choices
+PASS: previous Sera choice cannot bypass disabled module
+PASS: registered Sera review uses existing verification
+PASS: repeated Sera review preserves state
+PASS: I03 exact board parity
+PASS: I03 reverse duplicate no-op
+PASS: I04 exact board parity
+PASS: I04 reverse duplicate no-op
+PASS: I07 exact board parity
+PASS: I07 reverse duplicate no-op
+PASS: ending and identity remain locked
+PASS: unimplemented inference not unlocked
+PASS: inferences save v23
+PASS: three inferred relations restore
+PASS: delayed peer request cannot mutate successor
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)

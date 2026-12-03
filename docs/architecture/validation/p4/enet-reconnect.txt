@@ -1,0 +1,9 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: ENet Chapter I other player's story redacted
+PASS: ENet Chapter I reconnect retains owned evidence
+PASS: ENet Chapter I reconnect retains inference and attributed rumor
+PASS: ENet Chapter I new connection has no inherited NPC dialogue UI
+PASS: ENet Chapter I reconnect retains E08 and all existing combinations
+PASS: ENet Chapter I stale choice does not invalidate reconstructed story
+PASS: ENet Chapter I reconnect persistent story and no inherited client dialogue session

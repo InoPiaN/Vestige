@@ -1,0 +1,37 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: kael_token wolf parity
+PASS: kael_token exact success parity
+PASS: kael_token provenance retained
+PASS: kael_token fact inference retained
+PASS: kael_token other player isolated
+PASS: kael_token duplicate no-op
+PASS: kael_token disabled preserves state
+PASS: kael_token notebook retained
+PASS: kael_token reactivation deduplicates
+PASS: kael_token v23 save
+PASS: kael_token v23 restore
+PASS: device_log wolf parity
+PASS: device_log exact success parity
+PASS: device_log provenance retained
+PASS: device_log fact inference retained
+PASS: device_log other player isolated
+PASS: device_log duplicate no-op
+PASS: device_log disabled preserves state
+PASS: device_log notebook retained
+PASS: device_log reactivation deduplicates
+PASS: device_log v23 save
+PASS: device_log v23 restore
+PASS: device_key wolf parity
+PASS: device_key exact success parity
+PASS: device_key provenance retained
+PASS: device_key fact inference retained
+PASS: device_key other player isolated
+PASS: device_key duplicate no-op
+PASS: device_key disabled preserves state
+PASS: device_key notebook retained
+PASS: device_key reactivation deduplicates
+PASS: device_key v23 save
+PASS: device_key v23 restore
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)

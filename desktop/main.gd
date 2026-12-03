@@ -477,9 +477,11 @@ func finish_chapter1_dialogue() -> void:
 
 ## Pure peer/request gate is separated from the network wrapper so rejections can be tested.
 ## Only the authoritative server calls this; caller passes a server-owned peer ID.
-func evaluate_chapter1_reconstruct_request(peer: int, first: String, second: String, request_id: int, now: int) -> Dictionary:
+func evaluate_chapter1_reconstruct_request(peer: int, first: String, second: String, request_id: int, now: int, request_life: String="") -> Dictionary:
 	if mode!="server" or not peers.has(peer):
 		return {"accepted":false,"text":"등록되지 않은 조사자입니다."}
+	if not request_life.is_empty() and not inspection_request_allowed(peer,request_life):
+		return {"accepted":false,"text":"생애가 변경되어 검토 요청을 취소했습니다."}
 	if request_id<=0 or request_id<=int(chapter1_reconstruct_seen.get(peer,0)):
 		return {"accepted":false,"text":"중복되거나 오래된 요청입니다."}
 	chapter1_reconstruct_seen[peer]=request_id
@@ -488,15 +490,18 @@ func evaluate_chapter1_reconstruct_request(peer: int, first: String, second: Str
 	chapter1_reconstruct_recent[peer]=now
 	if first.length()>8 or second.length()>8:
 		return {"accepted":false,"text":"잘못된 증거 식별자입니다."}
-	return Chapter1.reconstruct(world,String(peers[peer]),first,second)
+	return reconstruct_registered(String(peers[peer]),first,second,request_life)
 
 ## The client sends only logical evidence IDs; server resolves peer ownership and replies to every valid request.
 @rpc("any_peer","call_remote","reliable")
-func chapter1_reconstruct(first: String, second: String, request_id: int) -> void:
+func chapter1_reconstruct(first: String, second: String, request_id: int, request_life: String="") -> void:
 	if mode!="server": return
 	var peer: int=multiplayer.get_remote_sender_id()
 	if not peers.has(peer) or request_id<=0: return
-	var result: Dictionary=evaluate_chapter1_reconstruct_request(peer,first,second,request_id,Time.get_ticks_msec())
+	if not inspection_request_allowed(peer,request_life):
+		if can_send_to_peer(peer): chapter1_reconstruct_reply.rpc_id(peer,request_id,{"accepted":false,"text":"생애가 변경되었거나 유효하지 않은 검토 요청입니다."})
+		return
+	var result: Dictionary=evaluate_chapter1_reconstruct_request(peer,first,second,request_id,Time.get_ticks_msec(),request_life)
 	if can_send_to_peer(peer): chapter1_reconstruct_reply.rpc_id(peer,request_id,result)
 	if result.get("accepted",false):
 		checkpoint_current()
@@ -510,6 +515,11 @@ func chapter1_reconstruct_reply(request_id: int, result: Dictionary) -> void:
 	if chapter1_board!=null:
 		chapter1_board.set_feedback(String(result.get("text","응답이 없습니다.")))
 
+func reconstruct_registered(actor: String, first: String, second: String, request_life: String="") -> Dictionary:
+	if not ensure_inspection_content(): return {"accepted":false,"text":"현재 이 기록을 검토할 수 없습니다."}
+	var life: String = request_life if not request_life.is_empty() else String(world.get("people",{}).get(actor,{}).get("life",""))
+	return inspection_adapters["chapter1.inferences"].combine(world,actor,life,first,second)
+
 func submit_chapter1_combination(first: String, second: String) -> void:
 	if chapter1_board==null or not chapter1_board.visible: return
 	if first==second or first.is_empty() or second.is_empty(): return
@@ -518,9 +528,9 @@ func submit_chapter1_combination(first: String, second: String) -> void:
 		chapter1_board_request_serial+=1
 		chapter1_board_pending_request=chapter1_board_request_serial
 		chapter1_board.set_feedback("서버에서 증거 출처를 확인하고 있습니다.")
-		chapter1_reconstruct.rpc_id(1,first,second,chapter1_board_pending_request)
+		chapter1_reconstruct.rpc_id(1,first,second,chapter1_board_pending_request,String(world.people[me].life))
 	elif mode=="single":
-		var result: Dictionary=Chapter1.reconstruct(world,me,first,second)
+		var result: Dictionary=reconstruct_registered(me,first,second,String(world.people[me].life))
 		chapter1_board.set_feedback(String(result.get("text","")))
 		if result.get("accepted",false):
 			checkpoint_current()

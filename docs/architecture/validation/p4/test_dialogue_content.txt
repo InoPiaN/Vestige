@@ -1,0 +1,20 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: registered dialogue opens
+PASS: E08 choice absent without E06
+PASS: domain still rejects E08 without E06
+PASS: E06 enables existing statement choice
+PASS: forged session rejected
+PASS: stale request life rejected
+PASS: other actor session rejected
+PASS: expired session rejected
+PASS: dialogue distance rechecked
+PASS: disabled dialogue blocks open and existing choice
+PASS: E08 delegates exact legacy statement and state
+PASS: statement remains attributed not independent fact
+PASS: repeated statement adds no evidence or event
+PASS: dialogue state saves with v23
+PASS: E08 restored from unchanged store
+PASS: old session cannot populate successor
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)

@@ -2,6 +2,13 @@ extends "res://content/interaction_content.gd"
 const Interaction = preload("res://story/chapter1_interaction_adapter.gd")
 const ID := "chapter1.diary"
 const TARGET := "last_promise"
+func preview(world: Dictionary, actor: String, _target: String) -> bool:
+	return Interaction.candidate(world,actor).get("can_collect",false)
+static func target_definition() -> Dictionary:
+	var clue: Dictionary = preload("res://story/chapter1_investigation.gd").EVIDENCE[TARGET]
+	return {"id":TARGET,"owner":ID,"region":"village","x":clue.x,"y":clue.y,
+		"radius":preload("res://story/chapter1_investigation.gd").RADIUS,"priority":100,
+		"adapter":"chapter1.diary_adapter","source":clue.source,"precondition":"adapter"}
 func module_id() -> String: return ID
 func adapter_key() -> String: return "chapter1.diary_adapter"
 func _interact(world: Dictionary, actor: String, life: String, target: String) -> Dictionary:

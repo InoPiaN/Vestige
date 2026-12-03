@@ -31,4 +31,4 @@ static func build(definitions: Array, adapters: Dictionary, role: String, test_m
 			runtime.free()
 			return {"accepted":false, "code":"runtime_registration"}
 	for id in validation.order: adapters[id].bind_authority(role)
-	return {"accepted":true, "code":"bound", "runtime":runtime, "order":validation.order}
+	return {"accepted":true, "code":"bound", "runtime":runtime, "order":validation.order, "registry":registry}

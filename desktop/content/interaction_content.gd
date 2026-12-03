@@ -24,6 +24,7 @@ func interact(world: Dictionary, actor: String, life: String, target: String) ->
 func read_state(world: Dictionary, actor: String, life: String) -> Dictionary:
 	if not _allowed(world, actor, life): return {}
 	return _read_state(world.people[actor]).duplicate(true)
+func preview(_world: Dictionary, _actor: String, _target: String) -> bool: return true
 func _interact(_world: Dictionary, _actor: String, _life: String, _target: String) -> Dictionary:
 	return {"recorded":false, "message":"지원하지 않는 콘텐츠 요청입니다."}
 func _read_state(_person: Dictionary) -> Dictionary: return {}

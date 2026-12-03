@@ -7,10 +7,12 @@ const Chapter1=preload("res://story/chapter1_bridge.gd")
 const Chapter1Investigation=preload("res://story/chapter1_investigation.gd")
 const Chapter1BoardPanel=preload("res://story/evidence_board_panel.gd")
 const ContentBinding = preload("res://content/content_binding.gd")
-const DiaryContent = preload("res://story/chapter1_diary_content.gd")
-var diary_content
-var diary_runtime
-var diary_runtime_role := ""
+const InspectionTargets = preload("res://content/inspection_targets.gd")
+const ContentAssembly = preload("res://story/chapter1_content_assembly.gd")
+var inspection_adapters: Dictionary = {}
+var inspection_targets: Dictionary = {}
+var inspection_runtime
+var inspection_runtime_role := ""
 var checkpoints = preload("res://core/save_checkpoint.gd").new()
 var save_warning: Label
 var retry_save_button: Button
@@ -655,18 +657,29 @@ func update_save_warning() -> void:
 
 ## Actor comes from local identity or server peers, never payload.
 ## recorded is in-memory discovery, not a durable save or a Core event.
-func ensure_diary_content() -> bool:
-	if is_instance_valid(diary_runtime) and diary_runtime_role == mode: return true
-	if is_instance_valid(diary_runtime):
-		diary_runtime.shutdown()
-		diary_runtime.free()
-	diary_content = DiaryContent.new()
-	var bound: Dictionary = ContentBinding.build([DiaryContent.definition()], {DiaryContent.ID:diary_content}, mode)
+func ensure_inspection_content() -> bool:
+	if is_instance_valid(inspection_runtime) and inspection_runtime_role == mode: return true
+	if is_instance_valid(inspection_runtime):
+		inspection_runtime.shutdown()
+		inspection_runtime.free()
+	inspection_adapters = ContentAssembly.adapters()
+	var bound: Dictionary = ContentBinding.build(ContentAssembly.definitions(), inspection_adapters, mode)
 	if not bound.accepted: return false
-	diary_runtime = bound.runtime
-	diary_runtime_role = mode
-	add_child(diary_runtime)
-	return diary_runtime.enable_module(DiaryContent.ID)
+	var target_result: Dictionary = InspectionTargets.validate(bound.registry,ContentAssembly.targets(),inspection_adapters)
+	if not target_result.accepted:
+		bound.runtime.shutdown()
+		bound.runtime.free()
+		return false
+	inspection_targets = target_result.targets
+	inspection_runtime = bound.runtime
+	inspection_runtime_role = mode
+	add_child(inspection_runtime)
+	for id in bound.order:
+		if not inspection_runtime.enable_module(id):
+			inspection_runtime.shutdown()
+			inspection_runtime.free()
+			return false
+	return true
 
 func inspection_request_allowed(peer: int, request_life: String) -> bool:
 	if mode != "server" or not peers.has(peer) or request_life.is_empty(): return false
@@ -676,10 +689,11 @@ func inspect_chapter1(actor: String, target: String, request_life: String="") ->
 	var current_life: String = world.get("people",{}).get(actor,{}).get("life","")
 	if not request_life.is_empty() and request_life != current_life:
 		return {"recorded":false, "message":"생애가 변경되어 조사 요청을 취소했습니다."}
-	if target == DiaryContent.TARGET:
-		if not ensure_diary_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
-		var expected_life: String = world.get("people", {}).get(actor, {}).get("life", "")
-		return diary_content.interact(world, actor, expected_life, target)
+	if not ensure_inspection_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
+	if inspection_targets.has(target):
+		return InspectionTargets.execute(inspection_targets,inspection_adapters,world,actor,current_life,target)
+	# Only the explicitly known, not-yet-migrated legacy targets retain their old route.
+	if not Chapter1Investigation.EVIDENCE.has(target): return {"recorded":false,"message":"등록되지 않은 조사 대상입니다."}
 	if not chapter1_interaction_adapter_enabled:
 		if mode not in ["single", "server"]: return {"recorded":false, "message":"권한이 없는 조사 요청입니다."}
 		var existed := Chapter1Investigation.has_evidence(world.people.get(actor, {}), target)
@@ -689,10 +703,17 @@ func inspect_chapter1(actor: String, target: String, request_life: String="") ->
 	return Chapter1Interaction.execute(world, actor, target, mode, life)
 
 func interact() -> void:
+	if not ensure_inspection_content():
+		message("콘텐츠를 준비하지 못했습니다.")
+		return
+	var registered: Dictionary = InspectionTargets.candidate(inspection_targets,inspection_adapters,world,me)
 	var candidate: Dictionary = Chapter1Interaction.candidate(world,me) if chapter1_interaction_adapter_enabled else {}
 	if not chapter1_interaction_adapter_enabled and Chapter1.allowed(world,me):
 		var legacy_id: String = Chapter1Investigation.nearby(world.people[me])
 		if not legacy_id.is_empty(): candidate = {"target_id":legacy_id}
+	if not candidate.is_empty() and inspection_targets.has(candidate.target_id): candidate = {}
+	# Existing inspection-before-facility policy, with legacy targets at priority100.
+	if not registered.is_empty() and (candidate.is_empty() or registered.priority>=100): candidate = registered
 	if not candidate.is_empty():
 		perform("chapter1_inspect",candidate.target_id)
 		return

@@ -124,17 +124,17 @@ func run() -> void:
 	var person: Dictionary = game.world.people[game.me]
 	person.x = 16.0
 	person.y = 7.0
-	game.ensure_diary_content()
+	game.ensure_inspection_content()
 	var child_count := game.get_child_count()
-	game.diary_runtime.disable_module(Diary.ID)
+	game.inspection_runtime.disable_module(Diary.ID)
 	game.chapter1_interaction_adapter_enabled = false
 	game.interact()
 	check(not person.get("story",{}).get("evidence",{}).has(Diary.TARGET), "E path cannot bypass disabled module via legacy flag")
-	game.diary_runtime.enable_module(Diary.ID)
+	game.inspection_runtime.enable_module(Diary.ID)
 	game.interact()
 	check(person.story.evidence.has(Diary.TARGET), "E path reaches registered diary")
 	var event_count: int = person.events.size()
-	game.ensure_diary_content()
+	game.ensure_inspection_content()
 	game.interact()
 	check(game.get_child_count() == child_count and person.events.size() == event_count, "repeated input setup has no duplicate runtime or event")
 	game.open_chapter1_notebook()

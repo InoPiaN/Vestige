@@ -12,3 +12,11 @@ func renew_fixture_life() -> void:
 	world.people[actor].y = 7.0
 	checkpoint_current()
 	send_snapshot(peer)
+@rpc("any_peer","call_remote","reliable")
+func prepare_fixture_chapel() -> void:
+	var peer := multiplayer.get_remote_sender_id()
+	if mode != "server" or not peers.has(peer): return
+	world.people[peers[peer]].x = 27.0
+	world.people[peers[peer]].y = 12.0
+	world.wolf.hp = 0
+	send_snapshot(peer)

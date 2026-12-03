@@ -1,0 +1,18 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: E01 E05 share assembly without main changes
+PASS: wolf prerequisite preserves legacy response and state
+PASS: wolf blocks preview availability
+PASS: E05 success exactly matches legacy
+PASS: existing logical E05 unchanged
+PASS: second person state isolated
+PASS: E05 repeat no record event duplication
+PASS: disabled E05 preserved and blocked
+PASS: E01 active independently of disabled E05
+PASS: notebook preserves both contents
+PASS: reactivation does not duplicate E05
+PASS: both contents save in unchanged v23
+PASS: both contents restore in v23
+PASS: E input reaches registered E05
+PASS: N input shows E05
+PASS: ordinary forge interaction retained

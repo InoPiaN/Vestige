@@ -1,6 +1,19 @@
 extends RefCounted
-## Explicit composition only; no runtime scanning or dynamic resource loading.
-const Diary = preload("res://story/chapter1_diary_content.gd")
-static func definitions() -> Array: return [Diary.definition()]
-static func adapters() -> Dictionary: return {Diary.ID:Diary.new()}
-static func targets() -> Array: return [Diary.target_definition()]
+## Explicit approved content list; adding a legacy evidence row needs no Core or main edits.
+const Evidence = preload("res://story/chapter1_evidence_content.gd")
+const CONTENT := [
+	{"owner":"chapter1.diary","target":"last_promise","logical":"E01"},
+	{"owner":"chapter1.chapel","target":"chapel_traces","logical":"E05"}
+]
+static func definitions() -> Array:
+	var result: Array = []
+	for item in CONTENT: result.append(Evidence.make_definition(item.owner,item.logical))
+	return result
+static func adapters() -> Dictionary:
+	var result := {}
+	for item in CONTENT: result[item.owner] = Evidence.new(item.owner,item.target)
+	return result
+static func targets() -> Array:
+	var result: Array = []
+	for item in CONTENT: result.append(Evidence.make_target(item.owner,item.target))
+	return result

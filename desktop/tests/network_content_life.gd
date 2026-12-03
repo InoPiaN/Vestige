@@ -55,10 +55,10 @@ func _process(_delta: float) -> bool:
 	if reconnect:
 		if stage == 0:
 			if not check(p.life == FileAccess.get_file_as_string(receipt),"reconnect preserves current life"): return false
-			game.command.rpc_id(1,"chapter1_inspect","last_promise",p.life)
+			game.command.rpc_id(1,"chapter1_inspect","chapel_traces",p.life)
 			next()
 		elif Time.get_ticks_msec()-stamp>350:
-			if not check(game.notice.text.contains("이미 기록") and p.story.evidence.size()==1,"reconnect valid request reaches existing duplicate guard"): return false
+			if not check(game.notice.text.contains("이미 기록") and p.story.evidence.size()==2,"reconnect valid request reaches existing duplicate guard"): return false
 			print("LIFE_ENET_PASS"); quit(0)
 		return false
 	if stage==0:
@@ -97,5 +97,12 @@ func _process(_delta: float) -> bool:
 		next()
 	elif stage==7 and Time.get_ticks_msec()-stamp>350:
 		if not check(p.story.evidence.size()==1 and game.notice.text.contains("이미 기록"),"duplicate network request creates no evidence"): return false
+		game.prepare_fixture_chapel.rpc_id(1)
+		next()
+	elif stage==8 and Time.get_ticks_msec()-stamp>200 and p.x==27.0:
+		game.perform("chapter1_inspect","chapel_traces")
+		next()
+	elif stage==9 and p.get("story",{}).get("evidence",{}).has("chapel_traces"):
+		if not check(p.story.chapter1.evidence_links.has("E05") and p.story.evidence.size()==2,"registered E05 executes on real server beside E01"): return false
 		print("LIFE_ENET_PASS"); quit(0)
 	return false

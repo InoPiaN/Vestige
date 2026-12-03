@@ -1,0 +1,25 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: two targets validate against existing registry
+PASS: duplicate target batch rejected
+PASS: invalid target owner
+PASS: invalid target adapter
+PASS: invalid target source
+PASS: invalid target radius
+PASS: invalid target x
+PASS: invalid target priority
+PASS: invalid target precondition
+PASS: target input copied
+PASS: disabled priority target reserves interaction
+PASS: disabled target cannot execute
+PASS: active synthetic target available
+PASS: synthetic target executes same routing
+PASS: synthetic target does not collect diary at overlap
+PASS: equal priority sorted by ID
+PASS: higher diary priority selected
+PASS: registered diary routes existing logic
+PASS: unregistered target rejected without mutation
+PASS: target route retains life guard
+PASS: region enforced at projection and execution
+PASS: no matching target leaves general interactions available
+PASS: range rechecked at execution

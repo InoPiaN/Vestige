@@ -1,3 +1,17 @@
+# P3 검증 — 2026-12-03
+브랜치 codex/p3-life-target-registration, 기준 P2 2f3a2a6 /1192 PASS.
+
+| 단계 | 신규 규칙 검사 | 전체 규칙 결과 | 별도 ENet |
+|---|---:|---:|---|
+| P3-A 생애 요청 | 11 | 1203 PASS | 위조/이전 생애/새 생애/재접속 PASS |
+| P3-B 대상 등록 | 23 | 1226 PASS | 최종 단계에서 재검증 |
+| P3-C E05 | 16 | 1242 PASS | E01/E05·생애 전환·재접속 및 기존 두 클라이언트 PASS |
+
+최종 신규50개, FAILURES []. ENet 결과는 규칙 검사1242에 합산하지 않는다. Core 정적 경계4파일/2참조 PASS. Godot4.5.1. 합성 fixture/임시 저장만 사용. [최종 규칙 로그](architecture/validation/p3-c/rules.txt) · [생애 ENet](architecture/validation/p3-c/life-enet.json) · [기존 ENet](architecture/validation/p3-c/existing-enet.json) · [계약/실패 원인 및 한계](handoffs/p3-life-target-registration.md).
+헤드리스 UI 입력 경로는 검사했으나 사람의 화면 QA/실제 플레이/릴리스 빌드는 미실행이다. 초기 fixture 타이밍/시설 좌표 실패는 보고서에 기록했다.
+
+아래는 이전 이력이다.
+
 # P2 콘텐츠 어댑터 — 2026-12-03
 브랜치 codex/p2-content-adapter, 구현6835a7e. 기준1264400의1148 PASS + 신규 test_content_adapter44 PASS = **1192 PASS, FAILURES []**. Registry42개는 기준1148에 포함되며 신규 수에 재합산하지 않는다.
 [전체 결과](architecture/validation/p2-content-adapter/rules.txt) · [신규44개](architecture/validation/p2-content-adapter/focused.txt) · [ENet 결과](architecture/validation/p2-content-adapter/enet.json) · [E01 서버 경로](architecture/validation/p2-content-adapter/enet-e01.txt).

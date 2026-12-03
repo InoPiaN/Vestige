@@ -1,0 +1,11 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: forged other life rejected on server
+PASS: missing life old call rejected
+PASS: normal life request succeeds
+PASS: new life starts without predecessor evidence
+PASS: delayed old life rejected after server death and rebirth
+PASS: successor valid request succeeds
+PASS: duplicate network request creates no evidence
+PASS: registered E05 executes on real server beside E01
+LIFE_ENET_PASS

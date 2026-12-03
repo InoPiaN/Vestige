@@ -1,3 +1,5 @@
+> 최신 작업 (2026-12-03): **P3 생애 권한·공통 조사 대상·E05 등록**. 브랜치 `codex/p3-life-target-registration`. P3-A `cef2fc0`, P3-B `4387222`, P3-C는 이 안내를 포함한 커밋. [계약/결과](handoffs/p3-life-target-registration.md). 신규50/전체1242 PASS, 생애 전환 및 E01/E05 실제 ENet·기존 두 클라이언트 PASS. Core/저장 변경 없음. 조사 RPC는 요청 life가 필수이며 새 클라이언트/서버를 함께 사용한다. 아래는 과거 기록이다.
+
 > 최신 작업 (2026-12-03): **P2 E01 콘텐츠 어댑터 연결**. 브랜치 `codex/p2-content-adapter`, 구현 `6835a7e`. [인터페이스·확장성·검증·제약](handoffs/p2-content-adapter.md). 기준1148 + 신규44 =1192 PASS. 실제 E01 ENet/기존 재접속 PASS. Core/Registry/저장 형식 변경 없음. 네트워크 요청 당시 life 전달 계약은 후속이며 직접 어댑터의 stale-life 검증과 구분한다. 아래는 과거 기록이다.
 
 > 최신 작업 (2026-12-03): **콘텐츠 등록·의존성·참조 검증 기반**. 브랜치 `codex/content-registration-foundation`. [계약 대조·API·검증 한계](handoffs/content-registration-foundation.md). 문서 근거 origin/docs/story-canon-recovery@ad3eea6. 최신 지시에 따라 AD~AW 등 미확정 콘텐츠는 구현 보류. 실제 게임/저장/스토리 변경 없이 합성 테스트만 추가. 아래는 과거 기록이다.

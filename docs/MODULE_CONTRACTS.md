@@ -77,3 +77,6 @@ content/content_registry.gd는 Core 밖에서 승인 정의, 정수 버전 의�
 
 ## P2 기존 콘텐츠 연결 (2026-12-03)
 InteractionContent는 GameModule의 수명만 재사용하며 실제 도메인 상태는 world.people[actor]에 남긴다. ContentBinding.build는 승인 registry 결과와 adapter ID/key/schema/dependencies를 대조한 비활성 Runtime을 반환한다. E01은 기존 조사 어댑터에 위임하고 신규 Signal/입력 버스를 만들지 않는다. recorded는 도메인 메모리 변화이며 Runtime receipt/영구 저장 완료가 아니다. [권한·상태 소유·저장·오류 계약](handoffs/p2-content-adapter.md).
+
+## P3 조사 권한·대상 계약
+main.command(kind,value,request_life='')에서 조사 요청은 서버 peer→actor→현재 life와 대조한다. 빈 값/다른 생애는 domain 호출 전 거절. 로컬 inspect 호출의 두 인자 호환은 유지한다. InspectionTargets는 기존 Registry 결과에 대해 위치·거리·소유·adapter·priority·source·precondition 메타데이터를 검증하는 정적 도우미다. 별도 Registry/Bus 없음. [우선순위·선행 조건·비활성·오류/저장 계약](handoffs/p3-life-target-registration.md).

@@ -1,0 +1,13 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: mapped current life accepted
+PASS: unregistered peer denied
+PASS: old protocol missing life denied
+PASS: other player life denied
+PASS: forged life denied
+PASS: reconnect changes peer not life
+PASS: delayed previous life denied
+PASS: stale request cannot mutate new life
+PASS: current successor can discover
+PASS: repeat current request cannot duplicate
+PASS: client cannot authorize

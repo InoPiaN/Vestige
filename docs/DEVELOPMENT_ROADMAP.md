@@ -78,3 +78,6 @@ Core 정적 경계 검사를 전체 verify_rules 실행의 선행 조건으로 �
 
 ## P2 E01 연결 — TESTED (2026-12-03)
 E01 한 경로와 합성 콘텐츠가 같은 InteractionContent/ContentBinding 계약으로 기존 Runtime에 연결됐다. Core 변경 없음. 신규44/전체1192 및 실제 E01 ENet PASS. 제1장 전체 이관은 미완료. 다음은 RPC 요청 생애 계약, 공통 타깃 등록을 통한 composition 분기 축소 검토다. [변경·한계](handoffs/p2-content-adapter.md).
+
+## P3 — TESTED (2026-12-03)
+P3-A 요청 생애 검증, P3-B 공통 대상 등록, P3-C E01/E05 등록을 단계별 구현·검증했다. 신규50/전체1242 PASS, 실제 ENet 생애 변경/재접속 PASS. Core 수정 없음. 다음은 남은 기존 조사 대상의 작은 이관 및 비활성 대상 UX 검토다. [현재 계약](handoffs/p3-life-target-registration.md). 자동 검사 통과를 사람의 플레이 검증으로 표시하지 않는다.

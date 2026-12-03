@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": {
+    "initial": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    },
+    "reconnect": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    }
+  },
+  "server_errors": false
+}

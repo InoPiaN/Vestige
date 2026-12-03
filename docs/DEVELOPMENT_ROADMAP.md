@@ -69,3 +69,6 @@ ModuleStore와 Runtime 검증 계약, 모듈 전용 ENet 서버 종료·재시�
 
 ## 통합 envelope 복사 이관 — 검증 완료 (2026-11-28)
 기존 v23 원본/백업을 보존하며 새로운 디렉터리로 world+modules를 묶는 실험과20개 검사를 추가했다. 전체1106 검사 통과. [상세](handoffs/world-module-bundle.md). 다음은 통합 파일의 backup/복구 계약이며 production 연결은 아직 미착수다.
+
+## PHASE 1 후속 — 2026-12-03
+Core 정적 경계 검사를 전체 verify_rules 실행의 선행 조건으로 연결하고 하위 폴더 검사 누락을 보강했다. [변경과 검증](handoffs/core-boundary-regression-gate.md). ACT I 콘텐츠 이관과 실제 등록형 확장은 여전히 별도 작업이다.

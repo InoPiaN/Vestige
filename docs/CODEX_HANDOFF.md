@@ -1,3 +1,5 @@
+> 최신 작업 (2026-12-03): **Core 경계 검사를 전체 회귀 선행 조건으로 연결**. 브랜치 `codex/core-boundary-regression-gate`. [변경/복구/한계](handoffs/core-boundary-regression-gate.md). 중첩 Core 파일 검사 및 잘못된 의존의 Godot 실행 전 차단 추가. 정본·아트 경로 확인은 여전히 필요하며 콘텐츠 병합/원격 push 없음.
+
 > 최신 작업 (2026-11-28): **ACT I 기준점 감사와 Core 정적 경계 검사**. 브랜치 `codex/act1-integration-baseline`, 시작39fc3e5. [상태](ACT1_IMPLEMENTATION_STATUS.md) · [정본/브랜치 충돌](ACT1_STORY_MAPPING.md) · [검사](TEST_REPORT.md). 현재1106 PASS, 별도 길표식 후보1072 PASS + 신규4 suite PASS, 경계 도구5 단위 검사 PASS. gameplay 변경/병합/푸시/빌드 없음. 정본 원문·세라/PixelLab 원본 경로 확인이 필요하다. 아래는 시점별 과거 기록이다.
 
 > 최신 작업 (2026-11-28): **월드·모듈 통합 envelope 복사 이관 실험**. 브랜치 `codex/core-module-persistence`. [이관·검증·제한](handoffs/world-module-bundle.md) 참조. 전체1106 검사 통과. v23 원본 보존, 실제 게임 저장 경로는 미연결. 로컬 커밋만 수행.

@@ -1,3 +1,8 @@
+# 최신 검사 — 2026-12-03
+브랜치 codex/core-boundary-regression-gate. Core 경계 선행 검사 통과(4파일/2참조), Python 단위 검사8개 통과, 실제 Godot4.5.1 전체 회귀1106 PASS / FAILURES []. [실행 로그](architecture/validation/core-boundary-gate/rules.txt). 합성 fixture만 사용. GUI/ENet 재검증·빌드·아트 반입은 미실행. 이번 수정은 Python 검사 도구 및 문서이며 GDScript/저장/RPC 변경 없음.
+
+아래는 이전 감사 당시 기록이다. 현재 경계 검사는 Core 하위 폴더까지 재귀 탐색한다.
+
 # ACT I Baseline Test Report
 2026-11-28 · codex/act1-integration-baseline (게임 코드 기준39fc3e5). Godot4.5.1. 실제 사용자 저장을 테스트에 사용하지 않았다.
 

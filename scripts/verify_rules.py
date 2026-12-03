@@ -1,11 +1,18 @@
 """Run Godot rules with per-run logs and per-process synthetic save directories."""
 import os
+import json
+from verify_core_boundaries import inspect
 import pathlib
 import subprocess
 import sys
 import tempfile
 
 root = pathlib.Path(__file__).resolve().parents[1]
+boundary = inspect(root / 'desktop')
+print('CORE_BOUNDARIES', json.dumps(boundary), flush=True)
+if boundary['errors']:
+    sys.exit(1)
+
 godot = os.environ.get('GODOT_BIN') or str(root / '.tools/godot/Godot.app/Contents/MacOS/Godot')
 run_dir = pathlib.Path(tempfile.mkdtemp(prefix='vestige-rules-'))
 env = os.environ.copy()

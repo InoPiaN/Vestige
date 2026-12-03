@@ -13,7 +13,7 @@ def inspect(project):
     project = pathlib.Path(project).resolve()
     core = project / 'core'
     errors, edges = [], []
-    scripts = sorted(core.glob('*.gd'))
+    scripts = sorted(core.rglob('*.gd'))
     if not scripts:
         errors.append('No Core scripts found')
     for script in scripts:

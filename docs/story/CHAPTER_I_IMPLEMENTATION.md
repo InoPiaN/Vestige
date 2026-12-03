@@ -22,7 +22,7 @@
 | I06 | E06+E07+E08+E13+E11 | E11 미등록, 책임 단정 금지 |
 | I07 | E07+E13 | 도구 파편과 기록판 관계 검토 |
 
-현행 보드는 I03/I04/I07 두 증거 조합만 지원한다. I05/I06 미해금, identity_confirmed 필요. resolve 조건: identity_confirmed 및 I03/I05/I06 verified. public/archive/testimony 중 하나만 선택 가능; 이후 브란 작별과 다음 장 편지 상태를 설정하는 규칙이 존재한다. 실제 플레이 결말 완성을 의미하지 않는다.
+현행 보드는 I03/I04/I07 두 증거 조합만 지원한다. I05/I06 미해금. identity_confirmed는 I05와 결말 해금에 필요하며 I06 자체는 해당 증거 보유 여부만 검사한다. resolve 조건: identity_confirmed 및 I03/I05/I06 verified. public/archive/testimony 중 하나만 선택 가능; 이후 브란 작별과 다음 장 편지 상태를 설정하는 규칙이 존재한다. 실제 플레이 결말 완성을 의미하지 않는다.
 
 ## 모듈 경계
 - ../../desktop/story/chapter1_rules.gd — 개인 생애 상태, 추론, 선택, 관계

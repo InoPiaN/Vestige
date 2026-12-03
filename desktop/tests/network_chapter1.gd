@@ -42,8 +42,8 @@ func start() -> void:
 			p.y = NPC.NPCS.sera.y
 			var q: Dictionary = w.people[B]
 			q.room = "village"
-			q.x = NPC.NPCS.kael.x
-			q.y = NPC.NPCS.kael.y
+			q.x = Clues.EVIDENCE.last_promise.x
+			q.y = Clues.EVIDENCE.last_promise.y
 			var ok: bool = World.save_world(w,arg.trim_prefix("--fixture="))
 			quit(0 if ok else 1)
 			return
@@ -77,7 +77,7 @@ func next_stage() -> void:
 func _process(_delta: float) -> bool:
 	if game == null: return false
 	if Time.get_ticks_msec()-started > 35000:
-		push_error("ENet Chapter I timeout at stage " + str(stage) + " observer=" + str(observer))
+		push_error("ENet Chapter I timeout at stage " + str(stage) + " observer=" + str(observer) + " notice=" + game.notice.text)
 		quit(1)
 		return false
 	if game.mode!="client": return false
@@ -150,6 +150,24 @@ func observer_steps(p: Dictionary) -> bool:
 		next_stage()
 	elif stage==2 and Time.get_ticks_msec()-stage_time>400:
 		if not check(p.get("story",{}).get("iren_missing_rumor",false)==false,"dialogue without active session denied"):
+			return false
+		var diary_position := Vector2(Clues.EVIDENCE.last_promise.x,Clues.EVIDENCE.last_promise.y)
+		var delta: Vector2 = diary_position - Vector2(p.x,p.y)
+		if delta.length()>0.65:
+			game.movement.rpc_id(1,delta.normalized())
+			return false
+		game.movement.rpc_id(1,Vector2.ZERO)
+		print("TRACE: diary request pos=",p.x,",",p.y)
+		game.command.rpc_id(1,"chapter1_inspect","last_promise")
+		next_stage()
+	elif stage==3 and p.get("story",{}).get("evidence",{}).has("last_promise"):
+		if not check(p.story.chapter1.evidence_links.has("E01"),"registered E01 accepted through server command"):
+			return false
+		pending_id = p.events.size()
+		game.command.rpc_id(1,"chapter1_inspect","last_promise")
+		next_stage()
+	elif stage==4 and Time.get_ticks_msec()-stage_time>500:
+		if not check(p.story.evidence.size()==1 and p.events.size()==pending_id,"repeated E01 command adds no record or event"):
 			return false
 		print("PASS: ENet Chapter I observer private evidence, rejected reconstruction and unauthenticated choice")
 		quit(0)

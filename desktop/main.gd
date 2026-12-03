@@ -6,6 +6,11 @@ const Chapter1Interaction=preload("res://story/chapter1_interaction_adapter.gd")
 const Chapter1=preload("res://story/chapter1_bridge.gd")
 const Chapter1Investigation=preload("res://story/chapter1_investigation.gd")
 const Chapter1BoardPanel=preload("res://story/evidence_board_panel.gd")
+const ContentBinding = preload("res://content/content_binding.gd")
+const DiaryContent = preload("res://story/chapter1_diary_content.gd")
+var diary_content
+var diary_runtime
+var diary_runtime_role := ""
 var checkpoints = preload("res://core/save_checkpoint.gd").new()
 var save_warning: Label
 var retry_save_button: Button
@@ -645,7 +650,24 @@ func update_save_warning() -> void:
 
 ## Actor comes from local identity or server peers, never payload.
 ## recorded is in-memory discovery, not a durable save or a Core event.
+func ensure_diary_content() -> bool:
+	if is_instance_valid(diary_runtime) and diary_runtime_role == mode: return true
+	if is_instance_valid(diary_runtime):
+		diary_runtime.shutdown()
+		diary_runtime.free()
+	diary_content = DiaryContent.new()
+	var bound: Dictionary = ContentBinding.build([DiaryContent.definition()], {DiaryContent.ID:diary_content}, mode)
+	if not bound.accepted: return false
+	diary_runtime = bound.runtime
+	diary_runtime_role = mode
+	add_child(diary_runtime)
+	return diary_runtime.enable_module(DiaryContent.ID)
+
 func inspect_chapter1(actor: String, target: String) -> Dictionary:
+	if target == DiaryContent.TARGET:
+		if not ensure_diary_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
+		var expected_life: String = world.get("people", {}).get(actor, {}).get("life", "")
+		return diary_content.interact(world, actor, expected_life, target)
 	if not chapter1_interaction_adapter_enabled:
 		if mode not in ["single", "server"]: return {"recorded":false, "message":"권한이 없는 조사 요청입니다."}
 		var existed := Chapter1Investigation.has_evidence(world.people.get(actor, {}), target)

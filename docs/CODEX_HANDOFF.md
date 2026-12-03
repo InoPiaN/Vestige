@@ -1,3 +1,5 @@
+> 최신 작업 (2026-12-03): **콘텐츠 등록·의존성·참조 검증 기반**. 브랜치 `codex/content-registration-foundation`. [계약 대조·API·검증 한계](handoffs/content-registration-foundation.md). 문서 근거 origin/docs/story-canon-recovery@ad3eea6. 최신 지시에 따라 AD~AW 등 미확정 콘텐츠는 구현 보류. 실제 게임/저장/스토리 변경 없이 합성 테스트만 추가. 아래는 과거 기록이다.
+
 > 최신 작업 (2026-12-03): **Core 경계 검사를 전체 회귀 선행 조건으로 연결**. 브랜치 `codex/core-boundary-regression-gate`. [변경/복구/한계](handoffs/core-boundary-regression-gate.md). 중첩 Core 파일 검사 및 잘못된 의존의 Godot 실행 전 차단 추가. 정본·아트 경로 확인은 여전히 필요하며 콘텐츠 병합/원격 push 없음.
 
 > 최신 작업 (2026-11-28): **ACT I 기준점 감사와 Core 정적 경계 검사**. 브랜치 `codex/act1-integration-baseline`, 시작39fc3e5. [상태](ACT1_IMPLEMENTATION_STATUS.md) · [정본/브랜치 충돌](ACT1_STORY_MAPPING.md) · [검사](TEST_REPORT.md). 현재1106 PASS, 별도 길표식 후보1072 PASS + 신규4 suite PASS, 경계 도구5 단위 검사 PASS. gameplay 변경/병합/푸시/빌드 없음. 정본 원문·세라/PixelLab 원본 경로 확인이 필요하다. 아래는 시점별 과거 기록이다.

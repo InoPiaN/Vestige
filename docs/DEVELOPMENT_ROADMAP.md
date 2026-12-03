@@ -72,3 +72,6 @@ ModuleStore와 Runtime 검증 계약, 모듈 전용 ENet 서버 종료·재시�
 
 ## PHASE 1 후속 — 2026-12-03
 Core 정적 경계 검사를 전체 verify_rules 실행의 선행 조건으로 연결하고 하위 폴더 검사 누락을 보강했다. [변경과 검증](handoffs/core-boundary-regression-gate.md). ACT I 콘텐츠 이관과 실제 등록형 확장은 여전히 별도 작업이다.
+
+## 콘텐츠 등록 후속 (2026-12-03)
+2차 복원 ad3eea6 기준으로 승인 메타데이터·의존성·참조 검증을 Core 밖에 구현했다. 실제 스토리 이관은 미착수. 다음은 신뢰된 adapter 바인딩과 owner/life/public projection의 실행 계약이다. [구현 범위](handoffs/content-registration-foundation.md). 최신 요청에 따라 AD~AW/MS 상세/22장면/미확정 결말은 계속 보류한다.

@@ -71,3 +71,6 @@ WorldModuleBundle은 기존 v23 validator와 Runtime validator를 주입 없이 
 후속 어댑터는 신뢰된 실행 역할과 actor/life/room/거리/세션을 검사하고, 임의 클라이언트 이벤트 ID를 받지 않아야 한다. 이벤트 성공과 영구 저장 성공은 구분한다. 모듈 비활성 시 상호작용과 대화도 접근을 거부해야 하며 기존 저장 데이터를 삭제하지 않는다. 실제 활성/비활성·저장 통합 검증은 후속이다.
 새 NPC/증거/장소 이름은 Content에 두고 Core에 넣지 않는다. 정적 리터럴 경계는 `scripts/verify_core_boundaries.py`로 검사한다. 이것은 런타임 권한/동적 참조/데이터 무결성 검사 대체가 아니다.
 아트는 Presentation의 논리 키 매핑으로 연결한다. 서버 상태/저장에 Texture 인스턴스나 파일 경로를 저장하지 않는 방향이며 manifest/로더는 아직 제안이다. [아트 파이프라인](ASSET_PIPELINE.md) 참조.
+
+## 콘텐츠 등록 기반 (2026-12-03)
+content/content_registry.gd는 Core 밖에서 승인 정의, 정수 버전 의존, 유형 참조를 배치 검증한다. 기존 ModuleRuntime/Store를 대체하지 않는다. 등록 결과는 새 ID의 위상 순서이며 실행/활성/저장을 하지 않는다. 합성 테스트에서 기존 Runtime으로 바인딩한다. [실제 스키마와 보류 경계](handoffs/content-registration-foundation.md).

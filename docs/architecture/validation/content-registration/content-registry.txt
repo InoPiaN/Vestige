@@ -1,0 +1,44 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: deterministic dependency order
+PASS: input order independent
+PASS: production excludes synthetic fixture
+PASS: duplicate preserves existing entry
+PASS: returned metadata is isolated
+PASS: approval rejects entire batch
+PASS: approval rejects entire batch
+PASS: definition_approval rejects entire batch
+PASS: duplicate rejects entire batch
+PASS: missing_dependency rejects entire batch
+PASS: incompatible_dependency rejects entire batch
+PASS: dependency_cycle rejects entire batch
+PASS: missing_reference rejects entire batch
+PASS: reference_type rejects entire batch
+PASS: undeclared_dependency rejects entire batch
+PASS: duplicate_definition rejects entire batch
+PASS: namespace rejects entire batch
+PASS: version rejects entire batch
+PASS: source rejects entire batch
+PASS: scope rejects entire batch
+PASS: migration rejects entire batch
+PASS: test_dependency rejects entire batch
+PASS: empty batch is no-op
+PASS: incremental registration resolves existing dependency
+PASS: failed incremental batch preserves registry
+PASS: input metadata is copied
+PASS: dependency_cycle rejects entire batch
+PASS: adapter rejects entire batch
+PASS: reference rejects entire batch
+PASS: reuse Runtime registration test.a
+PASS: reuse Runtime registration test.b
+PASS: Runtime enforces active dependency
+PASS: ordered activation
+PASS: duplicate activation is idempotent
+PASS: reuse event deduplication
+PASS: Runtime protects active dependent
+PASS: reverse disable
+PASS: disabled state preserved
+PASS: reactivation uses existing lifecycle
+PASS: reuse Store isolated save
+PASS: reuse Store restore
+PASS: separate owner runtime has no inherited state

@@ -1,3 +1,9 @@
+# 콘텐츠 등록 검증 — 2026-12-03
+브랜치 codex/content-registration-foundation. Godot4.5.1 전체 **1148 PASS / FAILURES []**, 이 중 신규 합성 콘텐츠 검사42개. Core 정적 경계4파일/2참조 통과. [전체 로그](architecture/validation/content-registration/rules.txt) · [신규 검사 원문](architecture/validation/content-registration/content-registry.txt).
+첫 sandbox 직접 실행에서는 macOS CA 조회 경고가 있었으며 후속 전체 회귀는 권한 허용 환경에서 실행했다. 실제 사용자 저장은 사용하지 않았다. GUI/ENet/실제 콘텐츠·생애 라우팅/빌드는 이번 미실행. 범위와 해석은 [인수인계](handoffs/content-registration-foundation.md) 참조.
+
+아래는 이전 검사 이력이다.
+
 # 최신 검사 — 2026-12-03
 브랜치 codex/core-boundary-regression-gate. Core 경계 선행 검사 통과(4파일/2참조), Python 단위 검사8개 통과, 실제 Godot4.5.1 전체 회귀1106 PASS / FAILURES []. [실행 로그](architecture/validation/core-boundary-gate/rules.txt). 합성 fixture만 사용. GUI/ENet 재검증·빌드·아트 반입은 미실행. 이번 수정은 Python 검사 도구 및 문서이며 GDScript/저장/RPC 변경 없음.
 

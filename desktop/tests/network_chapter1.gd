@@ -116,17 +116,17 @@ func primary_steps(p: Dictionary) -> bool:
 			next_stage()
 	elif stage==3 and Time.get_ticks_msec()-stage_time>300:
 		print("TRACE: arrived near Sera x=",p.x," y=",p.y)
-		game.chapter1_dialogue_open.rpc_id(1)
+		game.chapter1_dialogue_open.rpc_id(1,p.life)
 		next_stage()
 	elif stage==4 and not game.dialogue_session_token.is_empty():
 		if not check(game.dialogue_npc=="sera","server chose nearby Sera"):
 			return false
-		game.chapter1_dialogue_choose.rpc_id(1,"wrong-token","rumor")
+		game.chapter1_dialogue_choose.rpc_id(1,"wrong-token","rumor",p.life)
 		next_stage()
 	elif stage==5 and Time.get_ticks_msec()-stage_time>350:
 		if not check(not p.story.iren_missing_rumor,"forged dialogue token did not mutate state"):
 			return false
-		game.chapter1_dialogue_choose.rpc_id(1,game.dialogue_session_token,"rumor")
+		game.chapter1_dialogue_choose.rpc_id(1,game.dialogue_session_token,"rumor",p.life)
 		next_stage()
 	elif stage==6 and p.story.iren_missing_rumor:
 		if not check(p.story.visits.sera and p.story.chapter1.inferences.has("I03"),"Sera source-scoped rumor and inference persisted"):
@@ -146,7 +146,7 @@ func observer_steps(p: Dictionary) -> bool:
 	elif stage==1 and game.chapter1_board_pending_request==0:
 		if not check(p.get("story",{}).get("chapter1",{}).get("inferences",{}).is_empty(),"observer cannot borrow E05/E07 logical IDs"):
 			return false
-		game.chapter1_dialogue_choose.rpc_id(1,"forged-token","rumor")
+		game.chapter1_dialogue_choose.rpc_id(1,"forged-token","rumor",p.life)
 		next_stage()
 	elif stage==2 and Time.get_ticks_msec()-stage_time>400:
 		if not check(p.get("story",{}).get("iren_missing_rumor",false)==false,"dialogue without active session denied"):
@@ -181,7 +181,7 @@ func reconnect_steps(p: Dictionary) -> bool:
 			return false
 		if not check(game.dialogue_session_token.is_empty() and game.dialogue_npc.is_empty(),"new connection has no inherited NPC dialogue UI"):
 			return false
-		game.chapter1_dialogue_choose.rpc_id(1,"stale-session-token","rumor")
+		game.chapter1_dialogue_choose.rpc_id(1,"stale-session-token","rumor",p.life)
 		next_stage()
 	elif stage==1 and Time.get_ticks_msec()-stage_time>400:
 		if not check(p.story.chapter1.inferences.has("I03") and not p.story.chapter1.chapter_completed,"stale choice does not invalidate reconstructed story"):

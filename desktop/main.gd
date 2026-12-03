@@ -61,6 +61,7 @@ var dialogue_buttons: VBoxContainer
 var dialogue_npc: String=""
 var dialogue_session_token: String=""
 var dialogue_sessions: Dictionary={}
+var local_dialogue_session: Dictionary={}
 var panel_text: RichTextLabel
 var input_name: LineEdit
 var input_host: LineEdit
@@ -353,31 +354,33 @@ func perform(kind: String, value: String="") -> void:
 
 ## A dialogue session lives only on the server; clients cannot choose its NPC or legal options.
 @rpc("any_peer","call_remote","reliable")
-func chapter1_dialogue_open() -> void:
+func chapter1_dialogue_open(request_life: String="") -> void:
 	if mode!="server": return
 	var peer: int=multiplayer.get_remote_sender_id()
-	if not peers.has(peer): return
+	if not inspection_request_allowed(peer,request_life): return
+	if not ensure_inspection_content(): return
 	var player_id: String=peers[peer]
 	var now: int=Time.get_ticks_msec()
 	if now-int(last_commands.get(peer,0))<250: return
 	last_commands[peer]=now
 	var npc_id: String=Chapter1.nearby_npc(world,player_id)
 	if npc_id.is_empty(): return
-	var reply: Dictionary=Chapter1.talk(world,player_id,npc_id)
+	var reply: Dictionary=inspection_adapters["chapter1.dialogue"].open(world,player_id,request_life,npc_id)
 	if reply.is_empty(): return
 	var token: String=Crypto.new().generate_random_bytes(12).hex_encode()
 	var choices: Array=[]
 	for item in reply.choices: choices.append(String(item.id))
-	dialogue_sessions[peer]={"token":token,"npc_id":npc_id,"life_id":String(world.people[player_id].get("life","")),"expires_at":Time.get_ticks_msec()+60000,"choices":choices}
+	dialogue_sessions[peer]=make_dialogue_session(player_id,reply,token)
 	inputs[peer]=Vector2.ZERO
 	if can_send_to_peer(peer): chapter1_dialogue_reply.rpc_id(peer,reply,token)
 	checkpoint_current()
 
 @rpc("any_peer","call_remote","reliable")
-func chapter1_dialogue_choose(token: String, choice: String) -> void:
+func chapter1_dialogue_choose(token: String, choice: String, request_life: String="") -> void:
 	if mode!="server": return
 	var peer: int=multiplayer.get_remote_sender_id()
-	if not peers.has(peer) or not dialogue_sessions.has(peer): return
+	if not inspection_request_allowed(peer,request_life) or not dialogue_sessions.has(peer): return
+	if not ensure_inspection_content(): return
 	var session: Dictionary=dialogue_sessions[peer]
 	if token!=session.token or token.is_empty(): return
 	var player_id: String=peers[peer]
@@ -388,7 +391,7 @@ func chapter1_dialogue_choose(token: String, choice: String) -> void:
 	if choice=="leave":
 		dialogue_sessions.erase(peer)
 		return
-	var reply: Dictionary=Chapter1.talk(world,player_id,String(session.npc_id),choice,String(session.npc_id))
+	var reply: Dictionary=inspection_adapters["chapter1.dialogue"].choose(world,player_id,request_life,session,token,choice,Time.get_ticks_msec())
 	if reply.is_empty(): return
 	var choices: Array=[]
 	for item in reply.choices: choices.append(String(item.id))
@@ -410,15 +413,22 @@ func chapter1_dialogue_reply(reply: Dictionary, token: String) -> void:
 	if mode!="client" or reply.is_empty(): return
 	show_chapter1_dialogue(reply,token)
 
+func make_dialogue_session(actor: String, reply: Dictionary, token: String) -> Dictionary:
+	var choices: Array = []
+	for item in reply.get("choices",[]): choices.append(String(item.id))
+	return {"actor_id":actor,"token":token,"npc_id":reply.npc_id,"life_id":String(world.people[actor].life),"expires_at":Time.get_ticks_msec()+60000,"choices":choices}
+
 func start_chapter1_dialogue() -> void:
+	if not ensure_inspection_content(): return
 	if not Chapter1.allowed(world,me): return
 	var npc_id: String=Chapter1.nearby_npc(world,me)
 	if npc_id.is_empty(): return
 	if mode=="client":
-		chapter1_dialogue_open.rpc_id(1)
+		chapter1_dialogue_open.rpc_id(1,String(world.people[me].life))
 	elif mode=="single":
-		var reply: Dictionary=Chapter1.talk(world,me,npc_id)
+		var reply: Dictionary=inspection_adapters["chapter1.dialogue"].open(world,me,String(world.people[me].life),npc_id)
 		if reply.is_empty(): return
+		local_dialogue_session=make_dialogue_session(me,reply,Crypto.new().generate_random_bytes(12).hex_encode())
 		show_chapter1_dialogue(reply,"")
 		checkpoint_current()
 		refresh()
@@ -430,13 +440,15 @@ func choose_chapter1_option(choice: String) -> void:
 		return
 	if mode=="client":
 		if not dialogue_session_token.is_empty():
-			chapter1_dialogue_choose.rpc_id(1,dialogue_session_token,choice)
+			chapter1_dialogue_choose.rpc_id(1,dialogue_session_token,choice,String(world.people[me].life))
 	elif mode=="single":
 		if Chapter1.nearby_npc(world,me)!=dialogue_npc: 
 			finish_chapter1_dialogue()
 			return
-		var reply: Dictionary=Chapter1.talk(world,me,dialogue_npc,choice,dialogue_npc)
+		if not ensure_inspection_content(): return
+		var reply: Dictionary=inspection_adapters["chapter1.dialogue"].choose(world,me,String(world.people[me].life),local_dialogue_session,String(local_dialogue_session.get("token","")),choice,Time.get_ticks_msec())
 		if reply.is_empty(): return
+		local_dialogue_session=make_dialogue_session(me,reply,String(local_dialogue_session.token))
 		show_chapter1_dialogue(reply,"")
 		checkpoint_current()
 		refresh()
@@ -454,6 +466,7 @@ func show_chapter1_dialogue(reply: Dictionary, token: String) -> void:
 	dialogue_buttons.show()
 
 func finish_chapter1_dialogue() -> void:
+	local_dialogue_session.clear()
 	if mode=="client" and not dialogue_session_token.is_empty():
 		chapter1_dialogue_end.rpc_id(1,dialogue_session_token)
 	dialogue_session_token=""

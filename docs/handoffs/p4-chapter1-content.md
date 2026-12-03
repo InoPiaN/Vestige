@@ -15,3 +15,6 @@ main의 대화 open/choose RPC에 요청 life를 추가하고 기존 peer 매핑
 inference_content가 공통 활성/authority/life 검사를 담당하고 chapter1_inference_content가 기존 Bridge.reconstruct를 호출한다. main의 기존 보드/요청ID/속도제한/UI를 유지하며 reconstruct RPC에도 요청 생애를 추가했다. private 평가 helper의 로컬 호출 호환은 유지하되 네트워크 wrapper는 빈 생애를 거절한다.
 세라 review는 기존 Dialogue 규칙에 위임한다. Dialogue와 Inference는 optional capability 연결로 일반 대화를 계속 허용하면서 추론 비활성 시 verify 선택지를 숨기고 열린 세션의 선택도 차단한다. Runtime 필수 dependency로 묶지 않았다. 등록 목록에 두 역할을 명시하고 shared registry/runtime은 재사용했다.
 신규20,전체1320 PASS. P4 총 신규78=33+9+16+20. 기존1242 검사와 구분. E08 및 I03/I04/I07 실제 두 클라이언트 ENet, 타인 비공개/위조 세션/이전 생애 거부/중복/재접속 PASS. 기존 물리 생애 전환 ENet도 최종 코드에서 PASS. I01/I02/I05/I06/identity/결말 잠금 유지. Core/기존 규칙/WorldStore 변경0. main과 공통 연결 계층은 기존 물리 어댑터만으로 세션/조합 계약을 표현할 수 없어 필요한 최소 유형 경계를 추가했다.
+
+## P4-E IMPLEMENTED
+CONTENT_AUTHORING_GUIDE.md에 물리/대화/추론3유형의 기존 ID 예제, 등록 파일과 순서, 상태 소유, 권한·세션·저장·오류, 필수 테스트를 정리했다. 실제 새 장/새 NPC의 자동 라우팅은 완성됐다고 주장하지 않으며 명시적 composition 역할 연결이 필요한 한계를 포함했다. 문서 추가 단계라 테스트 수는 증가하지 않는다.

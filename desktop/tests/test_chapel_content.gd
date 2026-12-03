@@ -22,7 +22,7 @@ func run() -> void:
 	var game := Main.new()
 	game.mode = "single"
 	game.world = fresh()
-	check(game.ensure_inspection_content() and game.inspection_targets.size()==2,"E01 E05 share assembly without main changes")
+	check(game.ensure_inspection_content() and game.inspection_targets.size()>=2,"E01 E05 share assembly without main changes")
 	var legacy: Dictionary = game.world.duplicate(true)
 	var response: String = Bridge.inspect(legacy,"a","chapel_traces")
 	var result: Dictionary = game.inspect_chapter1("a","chapel_traces")

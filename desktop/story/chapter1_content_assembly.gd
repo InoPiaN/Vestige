@@ -3,7 +3,10 @@ extends RefCounted
 const Evidence = preload("res://story/chapter1_evidence_content.gd")
 const CONTENT := [
 	{"owner":"chapter1.diary","target":"last_promise","logical":"E01"},
-	{"owner":"chapter1.chapel","target":"chapel_traces","logical":"E05"}
+	{"owner":"chapter1.chapel","target":"chapel_traces","logical":"E05"},
+	{"owner":"chapter1.token","target":"kael_token","logical":"E06"},
+	{"owner":"chapter1.device_log","target":"device_log","logical":"E07"},
+	{"owner":"chapter1.tool","target":"device_key","logical":"E13"}
 ]
 static func definitions() -> Array:
 	var result: Array = []

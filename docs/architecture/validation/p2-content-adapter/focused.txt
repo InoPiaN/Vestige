@@ -1,0 +1,46 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: unregistered content denied
+PASS: unbound adapter cannot enable
+PASS: production diary binding validated
+PASS: registered inactive content denied
+PASS: idempotent enable
+PASS: stale life request denied
+PASS: other owner life denied
+PASS: missing owner denied
+PASS: unbound target denied
+PASS: existing E01 rules and event state exact parity
+PASS: source time and fact inference preserved
+PASS: other person unchanged
+PASS: read boundary rejects other life
+PASS: read returns detached evidence
+PASS: repeat request adds no evidence or event
+PASS: disable blocks requests preserves evidence
+PASS: disabled adapter state access denied
+PASS: existing notebook keeps disabled content record
+PASS: reactivation reads original evidence
+PASS: same adapter cannot bind twice
+PASS: client mutation blocked by bound authority
+PASS: existing guard dead
+PASS: existing guard offline
+PASS: existing guard region
+PASS: existing guard distance
+PASS: v23 save unchanged
+PASS: new runtime restores through existing world store
+PASS: restart dedup uses existing evidence
+PASS: successor does not inherit evidence
+PASS: old life rejected after rebirth
+PASS: new life can independently discover
+PASS: synthetic content binds using same contract without Core edits
+PASS: synthetic request and domain dedup
+PASS: synthetic disabled through same runtime
+PASS: synthetic reactivation retains external state
+PASS: production rejects synthetic binding
+PASS: schema adapter mismatch rejected
+PASS: adapter key mismatch rejected
+PASS: failed runtime batch leaves no binding or activation
+PASS: shutdown blocks retained adapter reference
+PASS: E path cannot bypass disabled module via legacy flag
+PASS: E path reaches registered diary
+PASS: repeated input setup has no duplicate runtime or event
+PASS: N notebook displays registered evidence

@@ -1,3 +1,11 @@
+# P2 콘텐츠 어댑터 — 2026-12-03
+브랜치 codex/p2-content-adapter, 구현6835a7e. 기준1264400의1148 PASS + 신규 test_content_adapter44 PASS = **1192 PASS, FAILURES []**. Registry42개는 기준1148에 포함되며 신규 수에 재합산하지 않는다.
+[전체 결과](architecture/validation/p2-content-adapter/rules.txt) · [신규44개](architecture/validation/p2-content-adapter/focused.txt) · [ENet 결과](architecture/validation/p2-content-adapter/enet.json) · [E01 서버 경로](architecture/validation/p2-content-adapter/enet-e01.txt).
+ENet 신규 E01 수집/재요청 검사는 별도 프로세스 검사이며1192에 합산하지 않는다. 기존 재구성·세션 위조 차단·비공개 정보·재접속도 PASS. 최초 E01 ENet 실패는 fixture 위치를 고정으로 가정한 테스트 오류였으며 실제 movement 요청으로 수정했다. 상세 [P2 인수인계](handoffs/p2-content-adapter.md).
+Core 경계4파일/2참조 PASS. Godot4.5.1. 실제 사용자 저장 사용 없음. E/N은 헤드리스 UI 경로, 사람의 실제 플레이/이미지 QA/빌드는 미실행이다.
+
+아래는 이전 검사 기록이다.
+
 # 콘텐츠 등록 검증 — 2026-12-03
 브랜치 codex/content-registration-foundation. Godot4.5.1 전체 **1148 PASS / FAILURES []**, 이 중 신규 합성 콘텐츠 검사42개. Core 정적 경계4파일/2참조 통과. [전체 로그](architecture/validation/content-registration/rules.txt) · [신규 검사 원문](architecture/validation/content-registration/content-registry.txt).
 첫 sandbox 직접 실행에서는 macOS CA 조회 경고가 있었으며 후속 전체 회귀는 권한 허용 환경에서 실행했다. 실제 사용자 저장은 사용하지 않았다. GUI/ENet/실제 콘텐츠·생애 라우팅/빌드는 이번 미실행. 범위와 해석은 [인수인계](handoffs/content-registration-foundation.md) 참조.

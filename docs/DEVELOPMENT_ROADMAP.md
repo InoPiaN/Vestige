@@ -75,3 +75,6 @@ Core 정적 경계 검사를 전체 verify_rules 실행의 선행 조건으로 �
 
 ## 콘텐츠 등록 후속 (2026-12-03)
 2차 복원 ad3eea6 기준으로 승인 메타데이터·의존성·참조 검증을 Core 밖에 구현했다. 실제 스토리 이관은 미착수. 다음은 신뢰된 adapter 바인딩과 owner/life/public projection의 실행 계약이다. [구현 범위](handoffs/content-registration-foundation.md). 최신 요청에 따라 AD~AW/MS 상세/22장면/미확정 결말은 계속 보류한다.
+
+## P2 E01 연결 — TESTED (2026-12-03)
+E01 한 경로와 합성 콘텐츠가 같은 InteractionContent/ContentBinding 계약으로 기존 Runtime에 연결됐다. Core 변경 없음. 신규44/전체1192 및 실제 E01 ENet PASS. 제1장 전체 이관은 미완료. 다음은 RPC 요청 생애 계약, 공통 타깃 등록을 통한 composition 분기 축소 검토다. [변경·한계](handoffs/p2-content-adapter.md).

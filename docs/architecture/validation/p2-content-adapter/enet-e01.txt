@@ -1,0 +1,92 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: ENet Chapter I other player's story redacted
+PASS: ENet Chapter I observer starts without source evidence
+PASS: ENet Chapter I observer cannot borrow E05/E07 logical IDs
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+PASS: ENet Chapter I dialogue without active session denied
+TRACE: diary request pos=15.7407569885254,7.25925159454346
+PASS: ENet Chapter I registered E01 accepted through server command
+PASS: ENet Chapter I repeated E01 command adds no record or event
+PASS: ENet Chapter I observer private evidence, rejected reconstruction and unauthenticated choice

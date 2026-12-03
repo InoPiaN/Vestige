@@ -74,3 +74,6 @@ WorldModuleBundle은 기존 v23 validator와 Runtime validator를 주입 없이 
 
 ## 콘텐츠 등록 기반 (2026-12-03)
 content/content_registry.gd는 Core 밖에서 승인 정의, 정수 버전 의존, 유형 참조를 배치 검증한다. 기존 ModuleRuntime/Store를 대체하지 않는다. 등록 결과는 새 ID의 위상 순서이며 실행/활성/저장을 하지 않는다. 합성 테스트에서 기존 Runtime으로 바인딩한다. [실제 스키마와 보류 경계](handoffs/content-registration-foundation.md).
+
+## P2 기존 콘텐츠 연결 (2026-12-03)
+InteractionContent는 GameModule의 수명만 재사용하며 실제 도메인 상태는 world.people[actor]에 남긴다. ContentBinding.build는 승인 registry 결과와 adapter ID/key/schema/dependencies를 대조한 비활성 Runtime을 반환한다. E01은 기존 조사 어댑터에 위임하고 신규 Signal/입력 버스를 만들지 않는다. recorded는 도메인 메모리 변화이며 Runtime receipt/영구 저장 완료가 아니다. [권한·상태 소유·저장·오류 계약](handoffs/p2-content-adapter.md).

@@ -12,3 +12,8 @@
 
 ## 권위와 작업 규칙
 사용자의 최신 명시적 결정 > 확인 가능한 이전 결정 > 승인된 정본 > 초안 > 구현용 표현. 구현이 존재한다고 스토리 사실이 확정되는 것은 아니다. 충돌은 기록하고 사용자 결정 없이 중대한 사건·인물 관계·결말을 확정하지 않는다. 현재 프로젝트의 core-first 규칙은 ../../AGENTS.md 및 ../ARCHITECTURE.md, ../DEVELOPMENT_ROADMAP.md 참조. 기존 게임 기획 ../GAME_DESIGN.md는 보존한다. 스토리 모듈은 ../../desktop/story/에 있으며 일반 사망·유품 조사와 분리한다.
+
+## 2026-12-03 추가 복원 (2차)
+- [제1장 승인 결정 상세](CHAPTER_I_APPROVED_DECISIONS.md): DEC-01/02 및 A~AC 총 31개 승인 기록.
+- [출처·충돌·누락 대응표](STORY_SOURCE_RECONCILIATION.md): 고정 커밋 출처, 미복원 범위 및 구현 차이.
+- [콘텐츠 등록 계약 제안](CONTENT_MODULE_CONTRACT.md): Core와 독립된 등록/검증 경계. 구현 승인과 별개.

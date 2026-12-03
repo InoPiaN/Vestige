@@ -82,7 +82,7 @@ func _process(_delta: float) -> bool:
 		return false
 	if who == "a" and not sent and FileAccess.file_exists(control):
 		sent = true
-		game.command.rpc_id(1,"chapter1_inspect","last_promise")
+		game.perform("chapter1_inspect","last_promise")
 	if game.failed_notice and game.recovered_notice and not verified:
 		var records: Dictionary = game.world.people[game.me].get("story", {}).get("evidence", {})
 		if (who == "a" and records.size() != 1) or (who != "a" and not records.is_empty()):

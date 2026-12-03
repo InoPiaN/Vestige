@@ -311,7 +311,7 @@ func movement(direction: Vector2) -> void:
 		inputs[peer]=direction.limit_length()
 
 @rpc("any_peer","call_remote","reliable")
-func command(kind: String, value: String="") -> void:
+func command(kind: String, value: String="", request_life: String="") -> void:
 	var peer:=multiplayer.get_remote_sender_id()
 	if mode!="server" or not peers.has(peer): return
 	var now:=Time.get_ticks_msec()
@@ -322,7 +322,10 @@ func command(kind: String, value: String="") -> void:
 		dialogue_sessions.erase(peer)
 		Rules.born(world,id,value.get_slice("|",0),parse_look(value.get_slice("|",1)))
 	elif kind=="chapter1_inspect":
-		var inspection_report: String=inspect_chapter1(id,value).message
+		if not inspection_request_allowed(peer,request_life):
+			if can_send_to_peer(peer): remote_message.rpc_id(peer,"생애가 변경되었거나 유효하지 않은 조사 요청입니다.")
+			return
+		var inspection_report: String=inspect_chapter1(id,value,request_life).message
 		if can_send_to_peer(peer): remote_message.rpc_id(peer,inspection_report)
 		checkpoint_current()
 	else:
@@ -336,7 +339,9 @@ func remote_message(text: String) -> void:
 
 func perform(kind: String, value: String="") -> void:
 	if mode=="client":
-		command.rpc_id(1,kind,value)
+		if kind=="chapter1_inspect":
+			command.rpc_id(1,kind,value,String(world.get("people",{}).get(me,{}).get("life","")))
+		else: command.rpc_id(1,kind,value)
 	elif mode=="single":
 		if kind=="new": Rules.born(world,me,dress_name.text,chosen_look)
 		elif kind=="chapter1_inspect": message(inspect_chapter1(me,value).message)
@@ -663,7 +668,14 @@ func ensure_diary_content() -> bool:
 	add_child(diary_runtime)
 	return diary_runtime.enable_module(DiaryContent.ID)
 
-func inspect_chapter1(actor: String, target: String) -> Dictionary:
+func inspection_request_allowed(peer: int, request_life: String) -> bool:
+	if mode != "server" or not peers.has(peer) or request_life.is_empty(): return false
+	return world.get("people",{}).get(peers[peer],{}).get("life","") == request_life
+
+func inspect_chapter1(actor: String, target: String, request_life: String="") -> Dictionary:
+	var current_life: String = world.get("people",{}).get(actor,{}).get("life","")
+	if not request_life.is_empty() and request_life != current_life:
+		return {"recorded":false, "message":"생애가 변경되어 조사 요청을 취소했습니다."}
 	if target == DiaryContent.TARGET:
 		if not ensure_diary_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
 		var expected_life: String = world.get("people", {}).get(actor, {}).get("life", "")

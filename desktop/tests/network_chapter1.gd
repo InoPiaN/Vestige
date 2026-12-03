@@ -158,13 +158,13 @@ func observer_steps(p: Dictionary) -> bool:
 			return false
 		game.movement.rpc_id(1,Vector2.ZERO)
 		print("TRACE: diary request pos=",p.x,",",p.y)
-		game.command.rpc_id(1,"chapter1_inspect","last_promise")
+		game.perform("chapter1_inspect","last_promise")
 		next_stage()
 	elif stage==3 and p.get("story",{}).get("evidence",{}).has("last_promise"):
 		if not check(p.story.chapter1.evidence_links.has("E01"),"registered E01 accepted through server command"):
 			return false
 		pending_id = p.events.size()
-		game.command.rpc_id(1,"chapter1_inspect","last_promise")
+		game.perform("chapter1_inspect","last_promise")
 		next_stage()
 	elif stage==4 and Time.get_ticks_msec()-stage_time>500:
 		if not check(p.story.evidence.size()==1 and p.events.size()==pending_id,"repeated E01 command adds no record or event"):

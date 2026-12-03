@@ -27,18 +27,27 @@ static func candidate(targets: Dictionary, adapters: Dictionary, world: Dictiona
 	var matches: Array = []
 	for target in targets.values():
 		if _in_range(target,person): matches.append(target)
-	matches.sort_custom(func(a,b): return a.priority>b.priority if a.priority!=b.priority else a.id<b.id)
+	matches.sort_custom(func(a,b):
+		var a_active: bool = adapters.has(a.owner) and adapters[a.owner].available()
+		var b_active: bool = adapters.has(b.owner) and adapters[b.owner].available()
+		if a_active != b_active: return a_active
+		return a.priority>b.priority if a.priority!=b.priority else a.id<b.id)
 	if matches.is_empty(): return {}
 	var target: Dictionary = matches[0]
 	var adapter: Variant = adapters.get(target.owner)
-	# Disabled/blocked targets still consume E: never fall through to another action.
-	return {"target_id":target.id,"can_collect":adapter != null and adapter.available() and adapter.preview(world,actor,target.id),"priority":target.priority}
+	# Disabled targets are hints only when no active target or ordinary interaction is available.
+	return {"target_id":target.id,"can_collect":adapter != null and adapter.available() and adapter.preview(world,actor,target.id),"priority":target.priority,"disabled":adapter == null or not adapter.available()}
+static func failure(status: String, message: String) -> Dictionary:
+	return {"recorded":false,"status":status,"message":message}
 static func execute(targets: Dictionary, adapters: Dictionary, world: Dictionary, actor: String, life: String, id: String) -> Dictionary:
-	if not targets.has(id): return {"recorded":false,"message":"등록되지 않은 조사 대상입니다."}
+	if not targets.has(id): return failure("unregistered","지금은 이 대상을 조사할 수 없습니다.")
 	var target: Dictionary = targets[id]
-	if not _in_range(target,world.get("people",{}).get(actor,{})):
-		return {"recorded":false,"message":"현재 지역과 조사 대상까지의 거리를 확인하세요."}
+	var person: Dictionary = world.get("people",{}).get(actor,{})
 	var adapter: Variant = adapters.get(target.owner)
-	if adapter == null: return {"recorded":false,"message":"조사 어댑터가 없습니다."}
-	# Adapter validates authority/life and authoritative domain prerequisites at execution time.
+	if adapter == null: return failure("unregistered","지금은 이 대상을 조사할 수 없습니다.")
+	var status: String = adapter.access_status(world,actor,life)
+	if status != "ok": return adapter.interact(world,actor,life,id)
+	if not person.get("alive",false) or person.get("offline",true): return failure("unavailable","살아 있는 인물을 직접 조종할 때 조사할 수 있습니다.")
+	if person.get("room","village") != target.region: return failure("region","해당 지역에서 조사해 주세요.")
+	if not _in_range(target,person): return failure("distance","조사 대상 가까이에서 E를 누르세요.")
 	return adapter.interact(world,actor,life,id)

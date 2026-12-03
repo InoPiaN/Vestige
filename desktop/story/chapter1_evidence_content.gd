@@ -14,7 +14,10 @@ func preview(world: Dictionary, actor: String, target: String) -> bool:
 	return target == _target and candidate.get("target_id","")==_target and candidate.get("can_collect",false)
 func _interact(world: Dictionary, actor: String, life: String, target: String) -> Dictionary:
 	if target != _target: return {"recorded":false,"message":"등록된 조사 대상이 아닙니다."}
-	return Interaction.execute(world,actor,target,_authority,life)
+	var already: bool = Investigation.has_evidence(world.people[actor],target)
+	var result: Dictionary = Interaction.execute(world,actor,target,_authority,life)
+	result["status"] = "recorded" if result.recorded else ("duplicate" if already else "prerequisite")
+	return result
 func _read_state(person: Dictionary) -> Dictionary:
 	return person.get("story",{}).get("evidence",{}).get(_target,{})
 static func make_target(identity: String, target: String) -> Dictionary:

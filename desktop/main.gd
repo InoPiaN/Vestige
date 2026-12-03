@@ -688,12 +688,12 @@ func inspection_request_allowed(peer: int, request_life: String) -> bool:
 func inspect_chapter1(actor: String, target: String, request_life: String="") -> Dictionary:
 	var current_life: String = world.get("people",{}).get(actor,{}).get("life","")
 	if not request_life.is_empty() and request_life != current_life:
-		return {"recorded":false, "message":"생애가 변경되어 조사 요청을 취소했습니다."}
+		return InspectionTargets.failure("life_mismatch","생애가 변경되어 조사 요청을 취소했습니다.")
 	if not ensure_inspection_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
 	if inspection_targets.has(target):
 		return InspectionTargets.execute(inspection_targets,inspection_adapters,world,actor,current_life,target)
 	# Only the explicitly known, not-yet-migrated legacy targets retain their old route.
-	if not Chapter1Investigation.EVIDENCE.has(target): return {"recorded":false,"message":"등록되지 않은 조사 대상입니다."}
+	if not Chapter1Investigation.EVIDENCE.has(target): return InspectionTargets.failure("unregistered","지금은 이 대상을 조사할 수 없습니다.")
 	if not chapter1_interaction_adapter_enabled:
 		if mode not in ["single", "server"]: return {"recorded":false, "message":"권한이 없는 조사 요청입니다."}
 		var existed := Chapter1Investigation.has_evidence(world.people.get(actor, {}), target)
@@ -714,6 +714,8 @@ func interact() -> void:
 	if not candidate.is_empty() and inspection_targets.has(candidate.target_id): candidate = {}
 	# Existing inspection-before-facility policy, with legacy targets at priority100.
 	if not registered.is_empty() and (candidate.is_empty() or registered.priority>=100): candidate = registered
+	if not candidate.is_empty() and candidate.get("disabled",false):
+		if not Rules.nearby(world.people[me],world.time).is_empty() or not Chapter1.nearby_npc(world,me).is_empty(): candidate = {}
 	if not candidate.is_empty():
 		perform("chapter1_inspect",candidate.target_id)
 		return

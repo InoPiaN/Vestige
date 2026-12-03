@@ -49,7 +49,7 @@ func _initialize() -> void:
 	valid.targets.fixture.priority = 100
 	check(Targets.candidate(valid.targets,adapters,w,"a").target_id=="fixture","equal priority sorted by ID")
 	valid.targets.fixture.priority = 50
-	check(Targets.candidate(valid.targets,adapters,w,"a").target_id=="last_promise","higher diary priority selected")
+	check(Targets.candidate(valid.targets,adapters,w,"a").target_id=="fixture","active target preferred over disabled higher priority")
 	bound.runtime.enable_module(Diary.ID)
 	check(Targets.execute(valid.targets,adapters,w,"a",life,"last_promise").recorded,"registered diary routes existing logic")
 	before = w.duplicate(true)

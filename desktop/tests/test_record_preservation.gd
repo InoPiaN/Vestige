@@ -1,0 +1,90 @@
+extends SceneTree
+const Runtime=preload("res://core/module_runtime.gd")
+const Store=preload("res://core/module_store.gd")
+const Adapter=preload("res://content/record_content.gd")
+const Rules=preload("res://features/records/record_rules.gd")
+const Fixture=preload("res://tests/fixtures/record_fixture.gd")
+const Paths=preload("res://tests/fixtures/test_paths.gd")
+var failures:=0
+func check(ok: bool,label: String) -> void:
+	if ok: print("PASS: ",label)
+	else:
+		failures+=1
+		push_error(label)
+func _initialize() -> void:
+	var seed:=Fixture.seed()
+	check(Rules.valid(seed),"synthetic original copy and permit schema")
+	for field in ["original","definition"]:
+		var bad:=seed.duplicate(true)
+		bad.artifacts["synthetic.copy"][field]="missing"
+		check(not Rules.valid(bad),"invalid copy reference "+field)
+	var bad:=seed.duplicate(true)
+	bad.artifacts["synthetic.original"].original="synthetic.copy"
+	check(not Rules.valid(bad),"original cannot become cyclic copy")
+	bad=seed.duplicate(true)
+	bad.recollection="PRIVATE_CANARY"
+	check(not Rules.valid(bad),"unknown private prose field rejected")
+	bad=seed.duplicate(true)
+	bad.schema=2
+	check(not Rules.valid(bad),"future schema rejected")
+	var runtime:=Runtime.new("server")
+	var adapter:=Adapter.new(seed)
+	adapter.bind_authority("server")
+	check(runtime.register_module(adapter) and runtime.enable_module(adapter.module_id()),"existing runtime owns record aggregate")
+	var world:=Fixture.world()
+	var command: Dictionary={"id":"request_one","permission":"move","revision":0}
+	check(not adapter.request(runtime,world,"b","life_b",command,Fixture.session()),"other player denied")
+	check(not adapter.request(runtime,world,"a","old_life",command,Fixture.session()),"delayed prior life denied")
+	var session:=Fixture.session()
+	session.expires=0
+	check(not adapter.request(runtime,world,"a","life_a",command,session),"expired session denied")
+	world.people.a.x=9.0
+	check(not adapter.request(runtime,world,"a","life_a",command,Fixture.session()),"distance denied")
+	world.people.a.x=2.0
+	var path:=Paths.path("record-aggregate.json")
+	check(Store.save(runtime,path),"initial aggregate persisted")
+	var previous:=FileAccess.get_file_as_string(path)
+	check(adapter.request(runtime,world,"a","life_a",command,Fixture.session()),"authorized move committed")
+	var moved:=runtime.state_for(adapter.module_id())
+	check(moved.artifacts["synthetic.original"].location=="room_b" and moved.artifacts["synthetic.copy"].location=="room_a" and moved.artifacts.size()==2,"original moves once copy stays distinct")
+	check(moved.artifacts["synthetic.original"].discovered_at=="room_a" and moved.artifacts["synthetic.original"].owner==null,"discovery and unresolved ownership preserved")
+	check(moved.history.size()==1 and moved.progress.a.life_a.transferred==["synthetic.original"] and moved.permissions.move.status=="used","history permit and private progress commit together")
+	check(not adapter.request(runtime,world,"a","life_a",command,Fixture.session()) and runtime.state_for(adapter.module_id())==moved,"duplicate request cannot duplicate original")
+	command.id="competing_request"
+	check(not adapter.request(runtime,world,"a","life_a",command,Fixture.session()),"same revision competing request rejected")
+	DirAccess.make_dir_absolute(path+".tmp")
+	check(not Store.save(runtime,path) and FileAccess.get_file_as_string(path)==previous,"failed staging preserves prior complete disk state")
+	var restarted:=Runtime.new("server")
+	var restored_adapter:=Adapter.new(seed)
+	restored_adapter.bind_authority("server")
+	restarted.register_module(restored_adapter)
+	check(Store.restore(restarted,path) and restarted.state_for(adapter.module_id())==JSON.parse_string(JSON.stringify(seed)),"restart after failed save has no half move")
+	DirAccess.remove_absolute(path+".tmp")
+	check(Store.save(runtime,path),"retry checkpoints same aggregate without replay")
+	check(Store.restore(restarted,path) and restarted.state_for(adapter.module_id())==JSON.parse_string(JSON.stringify(moved)),"restart restores location history permission progress together")
+	restarted.enable_module(adapter.module_id())
+	check(not restored_adapter.request(restarted,world,"a","life_a",{"id":"request_one","permission":"move","revision":0},Fixture.session()),"request receipt survives restart")
+	command={"id":"read_one","permission":"read","revision":1}
+	session=Fixture.session("read")
+	session.erase("witness")
+	check(not adapter.request(runtime,world,"a","life_a",command,session),"unwitnessed access denied")
+	check(adapter.request(runtime,world,"a","life_a",command,Fixture.session("read")),"authorized witnessed observation")
+	var observed:=runtime.state_for(adapter.module_id())
+	check(observed.artifacts["synthetic.original"].location=="room_b" and observed.progress.a.life_a.observed==["synthetic.original"],"observation never removes original")
+	check(Rules.projection(observed,"b","life_b")=={"artifacts":{},"progress":{}},"other player sees no private archive")
+	check(Rules.projection(observed,"a","new_life").progress.is_empty(),"successor does not inherit private progress")
+	runtime.disable_module(adapter.module_id())
+	check(not adapter.request(runtime,world,"a","life_a",command,Fixture.session("read")) and runtime.state_for(adapter.module_id())==observed,"disable preserves data and blocks use")
+	check(runtime.enable_module(adapter.module_id()) and runtime.state_for(adapter.module_id())==observed,"reactivation preserves original and progress")
+	var client:=Runtime.new("client")
+	var ca:=Adapter.new(seed)
+	ca.bind_authority("client")
+	client.register_module(ca)
+	client.enable_module(ca.module_id())
+	check(not ca.request(client,world,"a","life_a",command,Fixture.session("read")) and not Store.save(client,path),"client cannot mutate or save authority state")
+	var corrupt:=FileAccess.open(path,FileAccess.WRITE)
+	corrupt.store_string("corrupt synthetic file")
+	corrupt.close()
+	check(not Store.save(runtime,path) and FileAccess.get_file_as_string(path)=="corrupt synthetic file","corrupt existing file is not silently overwritten")
+	for r in [runtime,restarted,client]: r.shutdown();r.free()
+	quit(0 if failures==0 else 1)

@@ -1005,6 +1005,7 @@ func refresh() -> void:
 	if market.visible: market.refresh(world,p)
 	view.world=world
 	view.player_id=me
+	view.content_markers = ContentAssembly.presentation(inspection_adapters,inspection_targets) if ensure_inspection_content() else []
 	status.text="%s\n%s · %d세" % [p.name,"주민으로 생활 중" if p.offline else "직접 조종 중",int(p.age/360)]
 	if not p.alive: status.text=p.name+"\n삶을 마쳤습니다"
 	health.value=p.hp

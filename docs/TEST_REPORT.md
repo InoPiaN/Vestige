@@ -1,3 +1,6 @@
+# P4-G 표시 회귀 — 2026-12-04
+전체1332 PASS(기존1320+신규12), FAILURES []. [로그](architecture/validation/p4g-visible/rules.txt). 기존 navigation43/입력/N/저장 검사 유지. 실제 Godot 화면5장 촬영·확인, 사람 수동 재검증 대기. ENet는 이번 미실행. [상세](handoffs/p4g-visible-story-landmarks.md).
+
 # P4 검증 결과 — 2026-12-04 마무리
 기준 P3 4f57299 /1242 PASS. 브랜치 codex/p4-chapter1-content.
 

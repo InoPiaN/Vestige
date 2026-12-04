@@ -23,3 +23,26 @@ static func targets() -> Array:
 	var result: Array = []
 	for item in CONTENT: result.append(Evidence.make_target(item.owner,item.target))
 	return result
+
+# Presentation-only metadata. Coordinates/names come from the existing domain definitions.
+# Changing a look or replacing the renderer's placeholder never changes dialogue rules.
+const PresentationBridge = preload("res://story/chapter1_bridge.gd")
+const NPC_LOOKS := {
+	"bran":{"hair":0,"hair_color":3,"skin":1,"cloth":1},
+	"sera":{"hair":1,"hair_color":2,"skin":0,"cloth":3},
+	"kael":{"hair":2,"hair_color":0,"skin":1,"cloth":2}
+}
+static func presentation(adapters_by_id: Dictionary, registered_targets: Dictionary) -> Array:
+	var result: Array = []
+	if adapters_by_id.has(Dialogue.ID):
+		for id in PresentationBridge.Dialogue.NPCS:
+			var npc: Dictionary = PresentationBridge.Dialogue.NPCS[id]
+			result.append({"kind":"npc","label":npc.name,"x":npc.x,"y":npc.y,"region":"village",
+				"radius":PresentationBridge.Dialogue.RADIUS,"key":"T","active":adapters_by_id[Dialogue.ID].available(),
+				"person":{"look":NPC_LOOKS.get(id,{}),"direction":"down","equipment":{"cloak":"traveler"}}})
+	# Public location sign only: no evidence text, source facts or undiscovered item title.
+	if registered_targets.has("last_promise"):
+		var target: Dictionary = registered_targets.last_promise
+		result.append({"kind":"landmark","label":"이렌의 집","x":target.x,"y":target.y,"region":target.region,
+			"radius":target.radius,"key":"E","active":adapters_by_id.has(target.owner) and adapters_by_id[target.owner].available()})
+	return result

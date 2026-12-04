@@ -1,3 +1,5 @@
+> 최신 (2026-12-04): P4-G 사용자 보고 표시 누락 수정. 브랜치 `codex/p4g-visible-story-landmarks`. [원인·파일·화면·검증](handoffs/p4g-visible-story-landmarks.md). 기존1320+신규12=1332 PASS. 실제 Godot 화면5장 확인, 사용자 조작 재검증 대기. 이렌 집은 임시 장소/책장 표식이며 건물 충돌 추가 없음. P5 구현 보류.
+
 > 최신 작업 (2026-12-04): **P4-G/H 검토 및 P5-A/B 설계**. 브랜치 `codex/p4-review-p5-design`, 코드 기준 `60136a0`. [QA 실행·Git 통합 검토](handoffs/p4-review-p5-plan.md), [기록 보존 설계](design/P5_RECORD_PRESERVATION.md), [에피소드 계획](design/P5_EPISODE_PLAN.md). 문서만 변경. 사람 QA NOT_RUN/결과 대기, P5 구현 미착수. 기존1320 PASS는 P4 실행 결과, 이번 Core 정적 경계 PASS. push/merge 없음. 아래는 이전 기록이다.
 
 > 최신 작업 (2026-12-04): **P4-A~F 제1장 콘텐츠 연결·가이드·수동 QA 준비**. 브랜치 `codex/p4-chapter1-content`. A cf9b1ef / B f37a37b / C 62c0d7c / D 8a64893 / E 58367c6 / F는 이 안내 포함 커밋. [최종 보고](handoffs/p4-chapter1-content.md). 신규78/전체1320 PASS, 실제 ENet PASS. [콘텐츠 가이드](CONTENT_AUTHORING_GUIDE.md), [수동 QA](MANUAL_QA_CHAPTER1.md). 사람의 QA는 NOT_RUN, 실행기 smoke만 확인. Core/원본규칙/v23 변경 없음. 일반 명령 권한·Steam 인증·새 장 자동 연결·대화 거절 UX는 후속. 아래는 과거 기록이다.

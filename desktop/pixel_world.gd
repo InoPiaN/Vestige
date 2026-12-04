@@ -4,6 +4,8 @@ const CharacterMotion=preload("res://animation.gd")
 const Rules=preload("res://world.gd")
 var world: Dictionary={}
 var player_id: String=""
+# Public presentation records injected by the composition root, never private story state.
+var content_markers: Array = []
 var clock:=0.0
 var terrain: ImageTexture
 var font: Font
@@ -238,6 +240,7 @@ func _draw() -> void:
 	for id in world.people:
 		var p: Dictionary=world.people[id]
 		if p.get("room","village")=="village": hero(p.x*16,p.y*16,p,id!=player_id)
+	draw_content_markers()
 	# Subtle night tint; never hides gameplay silhouettes.
 	var night: float=clampf(-sin((Rules.Travel.Life.hour(world.time)-6)/24*TAU),0,1)
 	draw_rect(Rect2(0,0,480,320),Color(0.025,0.05,0.12,night*0.12))
@@ -386,3 +389,35 @@ func draw_travel() -> void:
 
 	var night: float=clampf(-sin((Rules.Travel.Life.hour(world.time)-6)/24*TAU),0,1)
 	draw_rect(Rect2(0,0,480,320),Color(0.025,0.05,0.12,night*0.12))
+
+# Existing 16px world transform and character painter; no content names/IDs here.
+func marker_hint(marker: Dictionary) -> String:
+	var person: Dictionary = world.get("people",{}).get(player_id,{})
+	if person.is_empty() or not person.get("alive",false) or person.get("offline",true): return ""
+	if person.get("room","village") != marker.region: return ""
+	if Vector2(person.x,person.y).distance_to(Vector2(marker.x,marker.y)) >= marker.radius: return ""
+	if not marker.active: return "지금은 이용 불가"
+	return marker.key + (" · 대화" if marker.kind=="npc" else " · 조사")
+
+func draw_content_markers() -> void:
+	for marker in content_markers:
+		if marker.region != "village": continue
+		var x: float = marker.x * 16.0
+		var y: float = marker.y * 16.0
+		if marker.kind=="npc":
+			hero(x,y,marker.person,true)
+		else:
+			# Small entrance bookshelf/sign, not a new solid house footprint.
+			box(x-7,y-9,14,12,"584932")
+			box(x-6,y-8,12,1,"c3ad7b")
+			for i in range(4): box(x-5+i*3,y-6,2,6,"998466")
+			box(x-7,y+1,14,2,"c3ad7b")
+		var label: String = marker.label
+		var width: float = font.get_string_size(label,HORIZONTAL_ALIGNMENT_LEFT,-1,10).x
+		draw_rect(Rect2(x-width/2-3,y-33,width+6,14),Color("18231e"))
+		draw_string(font,Vector2(x-width/2,y-22),label,HORIZONTAL_ALIGNMENT_LEFT,-1,10,Color("f2dfae"))
+		var hint := marker_hint(marker)
+		if not hint.is_empty():
+			var hint_width: float = font.get_string_size(hint,HORIZONTAL_ALIGNMENT_LEFT,-1,9).x
+			draw_rect(Rect2(x-hint_width/2-2,y+5,hint_width+4,13),Color("18231e"))
+			draw_string(font,Vector2(x-hint_width/2,y+15),hint,HORIZONTAL_ALIGNMENT_LEFT,-1,9,Color("f2dfae"))

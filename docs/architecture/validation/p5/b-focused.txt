@@ -1,0 +1,22 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)
+PASS: legacy v23 without records remains valid
+PASS: failed writer changes neither world nor existing disk
+ERROR: 월드 저장 실패: /var/folders/9l/vqxm2t6d3zz9z8nm7jzkqj600000gn/T/vestige-fixture-39822-232784/records-world.json
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] checkpoint (res://world.gd:514)
+       [1] save_world (res://world.gd:500)
+       [2] commit (res://features/records/record_archive.gd:31)
+       [3] _initialize (res://tests/test_record_world_store.gd:25)
+PASS: real staging failure leaves complete previous state
+PASS: single world checkpoint commits optional aggregate
+PASS: legacy world and full aggregate restored together
+PASS: stale concurrent revision cannot overwrite
+PASS: network redaction removes archive and private progress
+PASS: new life does not inherit old flags
+PASS: unknown archive schema rejected before repair
+PASS: freeform recollection cannot enter flags
+PASS: existing backup recovers whole earlier state without half archive

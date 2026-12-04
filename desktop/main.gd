@@ -8,6 +8,7 @@ const Chapter1Investigation=preload("res://story/chapter1_investigation.gd")
 const Chapter1BoardPanel=preload("res://story/evidence_board_panel.gd")
 const ContentBinding = preload("res://content/content_binding.gd")
 const InspectionTargets = preload("res://content/inspection_targets.gd")
+const RecordArchive = preload("res://features/records/record_archive.gd")
 const ContentAssembly = preload("res://story/chapter1_content_assembly.gd")
 var inspection_adapters: Dictionary = {}
 var inspection_targets: Dictionary = {}
@@ -280,6 +281,7 @@ func send_snapshot(peer: int) -> void:
 	if not can_send_to_peer(peer): return
 	var snapshot: Dictionary=world.duplicate(true)
 	Rules.Investigation.redact(snapshot,peers[peer])
+	RecordArchive.redact(snapshot,peers[peer],String(world.people[peers[peer]].life))
 	for id in snapshot.people:
 		if id!=peers[peer]:
 			snapshot.people[id].journal=[]

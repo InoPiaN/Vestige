@@ -43,5 +43,9 @@ func run() -> void:
 	var reply:=game.record_open_authority(actor,life)
 	game.inspection_runtime.disable_module(Data.ID);game.inspection_runtime.enable_module(Data.ID)
 	check(game.record_choose_authority(actor,life,reply.token,"review").is_empty(),"disable reenable invalidates issued sessions")
+	game.show_record_episode(game.record_open_authority(actor,life))
+	var closing_token: String=game.local_record_token
+	game.finish_chapter1_dialogue()
+	check(not game.record_sessions.has(actor) and game.local_record_token.is_empty() and game.record_choose_authority(actor,life,closing_token,"review").is_empty(),"closing panel revokes transient record session")
 	game.mode="menu";game.queue_free();await process_frame
 	quit(0 if failures==0 else 1)

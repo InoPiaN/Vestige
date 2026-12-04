@@ -22,3 +22,8 @@ record_rules + 기존 InteractionContent 기반 record_content. 원본/사본 �
 등록 목록에 provisional.storm_records 하나 추가. 기존 Runtime/Binding 수명, main 세션·모달·버튼·E/T/N, PixelWorld 공통 marker 재사용. NPC T→자료 보존 의뢰 버튼, 빈집 E, N에 다음 행동. 새 전역Manager/Core 수정 없음. 기존 E NPC 대화 fallback은 유지.
 서버는 peer→actor/life→token/expiry/location/choice/revision/활성generation 검증 후 후보 world를 저장하고 원장을 적용한다. UI에 transient draft만 보내며 snapshot 원장은 제거. 이동·재접속·비활성화/재활성화는 입회 세션을 무효화. 새 RPC는 기존 RPC를 교체하지 않는다. 미확정 행위자/기관명·명칭을 자동 생성하지 않는다.
 관련UI18검사 PASS. 최초 일반 NPC 대화는 기존 방문 이벤트를 생성하므로 그 직후를 기준으로 P5 회상 비기록을 비교한다. 이전 '전체 events 무조건 빈 값' 가정은 기존 기능을 삭제하는 대신 테스트 기준을 수정했다.
+
+## E 검증 완료 범위
+최종 전체1423 PASS = 최신 P4 1332 + P5 91. 신규 세부: record_preservation32, record_world_store11, record_episode28, record_episode_ui19, 기존 presentation의 새 장소1. 기존1320도 포함한다. 전체 FAILURES []. UI의 기존 방문 이벤트 기준 수정 후 최종 전체를 재실행했다. 추가로 창 닫기 시 transient 입회 token 해제/서버 end RPC를 보강했다.
+실제 ENet: 별도 서버와 두 클라이언트, 현재 actor/life 세션, 동시 중복 이관 1회 적용, 관찰자 비공개, 서버 프로세스 종료·재시작 후 재접속, 새 생애의 지연 요청 거절 PASS. fixture 전용 위치 이동은 실제 사람의 보행으로 간주하지 않는다. 기존 제1장 ENet도 별도 결과로 보존한다.
+권한 호출은 한 서버 프로세스 main thread에서 직렬 처리한다. 두 서버가 같은 저장을 동시에 쓰는 운영은 지원하지 않는다. 파일 flush/rename·기존 backup 계약 이상 fsync/전원 장애 보장을 새로 주장하지 않는다.

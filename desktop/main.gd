@@ -478,6 +478,10 @@ func show_chapter1_dialogue(reply: Dictionary, token: String) -> void:
 	dialogue_buttons.show()
 
 func finish_chapter1_dialogue() -> void:
+	if not local_record_token.is_empty():
+		if mode=="client": record_episode_end.rpc_id(1,local_record_token)
+		elif mode=="single": record_sessions.erase(me)
+	local_record_token=""
 	local_dialogue_session.clear()
 	if mode=="client" and not dialogue_session_token.is_empty():
 		chapter1_dialogue_end.rpc_id(1,dialogue_session_token)
@@ -1571,3 +1575,10 @@ func show_record_episode(reply: Dictionary) -> void:
 		button.pressed.connect(func(): choose_record_episode(key))
 		dialogue_buttons.add_child(button)
 	dialogue_buttons.show()
+
+@rpc("any_peer","call_remote","reliable")
+func record_episode_end(token: String) -> void:
+	var peer:=multiplayer.get_remote_sender_id()
+	if mode!="server" or not peers.has(peer): return
+	var actor: String=peers[peer]
+	if record_sessions.get(actor,{}).get("token","")==token and not token.is_empty(): record_sessions.erase(actor)

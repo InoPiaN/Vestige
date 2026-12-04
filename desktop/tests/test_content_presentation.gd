@@ -15,7 +15,7 @@ func run() -> void:
 	game.set_physics_process(false)
 	game.save_path = Paths.path("presentation.json")
 	game.start_single()
-	check(game.view.content_markers.size()==4,"normal single initialization supplies public presentation records")
+	check(game.view.content_markers.size()==5,"normal single initialization supplies public presentation records")
 	var before: Dictionary = game.world.duplicate(true)
 	var markers: Array = Assembly.presentation(game.inspection_adapters,game.inspection_targets)
 	check(game.world==before,"presentation does not change saved world state")

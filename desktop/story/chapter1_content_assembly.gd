@@ -1,5 +1,6 @@
 extends RefCounted
 ## Explicit approved content list; adding a legacy evidence row needs no Core or main edits.
+const RecordEpisode = preload("res://story/record_episode.gd")
 const Evidence = preload("res://story/chapter1_evidence_content.gd")
 const Dialogue = preload("res://story/chapter1_dialogue_content.gd")
 const Inference = preload("res://story/chapter1_inference_content.gd")
@@ -11,11 +12,11 @@ const CONTENT := [
 	{"owner":"chapter1.tool","target":"device_key","logical":"E13"}
 ]
 static func definitions() -> Array:
-	var result: Array = [Dialogue.definition(),Inference.definition()]
+	var result: Array = [Dialogue.definition(),Inference.definition(),RecordEpisode.definition()]
 	for item in CONTENT: result.append(Evidence.make_definition(item.owner,item.logical))
 	return result
 static func adapters() -> Dictionary:
-	var result := {Dialogue.ID:Dialogue.new(),Inference.ID:Inference.new()}
+	var result := {Dialogue.ID:Dialogue.new(),Inference.ID:Inference.new(),RecordEpisode.Data.ID:RecordEpisode.new()}
 	result[Dialogue.ID].review_content = result[Inference.ID]
 	for item in CONTENT: result[item.owner] = Evidence.new(item.owner,item.target)
 	return result
@@ -40,6 +41,9 @@ static func presentation(adapters_by_id: Dictionary, registered_targets: Diction
 			result.append({"kind":"npc","label":npc.name,"x":npc.x,"y":npc.y,"region":"village",
 				"radius":PresentationBridge.Dialogue.RADIUS,"key":"T","active":adapters_by_id[Dialogue.ID].available(),
 				"person":{"look":NPC_LOOKS.get(id,{}),"direction":"down","equipment":{"cloak":"traveler"}}})
+	if adapters_by_id.has(RecordEpisode.Data.ID):
+		var at := RecordEpisode.Data.point("house")
+		result.append({"kind":"landmark","label":RecordEpisode.Data.LABELS.house,"x":at.x,"y":at.y,"region":at.region,"radius":at.radius,"key":"E","active":adapters_by_id[RecordEpisode.Data.ID].available()})
 	# Public location sign only: no evidence text, source facts or undiscovered item title.
 	if registered_targets.has("last_promise"):
 		var target: Dictionary = registered_targets.last_promise

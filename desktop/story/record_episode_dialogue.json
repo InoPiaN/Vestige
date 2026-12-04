@@ -1,0 +1,330 @@
+{
+  "accept": [
+    {
+      "technical_id": "provisional.dialogue.accept.0",
+      "text": "세라: “마을에 예전에 복구된 집이 하나 있어요. 지금은 비어 있지만 관리되고 있죠.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 839,
+      "decisions": [
+        "DEC-02L",
+        "DEC-02N",
+        "DEC-02O"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.accept.1",
+      "text": "세라: “무언가 특별한 걸 찾으라는 뜻은 아니에요. 남겨진 자료가 무엇인지, 어디서 확인했는지 목록으로 정리하고 싶어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 843,
+      "decisions": [
+        "DEC-02L",
+        "DEC-02N",
+        "DEC-02O"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.accept.2",
+      "text": "세라: “네. 읽히는 글자는 읽힌 대로, 알 수 없는 것은 알 수 없다고 적어 주세요. 짐작으로 빈칸을 채울 필요는 없어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 847,
+      "decisions": [
+        "DEC-02L",
+        "DEC-02N",
+        "DEC-02O"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "recall": [
+    {
+      "technical_id": "provisional.dialogue.recall.0",
+      "text": "브란: “그 집에 그런 기록이 남았나... 그날은 무너진 집과 묘비를 두고 이렌과 생각이 달랐지.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 869,
+      "decisions": [
+        "DEC-02",
+        "DEC-02A",
+        "DEC-02B",
+        "DEC-02C",
+        "DEC-02D"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.recall.1",
+      "text": "브란: “둘 다 지키려는 게 있었네. 결국 일은 끝냈지만, 서로의 이야기를 끝까지 듣지는 못했어.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 873,
+      "decisions": [
+        "DEC-02",
+        "DEC-02A",
+        "DEC-02B",
+        "DEC-02C",
+        "DEC-02D"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "report": [
+    {
+      "technical_id": "provisional.dialogue.report.0",
+      "text": "세라: “확인된 내용을 정리했어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1260,
+      "decisions": [
+        "DEC-02P",
+        "DEC-02U",
+        "DEC-02V"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.report.1",
+      "text": "세라는 목록을 덮는다.",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1262,
+      "decisions": [
+        "DEC-02P",
+        "DEC-02U",
+        "DEC-02V"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "report_shared": [
+    {
+      "technical_id": "provisional.dialogue.report_shared.0",
+      "text": "세라: “발견한 자료와 출처는 여기까지 정리했어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1210,
+      "decisions": [
+        "DEC-02P",
+        "DEC-02S",
+        "DEC-02T",
+        "DEC-02U",
+        "DEC-02V"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.report_shared.1",
+      "text": "세라가 듣는다. 목록을 덮으려던 손이 잠깐 멈춘다.",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1274,
+      "decisions": [
+        "DEC-02P",
+        "DEC-02S",
+        "DEC-02T",
+        "DEC-02U",
+        "DEC-02V"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.report_shared.2",
+      "text": "세라는 기록을 추가하지 않는다. 잠시 뒤 목록을 덮는다.",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1278,
+      "decisions": [
+        "DEC-02P",
+        "DEC-02S",
+        "DEC-02T",
+        "DEC-02U",
+        "DEC-02V"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "share": [
+    {
+      "technical_id": "provisional.dialogue.share.0",
+      "text": "세라가 듣는다. 목록을 덮으려던 손이 잠깐 멈춘다.",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1274,
+      "decisions": [
+        "DEC-02Q",
+        "DEC-02R",
+        "DEC-02S",
+        "DEC-02T"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.share.1",
+      "text": "세라: “……그랬군요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1276,
+      "decisions": [
+        "DEC-02Q",
+        "DEC-02R",
+        "DEC-02S",
+        "DEC-02T"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "permit": [
+    {
+      "technical_id": "provisional.dialogue.permit.0",
+      "text": "세라: “맞아요. 원본의 이동은 다른 문제예요. 마을의 공식 기록·보존 담당 주체에게서 받은 서면 허가를 먼저 확인해야 해요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1438,
+      "decisions": [
+        "DEC-02W",
+        "DEC-02X",
+        "DEC-02Y"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.permit.1",
+      "text": "세라: “그렇다면 허가된 범위에서 옮기죠. 처음 발견된 곳은 복구된 집이었다는 것도 빠뜨리지 말고요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1444,
+      "decisions": [
+        "DEC-02W",
+        "DEC-02X",
+        "DEC-02Y"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "transfer": [
+    {
+      "technical_id": "provisional.dialogue.transfer.0",
+      "text": "세라: “허가서의 원본은 발급한 쪽에 남겨 둬야겠죠. 이쪽에는 확인할 수 있는 사본을 보관하겠어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1495,
+      "decisions": [
+        "DEC-02W",
+        "DEC-02Z"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.transfer.1",
+      "text": "세라: “어디서 발견했고, 누구의 승인을 거쳐, 지금 어디에 보관하는지 각각 확인할 수 있도록 남겨 두죠.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1499,
+      "decisions": [
+        "DEC-02W",
+        "DEC-02Z"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "review": [
+    {
+      "technical_id": "provisional.dialogue.review.0",
+      "text": "세라: “원본은 이곳에 보관하고 있어요. 다시 확인하려면 제가 함께 있는 자리에서 살펴보죠.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1546,
+      "decisions": [
+        "DEC-02AA"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.review.1",
+      "text": "세라: “그건 자료 목록에 남아 있어요. 발견 장소와 이후에 옮긴 보관 장소를 나눠 두었죠.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1550,
+      "decisions": [
+        "DEC-02AA"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ],
+  "observe": [
+    {
+      "technical_id": "provisional.dialogue.observe.0",
+      "text": "플레이어: “여기 가장자리를 봐 주세요. 처음 집에서 확인할 때는 이 부분을 그냥 지나쳤어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1634,
+      "decisions": [
+        "DEC-02AB",
+        "DEC-02AC"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.observe.1",
+      "text": "[탁본 가장자리의 오래된 마모 또는 찢김으로 보이는 손상 한 부분을 살핀다.]",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1636,
+      "decisions": [
+        "DEC-02AB",
+        "DEC-02AC"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.observe.2",
+      "text": "세라: “손상된 부분이 있군요. 지금 확인할 수 있는 것은 그 상태까지예요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1638,
+      "decisions": [
+        "DEC-02AB",
+        "DEC-02AC"
+      ],
+      "canon_status": "approved_premise_only"
+    },
+    {
+      "technical_id": "provisional.dialogue.observe.3",
+      "text": "세라: “그럴 수도 있다고 생각할 순 있겠죠. 하지만 누가, 언제, 어떻게 그랬는지는 이 자국만으로 알 수 없어요.”",
+      "status": "draft",
+      "source": "docs/story/CHAPTER1_BRAN_IRENE_STORM_SCENE_DRAFT.md",
+      "source_revision": "ad81304aceacdb8e0808bcbee8859e7926408b73",
+      "source_line": 1642,
+      "decisions": [
+        "DEC-02AB",
+        "DEC-02AC"
+      ],
+      "canon_status": "approved_premise_only"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)
+PASS: visible episode session accept
+PASS: visible episode session enter
+PASS: visible episode session list
+PASS: visible episode session discover
+PASS: visible episode session recall
+PASS: existing draft recall rendered transiently
+PASS: visible episode session share
+PASS: visible episode session report
+PASS: visible episode session permit
+PASS: visible episode session transfer
+PASS: visible episode session review
+PASS: UI completes authorized episode
+PASS: UI never appends private recall to event journal
+PASS: private draft prose absent from persisted file
+PASS: N shows objective completion not private recall
+PASS: UI transport rejects delayed old life
+PASS: UI transport rejects forged session
+PASS: disable reenable invalidates issued sessions

@@ -28,7 +28,7 @@ func _initialize() -> void:
 		if next.is_empty(): quit(1);return
 		w.record_archive=next
 	var saved:=JSON.stringify(w.record_archive)
-	check(not saved.contains(Data.SUMMARY) and not saved.contains("폭풍") and not saved.contains("침묵"),"recollection prose absent from archive")
+	check(not saved.contains(Data.scene("recall")) and not saved.contains("폭풍") and not saved.contains("침묵"),"recollection prose absent from archive")
 	check(w.people.a.events==original_events and w.people.a.journal==original_journal,"episode produces no journal or event prose")
 	check(act(e,w,"transfer","house").is_empty(),"second transfer denied")
 	check(act(e,w,"observe","sera").is_empty(),"observation requires transient witness")
@@ -52,6 +52,17 @@ func _initialize() -> void:
 		check(Archive.project(other,"a",other.people.a.life).flags.get("reported",false),"report independent of sharing: "+mode)
 	var at:=Data.point("house")
 	check(World.walkable(Vector2(at.x,at.y)),"provisional house target avoids existing solid buildings")
+	var travel:=World.fresh();World.born(travel,"walker","Synthetic")
+	var reached:=true
+	for point in [Vector2(17,9),Vector2(17,4)]:
+		while World.pos(travel.people.walker).distance_to(point)>0.01:
+			var before:=World.pos(travel.people.walker)
+			var delta: Vector2=(point-before).limit_length(0.5)
+			World.move(travel,"walker",delta.normalized(),delta.length()/3.2)
+			if World.pos(travel.people.walker).distance_to(before+delta)>0.01:
+				reached=false;break
+		if not reached:break
+	check(reached,"real World.move route reaches provisional house from spawn")
 	e.on_disable()
 	check(act(e,w,"review","sera").is_empty(),"inactive episode rejects new actions")
 	quit(0 if failures==0 else 1)

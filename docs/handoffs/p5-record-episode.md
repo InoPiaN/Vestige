@@ -16,3 +16,9 @@ record_rules + 기존 InteractionContent 기반 record_content. 원본/사본 �
 
 ## C 구현·관련 검증 완료
 사용자가 provisional 기술 ID/요약 안내/임시 위치·추상 허가 주체 연결을 명시 승인했다. record_episode_data는 표현/좌표, record_episode는 상태 전환을 분리한다. 정본 증거 ID 추가 없음. 임시 집17,4는 World.walkable 확인. 실제 내부방 신규 건설이 아니라 허가 확인 뒤 조사하는 장소 프록시다. 보고/공유 플래그 독립, 회상은 transient 결과에만 사용 예정. 허가 문서 원본/사본과 탁본은 별도 실물. 이관은 원본 하나만 이동. 관련27검사 PASS. 생애별 첫 관찰, 공유는 보고 후에도 선택 가능, 다른 사람이 먼저 이관하면 현 보관 확인으로 진행하는 기술 정책을 적용한다. 관계/책임/결말 사실로 확대하지 않는다.
+
+## D 입력·화면·기존 초안 연결
+사용자 정정에 따라 ad81304의 인물집/지식트리/관계 장면/폭풍 장면을 git show로 확인. 초기 후보B/C·날 선 말 중심 초기안·E01로 상세 회상 해금·허가 전 원본을 들고 보여주는 연출·제작자/손상 원인 추측은 제외. 승인 결정과 부합하는 기존22개 대사/행동 발췌만 JSON에 정확한 원문으로 보존했다. 행마다 source/revision/line/decisions/status=draft/canon_status=approved_premise_only. 원문 없는 단계는 짧은 진행 안내. 최초 의뢰에서 탁본을 미리 언급하지 않는다. 관찰의 공식/수첩 기록 위치(AD)는 미확정이므로 새 E항목/손상 문구 저장 없이 관찰 완료 플래그만 유지.
+등록 목록에 provisional.storm_records 하나 추가. 기존 Runtime/Binding 수명, main 세션·모달·버튼·E/T/N, PixelWorld 공통 marker 재사용. NPC T→자료 보존 의뢰 버튼, 빈집 E, N에 다음 행동. 새 전역Manager/Core 수정 없음. 기존 E NPC 대화 fallback은 유지.
+서버는 peer→actor/life→token/expiry/location/choice/revision/활성generation 검증 후 후보 world를 저장하고 원장을 적용한다. UI에 transient draft만 보내며 snapshot 원장은 제거. 이동·재접속·비활성화/재활성화는 입회 세션을 무효화. 새 RPC는 기존 RPC를 교체하지 않는다. 미확정 행위자/기관명·명칭을 자동 생성하지 않는다.
+관련UI18검사 PASS. 최초 일반 NPC 대화는 기존 방문 이벤트를 생성하므로 그 직후를 기준으로 P5 회상 비기록을 비교한다. 이전 '전체 events 무조건 빈 값' 가정은 기존 기능을 삭제하는 대신 테스트 기준을 수정했다.

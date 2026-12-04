@@ -2,6 +2,13 @@ extends "res://content/interaction_content.gd"
 const Data=preload("res://story/record_episode_data.gd")
 const Archive=preload("res://features/records/record_archive.gd")
 const Records=preload("res://features/records/record_rules.gd")
+var generation := 0
+func on_enable() -> bool:
+	generation += 1
+	return super.on_enable()
+func on_disable() -> void:
+	generation += 1
+	super.on_disable()
 func module_id() -> String: return Data.ID
 func adapter_key() -> String: return "provisional.storm_records_adapter"
 static func definition() -> Dictionary:
@@ -34,12 +41,12 @@ static func options(view: Dictionary,station: String,witness: bool=false) -> Arr
 static func guidance(view: Dictionary) -> String:
 	var f: Dictionary=view.get("flags",{})
 	if not f.get("accepted",false): return "세라에게 정식 자료 목록 조사 의뢰를 받으세요."
-	if not f.get("discovered",false): return "관리 중인 빈집(임시 위치 17,4)에서 출입 허가를 확인하고 목록·탁본을 조사하세요."
+	if not f.get("discovered",false): return "관리 중인 빈집(임시 위치 17,4)에서 출입 허가를 확인하고 남겨진 자료 목록을 작성하세요."
 	if not f.get("reported",false): return "세라에게 목록을 보고하세요. 브란의 회상 확인과 공유는 선택이며 보고 완료와 독립적입니다."
 	if not f.get("permitted",false): return "세라 보관 공간에서 공식 서면 반출 허가 사본을 확인하세요."
 	if not f.get("transferred",false): return "빈집에서 원본을 이관하거나, 이미 이관된 경우 세라에게 보관을 확인하세요."
 	if not f.get("observed",false): return "세라에게 입회 재열람을 요청하세요."
-	return "자료 보존 절차 완료. 기록된 물리적 관찰만 확인됐으며 손상 원인은 미확정입니다."
+	return "자료 보존 절차 완료. 물리적 특징을 확인했으며 손상 원인은 미확정입니다."
 static func artifact(definition_id: String, location: String, custodian: String, form: String="original", original: String="") -> Dictionary:
 	return {"definition":definition_id,"form":form,"original":original,"discovered_at":location,"location":location,"author":null,"issuer":null,"owner":null,"custodian":custodian,"visibility":"private"}
 func prepare(world: Dictionary,actor: String,life: String,action: String,revision: int,station: String,witness: bool=false) -> Dictionary:

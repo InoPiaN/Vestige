@@ -8,6 +8,9 @@ const Chapter1Investigation=preload("res://story/chapter1_investigation.gd")
 const Chapter1BoardPanel=preload("res://story/evidence_board_panel.gd")
 const ContentBinding = preload("res://content/content_binding.gd")
 const InspectionTargets = preload("res://content/inspection_targets.gd")
+const RecordEpisode = preload("res://story/record_episode.gd")
+var record_sessions: Dictionary = {}
+var local_record_token: String = ""
 const RecordArchive = preload("res://features/records/record_archive.gd")
 const ContentAssembly = preload("res://story/chapter1_content_assembly.gd")
 var inspection_adapters: Dictionary = {}
@@ -182,6 +185,7 @@ func start_server() -> void:
 	print("Vestige server ready · UDP 27180 · ",ProjectSettings.globalize_path(save_path))
 
 func disconnected(peer: int) -> void:
+	if peers.has(peer): record_sessions.erase(peers[peer])
 	dialogue_sessions.erase(peer)
 	chapter1_reconstruct_recent.erase(peer)
 	chapter1_reconstruct_seen.erase(peer)
@@ -313,6 +317,7 @@ func movement(direction: Vector2) -> void:
 				inputs[peer]=Vector2.ZERO
 				return
 			dialogue_sessions.erase(peer)
+		if direction.length_squared()>0: record_sessions.erase(peers[peer])
 		inputs[peer]=direction.limit_length()
 
 @rpc("any_peer","call_remote","reliable")
@@ -465,6 +470,11 @@ func show_chapter1_dialogue(reply: Dictionary, token: String) -> void:
 		button.text=String(choice.text)
 		button.pressed.connect(func(): choose_chapter1_option(choice_id))
 		dialogue_buttons.add_child(button)
+	if RecordEpisode.nearby(world,me) in ["sera","bran"]:
+		var archive_button:=Button.new()
+		archive_button.text="빈집 자료 보존 의뢰"
+		archive_button.pressed.connect(open_record_episode)
+		dialogue_buttons.add_child(archive_button)
 	dialogue_buttons.show()
 
 func finish_chapter1_dialogue() -> void:
@@ -568,6 +578,7 @@ func _physics_process(dt: float) -> void:
 		if not chapter1_board.visible and not panel.visible and not dressing.visible and not bag.visible and not chest.visible and not planner.visible and not bench.visible and not market.visible and not forge.visible and not armor_bench.visible and not professions.visible and not travel.visible and not requests.visible:
 			d=Vector2(float(Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT))-float(Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)),float(Input.is_physical_key_pressed(KEY_S) or Input.is_physical_key_pressed(KEY_DOWN))-float(Input.is_physical_key_pressed(KEY_W) or Input.is_physical_key_pressed(KEY_UP))).limit_length()
 		if mode=="single":
+			if d.length_squared()>0: record_sessions.erase(me)
 			Rules.move(world,me,d,dt)
 			Rules.tick(world,dt)
 			refresh()
@@ -728,6 +739,9 @@ func inspect_chapter1(actor: String, target: String, request_life: String="") ->
 	return Chapter1Interaction.execute(world, actor, target, mode, life)
 
 func interact() -> void:
+	if RecordEpisode.nearby(world,me)=="house":
+		open_record_episode()
+		return
 	if not ensure_inspection_content():
 		message("콘텐츠를 준비하지 못했습니다.")
 		return
@@ -1047,6 +1061,7 @@ func refresh() -> void:
 			var npc_name: String=String(Chapter1.Dialogue.NPCS[npc_id].name)
 			prompt.text=("E/T · "+npc_name+"와 대화") if t.is_empty() else (prompt.text+"   T · "+npc_name+"와 대화")
 
+	if RecordEpisode.nearby(world,me)=="house": prompt.text="E · 관리 중인 빈집 조사 (임시 위치)   N · 현재 의뢰"
 	if Rules.Interior.inside(p):
 		var furniture:=Rules.Interior.nearby(p)
 		prompt.text="E · "+Rules.Interior.OBJECTS[furniture].name if not furniture.is_empty() else "언덕집 · 가구 가까이에서 E / 아래쪽 문으로 나가기"
@@ -1110,7 +1125,7 @@ func show_pages(text: String) -> void:
 
 func open_chapter1_notebook() -> void:
 	if world.is_empty() or not world.people.has(me): return
-	show_pages(Chapter1.notebook(world,me))
+	show_pages(Chapter1.notebook(world,me)+"\n\n자료 보존 의뢰\n"+RecordEpisode.guidance(record_view()))
 	if Chapter1.allowed(world,me):
 		chapter1_board_button.show()
 
@@ -1469,3 +1484,90 @@ func open_requests(board_view: bool=false) -> void:
 				break
 	requests.refresh(world,world.people[me])
 	requests.show()
+
+# P5 transport glue: session issuance uses authenticated identity and current proximity.
+func record_view() -> Dictionary:
+	if mode=="client": return world.get("record_archive_view",{})
+	return RecordArchive.project(world,me,String(world.get("people",{}).get(me,{}).get("life","")))
+
+func record_response(actor: String,life: String,station: String,text: String="",witness: bool=false) -> Dictionary:
+	var view:=RecordArchive.project(world,actor,life)
+	var choices:=RecordEpisode.options(view,station,witness)
+	var token:=Crypto.new().generate_random_bytes(12).hex_encode()
+	record_sessions[actor]={"actor_id":actor,"life_id":life,"station":station,"token":token,"expires_at":Time.get_ticks_msec()+60000,"choices":choices,"revision":view.revision,"witness":witness,"generation":inspection_adapters[RecordEpisode.Data.ID].generation}
+	return {"token":token,"station":station,"choices":choices,"text":text,"guidance":RecordEpisode.guidance(view)}
+
+func record_open_authority(actor: String,life: String) -> Dictionary:
+	if not ensure_inspection_content(): return {}
+	var adapter=inspection_adapters.get(RecordEpisode.Data.ID)
+	if adapter==null or not adapter._allowed(world,actor,life): return {}
+	var station:=RecordEpisode.nearby(world,actor)
+	if station.is_empty(): return {}
+	return record_response(actor,life,station)
+
+func record_choose_authority(actor: String,life: String,token: String,action: String) -> Dictionary:
+	if not ensure_inspection_content() or not record_sessions.has(actor): return {}
+	var session: Dictionary=record_sessions[actor]
+	if session.token!=token or session.life_id!=life or session.actor_id!=actor or Time.get_ticks_msec()>=session.expires_at: return {}
+	if not action in session.choices or RecordEpisode.nearby(world,actor)!=session.station: return {}
+	var adapter=inspection_adapters.get(RecordEpisode.Data.ID)
+	if adapter==null or adapter.generation!=session.generation: return {}
+	var candidate: Dictionary=adapter.prepare(world,actor,life,action,int(session.revision),session.station,session.witness)
+	if candidate.is_empty(): return record_response(actor,life,session.station,"상태가 바뀌어 요청을 취소했습니다. 다시 확인해 주세요.")
+	if candidate.get("review",false):
+		return record_response(actor,life,session.station,RecordEpisode.Data.scene("review"),true)
+	if not RecordArchive.commit(world,candidate,save_path,Rules.save_world):
+		return record_response(actor,life,session.station,"저장하지 못해 행동을 적용하지 않았습니다. 다시 시도해 주세요.")
+	var flags:=RecordArchive.flags(candidate,actor,life)
+	var text:=RecordEpisode.Data.scene(action,flags.get("shared",false))
+	if text.is_empty(): text="진행 안내 · "+String(RecordEpisode.Data.ACTIONS.get(action,"확인"))+" 완료"
+	return record_response(actor,life,session.station,text)
+
+@rpc("any_peer","call_remote","reliable")
+func record_episode_open(life: String) -> void:
+	var peer:=multiplayer.get_remote_sender_id()
+	if not inspection_request_allowed(peer,life): return
+	var reply:=record_open_authority(peers[peer],life)
+	if not reply.is_empty() and can_send_to_peer(peer): record_episode_reply.rpc_id(peer,reply)
+
+@rpc("any_peer","call_remote","reliable")
+func record_episode_choose(life: String,token: String,action: String) -> void:
+	var peer:=multiplayer.get_remote_sender_id()
+	if not inspection_request_allowed(peer,life): return
+	var reply:=record_choose_authority(peers[peer],life,token,action)
+	if not reply.is_empty() and can_send_to_peer(peer):
+		record_episode_reply.rpc_id(peer,reply)
+		send_snapshot(peer)
+
+@rpc("authority","call_remote","reliable")
+func record_episode_reply(reply: Dictionary) -> void:
+	if mode=="client": show_record_episode(reply)
+
+func open_record_episode() -> void:
+	if not dialogue_npc.is_empty() or not dialogue_session_token.is_empty(): finish_chapter1_dialogue()
+	if world.is_empty() or not world.people.has(me): return
+	var life: String=world.people[me].life
+	if mode=="client": record_episode_open.rpc_id(1,life)
+	elif mode=="single": show_record_episode(record_open_authority(me,life))
+
+func choose_record_episode(action: String) -> void:
+	if world.is_empty() or not world.people.has(me): return
+	var life: String=world.people[me].life
+	if mode=="client": record_episode_choose.rpc_id(1,life,local_record_token,action)
+	elif mode=="single":
+		show_record_episode(record_choose_authority(me,life,local_record_token,action))
+		refresh()
+
+func show_record_episode(reply: Dictionary) -> void:
+	if reply.is_empty():
+		message("현재 이 의뢰를 이용할 수 없습니다.")
+		return
+	show_pages(String(RecordEpisode.Data.LABELS.get(reply.station,"자료 보존"))+"\n────────────────────\n\n"+String(reply.text)+"\n\n"+String(reply.guidance))
+	local_record_token=reply.token
+	for action in reply.choices:
+		var key: String=action
+		var button:=Button.new()
+		button.text=RecordEpisode.Data.ACTIONS.get(key,key)
+		button.pressed.connect(func(): choose_record_episode(key))
+		dialogue_buttons.add_child(button)
+	dialogue_buttons.show()

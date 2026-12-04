@@ -1,3 +1,5 @@
+> 2026-12-04 현황 보충: 콘텐츠 등록 P1~P4(efe8a72→60136a0)의 Registry/Binding 및 물리·대화·추론 어댑터는 실제 제1장에 연결되어 자동 검증됐다. 아래 오래된 미착수 표기는 당시 상태다. Core 변경0은 이 범위 기준이며 cached origin/main 대비 이전 지속성 Core 변경은 존재한다. ModuleStore/WorldModuleBundle은 여전히 실험 경로다. [현재 감사와 호환성](handoffs/p4-review-p5-plan.md), [P5 설계·미구현 경계](design/P5_RECORD_PRESERVATION.md)를 참조한다.
+
 # Core-First Architecture
 2026-11-28 · 현재 기준 39fc3e5 + codex/act1-integration-baseline의 문서/검사 도구. 목표 구조와 실제 연결을 구분한다.
 

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-04",
+  "reviewed_head": "60136a005827fcbd188a6c3755c0e34ab08b548d",
+  "remote_refs": "local cached refs; no fetch this review",
+  "comparisons": [
+    {
+      "ref": "main",
+      "sha": "8b1f152228a65d00a1aed352e1aa6334883a0a18",
+      "merge_base": "8b1f152228a65d00a1aed352e1aa6334883a0a18",
+      "left_right_commits": "0\t138",
+      "diff_summary": "526 files changed, 25523 insertions(+), 314 deletions(-)",
+      "both_changed_paths": [],
+      "core_changes": [
+        "A\tdesktop/core/game_module.gd",
+        "A\tdesktop/core/module_runtime.gd",
+        "A\tdesktop/core/module_store.gd",
+        "A\tdesktop/core/save_checkpoint.gd"
+      ]
+    },
+    {
+      "ref": "origin/main",
+      "sha": "06477988bb4a7b677dac1d91a4d85269939393e1",
+      "merge_base": "06477988bb4a7b677dac1d91a4d85269939393e1",
+      "left_right_commits": "0\t18",
+      "diff_summary": "133 files changed, 5449 insertions(+), 60 deletions(-)",
+      "both_changed_paths": [],
+      "core_changes": [
+        "M\tdesktop/core/module_runtime.gd",
+        "A\tdesktop/core/module_store.gd"
+      ]
+    },
+    {
+      "ref": "efe8a72",
+      "sha": "efe8a7240bbb195bfa1c07ac51870c8c46730e1a",
+      "merge_base": "efe8a7240bbb195bfa1c07ac51870c8c46730e1a",
+      "left_right_commits": "0\t12",
+      "diff_summary": "74 files changed, 3040 insertions(+), 34 deletions(-)",
+      "both_changed_paths": [],
+      "core_changes": []
+    },
+    {
+      "ref": "feature/main-story-waymarker-interaction-v1",
+      "sha": "9235e4a567e6821ab5c234279ac40879cced50c3",
+      "merge_base": "06477988bb4a7b677dac1d91a4d85269939393e1",
+      "left_right_commits": "19\t18",
+      "diff_summary": "147 files changed, 5449 insertions(+), 652 deletions(-)",
+      "both_changed_paths": [
+        "desktop/main.gd"
+      ],
+      "core_changes": [
+        "M\tdesktop/core/module_runtime.gd",
+        "A\tdesktop/core/module_store.gd"
+      ]
+    },
+    {
+      "ref": "codex/village-requests",
+      "sha": "4ba2c21c0b9365394c77a30d7266b708ef4d7eae",
+      "merge_base": "4ba2c21c0b9365394c77a30d7266b708ef4d7eae",
+      "left_right_commits": "0\t106",
+      "diff_summary": "208 files changed, 12147 insertions(+), 458 deletions(-)",
+      "both_changed_paths": [],
+      "core_changes": [
+        "A\tdesktop/core/game_module.gd",
+        "A\tdesktop/core/module_runtime.gd",
+        "A\tdesktop/core/module_store.gd",
+        "A\tdesktop/core/save_checkpoint.gd"
+      ]
+    },
+    {
+      "ref": "codex/chapter1-integration",
+      "sha": "3c242dd02349c96deb42aedee6d4f3f08a0bc3c0",
+      "merge_base": "4ba2c21c0b9365394c77a30d7266b708ef4d7eae",
+      "left_right_commits": "2\t106",
+      "diff_summary": "222 files changed, 12116 insertions(+), 1730 deletions(-)",
+      "both_changed_paths": [
+        "docs/CODEX_HANDOFF.md",
+        "docs/DEVELOPMENT_ROADMAP.md"
+      ],
+      "core_changes": [
+        "A\tdesktop/core/game_module.gd",
+        "A\tdesktop/core/module_runtime.gd",
+        "A\tdesktop/core/module_store.gd",
+        "A\tdesktop/core/save_checkpoint.gd"
+      ]
+    }
+  ],
+  "p1_p4_files": [
+    "A\tdesktop/content/content_binding.gd",
+    "A\tdesktop/content/content_registry.gd",
+    "A\tdesktop/content/dialogue_content.gd",
+    "A\tdesktop/content/inference_content.gd",
+    "A\tdesktop/content/inspection_targets.gd",
+    "A\tdesktop/content/interaction_content.gd",
+    "M\tdesktop/main.gd",
+    "A\tdesktop/story/chapter1_content_assembly.gd",
+    "A\tdesktop/story/chapter1_dialogue_content.gd",
+    "A\tdesktop/story/chapter1_diary_content.gd",
+    "A\tdesktop/story/chapter1_evidence_content.gd",
+    "A\tdesktop/story/chapter1_inference_content.gd",
+    "A\tdesktop/tests/fixtures/life_authority_game.gd",
+    "A\tdesktop/tests/fixtures/synthetic_interaction_content.gd",
+    "A\tdesktop/tests/manual_chapter1_qa.gd",
+    "M\tdesktop/tests/network_chapter1.gd",
+    "A\tdesktop/tests/network_content_life.gd",
+    "M\tdesktop/tests/network_save_status.gd",
+    "A\tdesktop/tests/test_chapel_content.gd",
+    "A\tdesktop/tests/test_content_adapter.gd",
+    "A\tdesktop/tests/test_content_feedback.gd",
+    "A\tdesktop/tests/test_content_registry.gd",
+    "A\tdesktop/tests/test_dialogue_content.gd",
+    "A\tdesktop/tests/test_inference_content.gd",
+    "A\tdesktop/tests/test_inspection_life_authority.gd",
+    "A\tdesktop/tests/test_inspection_targets.gd",
+    "A\tdesktop/tests/test_remaining_content.gd",
+    "M\tdocs/CODEX_HANDOFF.md",
+    "A\tdocs/CONTENT_AUTHORING_GUIDE.md",
+    "M\tdocs/DEVELOPMENT_ROADMAP.md",
+    "A\tdocs/MANUAL_QA_CHAPTER1.md",
+    "M\tdocs/MODULE_CONTRACTS.md",
+    "M\tdocs/TEST_REPORT.md",
+    "A\tdocs/architecture/validation/content-registration/content-registry.txt",
+    "A\tdocs/architecture/validation/content-registration/rules.txt",
+    "A\tdocs/architecture/validation/p2-content-adapter/enet-e01.txt",
+    "A\tdocs/architecture/validation/p2-content-adapter/enet-initial-failure.json",
+    "A\tdocs/architecture/validation/p2-content-adapter/enet.json",
+    "A\tdocs/architecture/validation/p2-content-adapter/focused.txt",
+    "A\tdocs/architecture/validation/p2-content-adapter/rules.txt",
+    "A\tdocs/architecture/validation/p3-a/initial.txt",
+    "A\tdocs/architecture/validation/p3-a/reconnect.txt",
+    "A\tdocs/architecture/validation/p3-a/report.json",
+    "A\tdocs/architecture/validation/p3-a/rules.txt",
+    "A\tdocs/architecture/validation/p3-b/rules.txt",
+    "A\tdocs/architecture/validation/p3-c/existing-enet.json",
+    "A\tdocs/architecture/validation/p3-c/life-enet.json",
+    "A\tdocs/architecture/validation/p3-c/life-initial.txt",
+    "A\tdocs/architecture/validation/p3-c/life-reconnect.txt",
+    "A\tdocs/architecture/validation/p3-c/rules.txt",
+    "A\tdocs/architecture/validation/p3-c/test_chapel_content.txt",
+    "A\tdocs/architecture/validation/p3-c/test_inspection_life_authority.txt",
+    "A\tdocs/architecture/validation/p3-c/test_inspection_targets.txt",
+    "A\tdocs/architecture/validation/p4/a-rules.txt",
+    "A\tdocs/architecture/validation/p4/b-rules.txt",
+    "A\tdocs/architecture/validation/p4/c-rules.txt",
+    "A\tdocs/architecture/validation/p4/d-rules.txt",
+    "A\tdocs/architecture/validation/p4/enet-observer.txt",
+    "A\tdocs/architecture/validation/p4/enet-primary.txt",
+    "A\tdocs/architecture/validation/p4/enet-reconnect.txt",
+    "A\tdocs/architecture/validation/p4/enet.json",
+    "A\tdocs/architecture/validation/p4/life-enet.json",
+    "A\tdocs/architecture/validation/p4/manual-launcher-disabled.txt",
+    "A\tdocs/architecture/validation/p4/manual-launcher-fresh.txt",
+    "A\tdocs/architecture/validation/p4/manual-launcher-invalid.txt",
+    "A\tdocs/architecture/validation/p4/test_content_feedback.txt",
+    "A\tdocs/architecture/validation/p4/test_dialogue_content.txt",
+    "A\tdocs/architecture/validation/p4/test_inference_content.txt",
+    "A\tdocs/architecture/validation/p4/test_remaining_content.txt",
+    "A\tdocs/handoffs/content-registration-foundation.md",
+    "A\tdocs/handoffs/p2-content-adapter.md",
+    "A\tdocs/handoffs/p3-life-target-registration.md",
+    "A\tdocs/handoffs/p4-chapter1-content.md",
+    "A\tscripts/run_content_life_enet.py"
+  ],
+  "p1_p4_commits": [
+    "1264400 feat: add content metadata registration and reference validation",
+    "6835a7e feat: bind E01 investigation through reusable content adapter",
+    "2f3a2a6 docs: record P2 content adapter contracts and validation",
+    "cef2fc0 fix: validate investigation requests against authenticated life",
+    "4387222 feat: route inspections through explicit target definitions",
+    "4f57299 feat: register E05 with shared evidence content adapter",
+    "cf9b1ef feat: register remaining Chapter I physical evidence",
+    "f37a37b feat: distinguish content failures and prioritize available interactions",
+    "62c0d7c feat: bind Chapter I dialogue to authenticated content sessions",
+    "8a64893 feat: bind existing inference board and Sera review permissions",
+    "58367c6 docs: explain physical dialogue and inference content registration",
+    "60136a0 test: prepare isolated manual Chapter I QA workflow"
+  ],
+  "protected_worktrees": [
+    {
+      "path": "/Users/junheejang/Documents/Vestige",
+      "status": "?? .venv-asset/"
+    },
+    {
+      "path": "/Users/junheejang/Documents/Vestige/worktrees/chapter1-integration",
+      "status": "M desktop/investigation.gd\n M desktop/investigation_demo.gd\n M desktop/main.gd\n M desktop/pixel_world.gd\n M desktop/tests/test_armor.gd\n M desktop/tests/test_armor_upgrades.gd\n M desktop/tests/test_craft_plan.gd\n M desktop/tests/test_craft_queue.gd\n M desktop/tests/test_craft_supply.gd\n M desktop/tests/test_crafting.gd\n M desktop/tests/test_expedition.gd\n M desktop/tests/test_foraging.gd\n M desktop/tests/test_gear_records.gd\n M desktop/tests/test_investigation.gd\n M desktop/tests/test_market.gd\n M desktop/tests/test_mastery.gd\n M desktop/tests/test_professions.gd\n M desktop/tests/test_remains.gd\n M desktop/tests/test_requests.gd\n M desktop/tests/test_save_recovery.gd\n M desktop/tests/test_storage.gd\n M desktop/tests/test_trade_repair.gd\n M desktop/tests/test_travel.gd\n M desktop/tests/test_upgrades.gd\n M desktop/world.gd\n M desktop/world_store.gd\n?? desktop/story/\n?? desktop/tests/network_chapter1.gd\n?? desktop/tests/network_dialogue_client.gd\n?? desktop/tests/network_dialogue_client.gd.uid\n?? desktop/tests/network_investigation_client.gd\n?? desktop/tests/network_investigation_client.gd.uid\n?? desktop/tests/test_chapter1_device_log.gd\n?? desktop/tests/test_chapter1_device_log.gd.uid\n?? desktop/tests/test_chapter1_inspection.gd\n?? desktop/tests/test_chapter1_inspection.gd.uid\n?? desktop/tests/test_chapter1_inspection_ui.gd\n?? desktop/tests/test_chapter1_inspection_ui.gd.uid\n?? desktop/tests/test_chapter1_integration.gd\n?? desktop/tests/test_chapter1_reconstruction.gd\n?? desktop/tests/test_chapter1_reconstruction.gd.uid\n?? desktop/tests/test_chapter1_story.gd\n?? desktop/tests/test_chapter1_story.gd.uid\n?? desktop/tests/test_dialogue.gd\n?? desktop/tests/test_dialogue.gd.uid\n?? desktop/tests/test_dialogue_ui.gd\n?? desktop/tests/test_dialogue_ui.gd.uid\n?? desktop/tests/test_evidence_board.gd\n?? desktop/tests/test_evidence_board.gd.uid\n?? desktop/tests/test_kael_dialogue.gd\n?? desktop/tests/test_kael_dialogue.gd.uid\n?? docs/story-source/\n?? scripts/render_chapter1.gd\n?? scripts/test_desktop_network.py\n?? scripts/verify_chapter1_network.py"
+    }
+  ],
+  "stash": "stash@{0}: On feature/chapter1-reconstruction-prototype: local-main-world-before-evidence-board"
+}

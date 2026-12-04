@@ -1,3 +1,5 @@
+> 최신 작업 (2026-12-04): **P4-G/H 검토 및 P5-A/B 설계**. 브랜치 `codex/p4-review-p5-design`, 코드 기준 `60136a0`. [QA 실행·Git 통합 검토](handoffs/p4-review-p5-plan.md), [기록 보존 설계](design/P5_RECORD_PRESERVATION.md), [에피소드 계획](design/P5_EPISODE_PLAN.md). 문서만 변경. 사람 QA NOT_RUN/결과 대기, P5 구현 미착수. 기존1320 PASS는 P4 실행 결과, 이번 Core 정적 경계 PASS. push/merge 없음. 아래는 이전 기록이다.
+
 > 최신 작업 (2026-12-04): **P4-A~F 제1장 콘텐츠 연결·가이드·수동 QA 준비**. 브랜치 `codex/p4-chapter1-content`. A cf9b1ef / B f37a37b / C 62c0d7c / D 8a64893 / E 58367c6 / F는 이 안내 포함 커밋. [최종 보고](handoffs/p4-chapter1-content.md). 신규78/전체1320 PASS, 실제 ENet PASS. [콘텐츠 가이드](CONTENT_AUTHORING_GUIDE.md), [수동 QA](MANUAL_QA_CHAPTER1.md). 사람의 QA는 NOT_RUN, 실행기 smoke만 확인. Core/원본규칙/v23 변경 없음. 일반 명령 권한·Steam 인증·새 장 자동 연결·대화 거절 UX는 후속. 아래는 과거 기록이다.
 
 > 최신 작업 (2026-12-03): **P3 생애 권한·공통 조사 대상·E05 등록**. 브랜치 `codex/p3-life-target-registration`. P3-A `cef2fc0`, P3-B `4387222`, P3-C는 이 안내를 포함한 커밋. [계약/결과](handoffs/p3-life-target-registration.md). 신규50/전체1242 PASS, 생애 전환 및 E01/E05 실제 ENet·기존 두 클라이언트 PASS. Core/저장 변경 없음. 조사 RPC는 요청 life가 필수이며 새 클라이언트/서버를 함께 사용한다. 아래는 과거 기록이다.

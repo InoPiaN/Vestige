@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "core_scripts": 4,
+  "literal_dependencies": [
+    {
+      "from": "core/module_runtime.gd",
+      "to": "res://core/game_module.gd"
+    },
+    {
+      "from": "core/module_store.gd",
+      "to": "res://core/module_runtime.gd"
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "dynamic resource paths",
+    "injected Callables",
+    "runtime shared state"
+  ]
+}

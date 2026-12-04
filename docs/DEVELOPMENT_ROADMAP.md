@@ -1,3 +1,5 @@
+> 2026-12-04 최신 순서: P4-G 사람 QA 결과 수집 → 보고된 결함만 안정화 → P4-H 승인 후 통합 → P5 합성 기록 계약/지속성 설계 검증 → 승인된 작은 에피소드 연결. 이번에는 [P4 검토](handoffs/p4-review-p5-plan.md) 및 [P5 계획](design/P5_EPISODE_PLAN.md) 문서만 작성. P5 구현 미착수, 사람 QA NOT_RUN, 원격 push/main 병합 보류. 아래 PHASE 및 과거 P단계 명칭과 구분한다.
+
 # VESTIGE Development Roadmap
 2026-11-28 최신 사용자 ACT I 지시 기준. 아래 PHASE는 과거 Chapter1/Core P 단계와 별개다. 싱글 서사 우선이며 기존 ENet은 보존한다.
 

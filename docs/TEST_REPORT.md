@@ -1,3 +1,20 @@
+# P4 검증 결과 — 2026-12-04 마무리
+기준 P3 4f57299 /1242 PASS. 브랜치 codex/p4-chapter1-content.
+
+| 단계 | 신규 규칙 검사 | 전체 규칙 검사 |
+|---|---:|---:|
+| P4-A 물리3종 | 33 | 1275 PASS |
+| P4-B 실패 안내 | 9 | 1284 PASS |
+| P4-C 대화 | 16 | 1300 PASS |
+| P4-D 추론 | 20 | 1320 PASS |
+
+신규78개. 전체 FAILURES []. [최종 로그](architecture/validation/p4/d-rules.txt). 기존1242에 P2/P3 검사도 포함되므로 중복 합산하지 않는다.
+실제 ENet 두 클라이언트: E08 인증/이전 생애 거절/세 추론/중복/타인 비공개/재접속 PASS. [결과](architecture/validation/p4/enet.json). 실제 서버 사망·후임 생애·E01/E05 재접속 회귀 PASS. [결과](architecture/validation/p4/life-enet.json).
+P4-F 수동 실행기 헤드리스 smoke3건은 별도: fresh0/READY, disabled0/READY, invalid1/NO_READY. [로그](architecture/validation/p4/manual-launcher-fresh.txt). sandbox CA 경고와 스크립트 오류를 구분했으며 스크립트 오류 없음. QA 실행기는 게임 production 경로에 연결되지 않아 규칙 회귀를 다시 실행하지 않았다.
+사람의 수동 플레이/화면 QA: **NOT_RUN**. 릴리스 빌드 미실행. [수동 절차](MANUAL_QA_CHAPTER1.md) · [변경 및 한계](handoffs/p4-chapter1-content.md).
+
+아래는 이전 이력이다.
+
 # P3 검증 — 2026-12-03
 브랜치 codex/p3-life-target-registration, 기준 P2 2f3a2a6 /1192 PASS.
 

@@ -1,3 +1,5 @@
+> 최신 작업 (2026-12-04): **P4-A~F 제1장 콘텐츠 연결·가이드·수동 QA 준비**. 브랜치 `codex/p4-chapter1-content`. A cf9b1ef / B f37a37b / C 62c0d7c / D 8a64893 / E 58367c6 / F는 이 안내 포함 커밋. [최종 보고](handoffs/p4-chapter1-content.md). 신규78/전체1320 PASS, 실제 ENet PASS. [콘텐츠 가이드](CONTENT_AUTHORING_GUIDE.md), [수동 QA](MANUAL_QA_CHAPTER1.md). 사람의 QA는 NOT_RUN, 실행기 smoke만 확인. Core/원본규칙/v23 변경 없음. 일반 명령 권한·Steam 인증·새 장 자동 연결·대화 거절 UX는 후속. 아래는 과거 기록이다.
+
 > 최신 작업 (2026-12-03): **P3 생애 권한·공통 조사 대상·E05 등록**. 브랜치 `codex/p3-life-target-registration`. P3-A `cef2fc0`, P3-B `4387222`, P3-C는 이 안내를 포함한 커밋. [계약/결과](handoffs/p3-life-target-registration.md). 신규50/전체1242 PASS, 생애 전환 및 E01/E05 실제 ENet·기존 두 클라이언트 PASS. Core/저장 변경 없음. 조사 RPC는 요청 life가 필수이며 새 클라이언트/서버를 함께 사용한다. 아래는 과거 기록이다.
 
 > 최신 작업 (2026-12-03): **P2 E01 콘텐츠 어댑터 연결**. 브랜치 `codex/p2-content-adapter`, 구현 `6835a7e`. [인터페이스·확장성·검증·제약](handoffs/p2-content-adapter.md). 기준1148 + 신규44 =1192 PASS. 실제 E01 ENet/기존 재접속 PASS. Core/Registry/저장 형식 변경 없음. 네트워크 요청 당시 life 전달 계약은 후속이며 직접 어댑터의 stale-life 검증과 구분한다. 아래는 과거 기록이다.

@@ -18,3 +18,13 @@ inference_content가 공통 활성/authority/life 검사를 담당하고 chapter
 
 ## P4-E IMPLEMENTED
 CONTENT_AUTHORING_GUIDE.md에 물리/대화/추론3유형의 기존 ID 예제, 등록 파일과 순서, 상태 소유, 권한·세션·저장·오류, 필수 테스트를 정리했다. 실제 새 장/새 NPC의 자동 라우팅은 완성됐다고 주장하지 않으며 명시적 composition 역할 연결이 필요한 한계를 포함했다. 문서 추가 단계라 테스트 수는 증가하지 않는다.
+
+## P4-F IMPLEMENTED / 수동 QA NOT_RUN (2026-12-04)
+MANUAL_QA_CHAPTER1.md에 이동/E/T/N/증거 보드/세라/비활성/저장 재개/채집·전투·제작 재현 절차와 빈 결과표를 작성했다. 테스트 전용 manual_chapter1_qa.gd는 /tmp/vestige-manual-*의 world.json만 사용하고 일반 시작 저장 경로를 열지 않는다. 선택적 --disable은 알려진 모듈만 허용하며 일반 게임 장면에는 연결되지 않는다.
+별도 헤드리스 smoke3건: 새 QA 월드 READY, 동일 경로 비활성 재실행 READY, 허용되지 않은 경로 종료1/NO_READY. 이3건은 규칙1320에 합산하지 않는다. macOS sandbox CA 조회 경고가 로그에 있으나 스크립트 오류는 없고 기대 종료/READY를 확인했다. 실제 사람의 플레이·시각 품질은 NOT_RUN이다.
+
+## 최종 변경과 한계
+P4-A cf9b1ef, B f37a37b, C 62c0d7c, D 8a64893, E 58367c6, F는 이 기록을 포함한 커밋. 별도 단계별 로그/커밋 유지.
+Core, 원본 Chapter1 조사/대화/추론 규칙, v23 WorldStore 변경0. main은 비활성 우선순위·세션 발급/라우팅·요청 생애·보드 어댑터 연결에 필요한 부분만 바꿨다. 공통 계층에는 DialogueContent/InferenceContent 유형 경계 및 피드백을 추가했다. 물리3종 추가 자체는 조립 목록만 변경했다.
+기존 NPC/장에 대한 콘텐츠 연결은 완료했으나 새 장/새 대화 역할을 main 변경 없이 자동 추가하는 시스템까지 완성된 것은 아니다. 명시적 조립 역할 연결은 필요하다. 비활성 NPC 대화의 일부 거절은 빈 응답/창 미개방 방식이며 전용 실패 안내 UX는 개선 후보다. 계정/Steam 인증과 일반 명령 전체의 생애 권한은 별도 과제다. RPC가 변경됐으므로 갱신된 서버·클라이언트를 함께 사용한다.
+사용자 저장/다른 worktree/스태시 보존. 미확정 스토리/메인ACT I 병합/결말 해금/유료API/빌드/원격push/main 병합 없음.

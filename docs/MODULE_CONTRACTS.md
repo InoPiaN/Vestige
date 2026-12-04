@@ -80,3 +80,6 @@ InteractionContent는 GameModule의 수명만 재사용하며 실제 도메인 �
 
 ## P3 조사 권한·대상 계약
 main.command(kind,value,request_life='')에서 조사 요청은 서버 peer→actor→현재 life와 대조한다. 빈 값/다른 생애는 domain 호출 전 거절. 로컬 inspect 호출의 두 인자 호환은 유지한다. InspectionTargets는 기존 Registry 결과에 대해 위치·거리·소유·adapter·priority·source·precondition 메타데이터를 검증하는 정적 도우미다. 별도 Registry/Bus 없음. [우선순위·선행 조건·비활성·오류/저장 계약](handoffs/p3-life-target-registration.md).
+
+## P4 대화·추론 콘텐츠 유형
+DialogueContent는 기존 GameModule/InteractionContent를 상속하고 open/choose로 신뢰된 세션의 actor/token/life/expiry/choice를 검사한다. 발급·보관은 main이며 세션은 저장하지 않는다. InferenceContent는 combine의 역할/활성/life를 검사하고 기존 Bridge/보드로 위임한다. optional review_content는 대화와 추론의 독립 비활성화를 지원한다. 실패 반환은 기존 대화{} / 보드 accepted,text를 유지하며 물리 요청에는 status 분류를 추가했다. [가이드](CONTENT_AUTHORING_GUIDE.md) 및 [P4 범위](handoffs/p4-chapter1-content.md) 참조.

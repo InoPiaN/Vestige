@@ -1,0 +1,31 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:991)
+PASS: unassigned house access denied
+PASS: unreported official permission denied
+PASS: episode authorized transition accept
+PASS: episode authorized transition enter
+PASS: episode authorized transition list
+PASS: episode authorized transition discover
+PASS: episode authorized transition recall
+PASS: episode authorized transition share
+PASS: episode authorized transition report
+PASS: episode authorized transition permit
+PASS: episode authorized transition transfer
+PASS: recollection prose absent from archive
+PASS: episode produces no journal or event prose
+PASS: second transfer denied
+PASS: observation requires transient witness
+PASS: request opens witnessed reread without persisted session
+PASS: witnessed physical observation allowed
+PASS: observation progress saved separately
+PASS: other player cannot inherit episode
+PASS: new life cannot inherit episode
+PASS: technical records never create new evidence ID
+PASS: one original remains at approved custodian
+PASS: complete episode passes existing world save validator
+PASS: report independent of sharing: no_recall
+PASS: report independent of sharing: private
+PASS: provisional house target avoids existing solid buildings
+PASS: inactive episode rejects new actions

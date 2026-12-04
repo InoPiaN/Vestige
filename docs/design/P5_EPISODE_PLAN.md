@@ -1,3 +1,5 @@
+> 구현 현황(2026-12-04): 사용자 provisional 연결 승인 및 원문 대사 연결 정정을 반영한 첫 에피소드 구현. [실제 결과](../handoffs/p5-record-episode.md), [임시항목·원문 출처](../PLACEHOLDER_MANIFEST.md). 아래는 계획 이력이며 승인 전 미정 항목을 임의로 정본 승격하지 않는다.
+
 # P5-B 승인 에피소드 연결 계획 — 설계 제안
 2026-12-04. planned, 코드/대사/새 증거 ID/게임 데이터 미생성. 기준 문서 ad3eea6의 CHAPTER_I_APPROVED_DECISIONS.md, 기술 기준60136a0.
 [기록 보존 계약](P5_RECORD_PRESERVATION.md)과 함께 검토한다. 아래 영문 키는 상태 역할 예시이며 공식 콘텐츠 ID를 새로 확정하지 않는다. 기존 E01/E05/E06/E07/E08/E13 및 I03/I04/I07과 자동 대응시키지 않는다.

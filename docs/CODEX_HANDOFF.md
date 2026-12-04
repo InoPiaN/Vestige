@@ -1,3 +1,5 @@
+> 최신 (2026-12-04): **P5 첫 기록 보존 에피소드**. 브랜치 `codex/p5-record-preservation`, 시작31424c0. A dadb48d / B bf6d538 / C 9da1543 / D 95667c5 / E 691020d / F c05177b / G 이 안내 포함 커밋. [구현·검증·제약](handoffs/p5-record-episode.md), [임시 데이터/대사 출처](PLACEHOLDER_MANIFEST.md), [수동 QA 실행](MANUAL_QA_P5.md). 전체1423 PASS(최신1332+91), 신규/기존 실제 ENet PASS. Core0파일. 원문22개 발췌 draft 유지. P5 사람QA NOT_RUN. 선택적 v23 record_archive 안에 위치·이력·개인 진행을 함께 저장하며 실제 사용자 저장은 사용하지 않았다. 빈집 내부는 임시 패널 표현이고 최종 실내맵 아님. push/main 병합 없음.
+
 > 최신 (2026-12-04): P4-G 사용자 보고 표시 누락 수정. 브랜치 `codex/p4g-visible-story-landmarks`. [원인·파일·화면·검증](handoffs/p4g-visible-story-landmarks.md). 기존1320+신규12=1332 PASS. 실제 Godot 화면5장 확인, 사용자 조작 재검증 대기. 이렌 집은 임시 장소/책장 표식이며 건물 충돌 추가 없음. P5 구현 보류.
 
 > 최신 작업 (2026-12-04): **P4-G/H 검토 및 P5-A/B 설계**. 브랜치 `codex/p4-review-p5-design`, 코드 기준 `60136a0`. [QA 실행·Git 통합 검토](handoffs/p4-review-p5-plan.md), [기록 보존 설계](design/P5_RECORD_PRESERVATION.md), [에피소드 계획](design/P5_EPISODE_PLAN.md). 문서만 변경. 사람 QA NOT_RUN/결과 대기, P5 구현 미착수. 기존1320 PASS는 P4 실행 결과, 이번 Core 정적 경계 PASS. push/merge 없음. 아래는 이전 기록이다.

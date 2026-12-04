@@ -1,3 +1,6 @@
+# P5 최종 검증 — 2026-12-04
+기준31424c0 전체1332(이전1320+표시12). **전체1423 PASS / FAILURES []**, 신규91=공통기록32+세계저장11+에피소드28+실제UI경로19+기존표시 새대상1. [전체 로그](architecture/validation/p5/final-rules.txt). 신규 [실제ENet](architecture/validation/p5/enet-report.json): 두클라이언트 비공개·동시중복이관·서버재시작/재접속·새생애 PASS. [기존 제1장ENet](architecture/validation/p5/legacy-enet.json)도 최종 코드에서 PASS. 대사22발췌 원문일치 별도 검사, 실제화면4장 확인. 모두 사람의 수동QA와 별개이며 P5 사람QA NOT_RUN. 초기 실패는 JSON숫자 비교/backup갱신/기존 NPC 방문이벤트 테스트 가정 수정 후 재검증했고, 상태모델/일지를 삭제하지 않았다. [상세](handoffs/p5-record-episode.md).
+
 # P4-G 표시 회귀 — 2026-12-04
 전체1332 PASS(기존1320+신규12), FAILURES []. [로그](architecture/validation/p4g-visible/rules.txt). 기존 navigation43/입력/N/저장 검사 유지. 실제 Godot 화면5장 촬영·확인, 사람 수동 재검증 대기. ENet는 이번 미실행. [상세](handoffs/p4g-visible-story-landmarks.md).
 

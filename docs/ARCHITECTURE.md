@@ -1,3 +1,5 @@
+> P5 보충 (2026-12-04): [선택적 기록 원장](../desktop/features/records/record_archive.gd)이 기존 v23 파일 내부에 기록/개인 진행을 함께 저장한다. 후보 world 저장 성공 후 적용하며 기존 staging/backup 재사용. 기존 ModuleStore/WorldModuleBundle의 독립 실험을 production sidecar로 연결한 것은 아니다. Core 수정0. 콘텐츠별 기록 로직·표현은 story에, 원장 검증·트랜잭션은 features/records에 분리. [계약/검증](handoffs/p5-record-episode.md).
+
 > 2026-12-04 현황 보충: 콘텐츠 등록 P1~P4(efe8a72→60136a0)의 Registry/Binding 및 물리·대화·추론 어댑터는 실제 제1장에 연결되어 자동 검증됐다. 아래 오래된 미착수 표기는 당시 상태다. Core 변경0은 이 범위 기준이며 cached origin/main 대비 이전 지속성 Core 변경은 존재한다. ModuleStore/WorldModuleBundle은 여전히 실험 경로다. [현재 감사와 호환성](handoffs/p4-review-p5-plan.md), [P5 설계·미구현 경계](design/P5_RECORD_PRESERVATION.md)를 참조한다.
 
 # Core-First Architecture

@@ -30,3 +30,9 @@ record_rules + 기존 InteractionContent 기반 record_content. 원본/사본 �
 
 ## F 실제 화면·수동 QA 준비 완료
 최종 macOS Godot4.5.1 OpenGL 화면4장 촬영 후 직접 확인. 지도상의 임시 빈집17,4, NPC T 진입, 의뢰 초안·E 조사 패널·물리 관찰 화면이 표시됨. 실제 World.move의 기존 경로와17,4 접근도 자동 검사했다. 화면 캡처는 위치를 지정하는 합성 실행이며 사람의 플레이 PASS가 아니다. MANUAL_QA_P5.md에 새 임시 저장 실행,11단계,분기/재실행/비활성/기존 조사 회귀 절차를 작성했다. P5 사람 QA는 NOT_RUN.
+
+## G 인계·보존
+커밋 A dadb48d / B bf6d538 / C 9da1543 / D 95667c5 / E 691020d / F c05177b / G 이 문서 포함 커밋. PLACEHOLDER_MANIFEST.md에 안정적 기술 ID, 현재 표현, 승인/draft상태, 교체 대상, 파일, 저장 영향을 기록했다. source22행 검증과 화면자료를 함께 보존.
+Core 변경파일0. 신규 콘텐츠 추가는 story의 데이터/상태/대사와 명시적 assembly 등록을 중심으로 한다. 이번은 새 저장 도메인/입력 유형 최초 연결이므로 main.gd의 세션/화면/투영과 world_store.gd의 optional validator에 변경이 필요했다. 같은 에피소드 데이터의 문구/명칭/아트 교체에는 권한/저장 로직 변경이 필요 없다. 전혀 다른 콘텐츠 유형의 무수정 자동 연결까지 완성됐다고 주장하지 않는다.
+원격 백업 후보는 codex/p5-record-preservation 전체 이력(최신P4+P5-A~G)이다. 원격 origin/main 비교는 cached0647798 기준이며 이번 fetch/push/PR/main 병합은 하지 않았다. 승인 후 원격 최신SHA와 중복 커밋을 재검토하고 해당 feature만 백업한다. 루트 .venv-asset, 다른 작업트리 미커밋, 기존stash를 건드리지 않았다.
+잔여: 사람 P5 QA, 실제로 걷는 빈집 내부 맵/최종 건물 아트·연출, 공식 명칭·허가 인증 양식·자료 상세·대사 최종 승인. DEC-02AD 이후 관찰 기록 위치, 손상 원인/정확한 형태·시점·행위자, 이렌 최후, 메인ACT I 연결은 보류. 원본 이관은 검증된 의뢰 액션으로 즉시 수행하는 provisional 표현이며 물리 운반/가방 슬롯 기능은 아니다. 기존E/T 겸용대화는 유지.

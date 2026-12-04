@@ -1,3 +1,5 @@
+> 구현 현황(2026-12-04): 이 문서는 당시 설계안이다. 사용자 P5 구현 승인에 따라 optional v23 record_archive+기존 WorldStore를 선택했고, ModuleStore는 합성 검증에 재사용했다. [최종 구현/한계](../handoffs/p5-record-episode.md)가 아래 계획을 보충한다. 기존 Core 변경0, 별도 sidecar 없음.
+
 # P5-A 공통 기록 보존 계약 — 설계 제안
 2026-12-04. 상태 planned(검토용 상세 설계), 코드/테스트 미구현. 기준60136a0.
 정본은 `ad3eea60808c88d96148e43248d12d32fde871cf:docs/story/CHAPTER_I_APPROVED_DECISIONS.md`의 DEC-01~DEC-02AC. 해당 문서의 원본/사본·보관·허가·입회 원칙만 사용한다. 구현용 필드/상태명은 기술 제안이며 신규 증거 ID/대사/서사 사실이 아니다.

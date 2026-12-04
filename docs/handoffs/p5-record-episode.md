@@ -27,3 +27,6 @@ record_rules + 기존 InteractionContent 기반 record_content. 원본/사본 �
 최종 전체1423 PASS = 최신 P4 1332 + P5 91. 신규 세부: record_preservation32, record_world_store11, record_episode28, record_episode_ui19, 기존 presentation의 새 장소1. 기존1320도 포함한다. 전체 FAILURES []. UI의 기존 방문 이벤트 기준 수정 후 최종 전체를 재실행했다. 추가로 창 닫기 시 transient 입회 token 해제/서버 end RPC를 보강했다.
 실제 ENet: 별도 서버와 두 클라이언트, 현재 actor/life 세션, 동시 중복 이관 1회 적용, 관찰자 비공개, 서버 프로세스 종료·재시작 후 재접속, 새 생애의 지연 요청 거절 PASS. fixture 전용 위치 이동은 실제 사람의 보행으로 간주하지 않는다. 기존 제1장 ENet도 별도 결과로 보존한다.
 권한 호출은 한 서버 프로세스 main thread에서 직렬 처리한다. 두 서버가 같은 저장을 동시에 쓰는 운영은 지원하지 않는다. 파일 flush/rename·기존 backup 계약 이상 fsync/전원 장애 보장을 새로 주장하지 않는다.
+
+## F 실제 화면·수동 QA 준비 완료
+최종 macOS Godot4.5.1 OpenGL 화면4장 촬영 후 직접 확인. 지도상의 임시 빈집17,4, NPC T 진입, 의뢰 초안·E 조사 패널·물리 관찰 화면이 표시됨. 실제 World.move의 기존 경로와17,4 접근도 자동 검사했다. 화면 캡처는 위치를 지정하는 합성 실행이며 사람의 플레이 PASS가 아니다. MANUAL_QA_P5.md에 새 임시 저장 실행,11단계,분기/재실행/비활성/기존 조사 회귀 절차를 작성했다. P5 사람 QA는 NOT_RUN.

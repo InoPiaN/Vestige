@@ -1,3 +1,5 @@
+> 2026-12-07 P6: 콘텐츠 계층 진행 구조·차단된 7장 골격·로컬 완료 계약 구현. 기존1423+신규80=1503 PASS, P6 합성/기존 P5 실제 ENet PASS. Core/main/v23 변경0. 실제 게임 자동저장·허브·길표식 활성화는 미연결, 사람 QA NOT_RUN. [범위/제약](handoffs/p6-story-progression.md), [등록 가이드](STORY_CONTENT_AUTHORING.md). 브랜치 `codex/p6-story-progression`, push/main 병합 없음.
+
 > 2026-12-04 P5-A~G: 공통 원장·선택적 v23 저장·승인 에피소드 상태·기존 대사 draft 연결·전체1423/실제ENet·화면/수동QA 준비 완료. 사람 P5 QA는 NOT_RUN. 다음은 사용자 QA 발견 문제만 수정, 최종 실내 표현/아트 교체와 미확정 서사 결정은 별도 범위. [결과](handoffs/p5-record-episode.md) · [임시 목록](PLACEHOLDER_MANIFEST.md).
 
 > 2026-12-04 최신 순서: P4-G 사람 QA 결과 수집 → 보고된 결함만 안정화 → P4-H 승인 후 통합 → P5 합성 기록 계약/지속성 설계 검증 → 승인된 작은 에피소드 연결. 이번에는 [P4 검토](handoffs/p4-review-p5-plan.md) 및 [P5 계획](design/P5_EPISODE_PLAN.md) 문서만 작성. P5 구현 미착수, 사람 QA NOT_RUN, 원격 push/main 병합 보류. 아래 PHASE 및 과거 P단계 명칭과 구분한다.

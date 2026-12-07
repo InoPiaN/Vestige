@@ -47,6 +47,20 @@ static func valid_definition(d: Dictionary) -> bool:
 				visited[id] = true
 				changed = true
 		if not changed: return false
+	# Mandatory paths must not require contradictory selections from one scene.
+	var required_choices := {}
+	var pending: Array = []
+	for chapter in d.chapters: pending.append_array(chapter.required)
+	var checked := {}
+	while not pending.is_empty():
+		var id: String = pending.pop_back()
+		if checked.has(id): continue
+		checked[id] = true
+		pending.append_array(scenes[id].requires)
+		for source in scenes[id].when:
+			var choice: String = scenes[id].when[source]
+			if required_choices.has(source) and required_choices[source] != choice: return false
+			required_choices[source] = choice
 	return true
 
 static func _ids(value: Variant) -> bool:

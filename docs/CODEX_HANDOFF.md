@@ -1,3 +1,5 @@
+> 2026-12-07 P6: 콘텐츠 계층 진행 구조·차단된 7장 골격·로컬 완료 계약 구현. 기존1423+신규80=1503 PASS, P6 합성/기존 P5 실제 ENet PASS. Core/main/v23 변경0. 실제 게임 자동저장·허브·길표식 활성화는 미연결, 사람 QA NOT_RUN. [범위/제약](handoffs/p6-story-progression.md), [등록 가이드](STORY_CONTENT_AUTHORING.md). 브랜치 `codex/p6-story-progression`, push/main 병합 없음.
+
 > 최신 (2026-12-04): **P5 첫 기록 보존 에피소드**. 브랜치 `codex/p5-record-preservation`, 시작31424c0. A dadb48d / B bf6d538 / C 9da1543 / D 95667c5 / E 691020d / F c05177b / G 이 안내 포함 커밋. [구현·검증·제약](handoffs/p5-record-episode.md), [임시 데이터/대사 출처](PLACEHOLDER_MANIFEST.md), [수동 QA 실행](MANUAL_QA_P5.md). 전체1423 PASS(최신1332+91), 신규/기존 실제 ENet PASS. Core0파일. 원문22개 발췌 draft 유지. P5 사람QA NOT_RUN. 선택적 v23 record_archive 안에 위치·이력·개인 진행을 함께 저장하며 실제 사용자 저장은 사용하지 않았다. 빈집 내부는 임시 패널 표현이고 최종 실내맵 아님. push/main 병합 없음.
 
 > 최신 (2026-12-04): P4-G 사용자 보고 표시 누락 수정. 브랜치 `codex/p4g-visible-story-landmarks`. [원인·파일·화면·검증](handoffs/p4g-visible-story-landmarks.md). 기존1320+신규12=1332 PASS. 실제 Godot 화면5장 확인, 사용자 조작 재검증 대기. 이렌 집은 임시 장소/책장 표식이며 건물 충돌 추가 없음. P5 구현 보류.

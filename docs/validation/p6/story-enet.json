@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": {
+    "primary": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    },
+    "observer": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    },
+    "reconnect": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    },
+    "reborn": {
+      "code": 0,
+      "pass": true,
+      "errors": false
+    }
+  },
+  "server_errors": false
+}

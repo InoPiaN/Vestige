@@ -23,3 +23,7 @@ main의 실제 조사/E, 인증 대화 선택, 증거 조합, 기록물 열람 �
 
 ## P7-D
 기존 N 수첩 하단에 이야기/현재 확인 가능한 목표/완료 행동/확인한 지식/스포일러 없는 차단 안내 추가. 별도 키·패널 없음. 승인된 presentation 데이터만 표시하고 미래 목표/개발 ID/raw state는 숨김. 제작용 승인 매핑이 없으므로 현재는 중립 안내만 표시. 헤드리스 실제 UI 객체6검사 PASS; 사람 QA가 아님.
+
+## P7-E
+실제 connect_world/register_player에 제품용 로컬 완료 검사 및 서버 verifier 경계 연결. 별도 grants_multiplayer_entry 승인 지정이 있는 콘텐츠만 로컬 진입 조건이 될 수 있다. 서버 verifier는 구현되지 않은 완료증명 발급자를 대신해 항상 false: 클라이언트 look JSON/완료 사전을 신뢰하지 않는다. 실제 허브/엔딩/재화 이전 없음.
+Godot 에디터 실행은 development 경로(메뉴 '개발 서버 접속'), export 실행은 product 기본값. 에디터에서도 --product-multiplayer로 제품 거절 경로 검사 가능. exported 게임에서 클라이언트 플래그로 개발 우회 불가. 기존 ENet 프로브는 editor 환경을 사용한다. 검사12 PASS. 새 거절 안내 RPC는 동일 버전 클라이언트/서버가 필요하며 register_player 인자 계약은 유지한다.

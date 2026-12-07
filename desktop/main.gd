@@ -11,6 +11,7 @@ const InspectionTargets = preload("res://content/inspection_targets.gd")
 const RecordEpisode = preload("res://story/record_episode.gd")
 var record_sessions: Dictionary = {}
 var local_record_token: String = ""
+const StoryAdmission = preload("res://story/story_admission.gd")
 const StoryGame = preload("res://story/story_game_integration.gd")
 const StoryArchive = preload("res://story/story_archive.gd")
 const StoryContent = preload("res://story/story_game_content.gd")
@@ -224,6 +225,13 @@ func start_single() -> void:
 	refresh()
 
 func connect_world() -> void:
+	if multiplayer_entry_policy() == "product":
+		var saved := Rules.Store.read(save_path)
+		var actor := "local"
+		var life: String = saved.get("people",{}).get(actor,{}).get("life","")
+		if not Rules.Store.valid(saved) or not StoryAdmission.local_complete(saved,story_entries(),actor,life):
+			input_host.placeholder_text = "싱글 이야기 완료 후 이용할 수 있습니다."
+			return
 	var net:=ENetMultiplayerPeer.new()
 	var error:=net.create_client(input_host.text.strip_edges(),27180)
 	if error!=OK:
@@ -267,6 +275,9 @@ func register_player(token: String, display_name: String, look_json: String="{}"
 	if mode!="server" or token.length()!=48: return
 	var peer:=multiplayer.get_remote_sender_id()
 	if peers.has(peer) or peers.values().has(token): return
+	if not StoryAdmission.server_allows(multiplayer_entry_policy(),token,trusted_single_completion):
+		if peer in multiplayer.get_peers(): multiplayer_entry_rejected.rpc_id(peer)
+		return
 	peers[peer]=token
 	chapter1_reconstruct_recent.erase(peer)
 	chapter1_reconstruct_seen.erase(peer)
@@ -856,7 +867,7 @@ func build_ui() -> void:
 	input_host.position=Vector2(95,570)
 	input_host.size=Vector2(170,36)
 	menu.add_child(input_host)
-	button_at(menu,"공유 서버 접속",Vector2(280,570),190,connect_world)
+	button_at(menu,"개발 서버 접속" if multiplayer_entry_policy()=="development" else "공유 서버 접속",Vector2(280,570),190,connect_world)
 	label_at(menu,"싱글은 인터넷 없이 실행됩니다. 공유 세계는 별도 서버가 필요합니다.",Vector2(95,637),14,Color("899a8b"))
 	# Decorative pixel scene on the title screen, using the same original art.
 	var title_view:=SubViewport.new()
@@ -1640,3 +1651,15 @@ func story_domain_action(actor: String, life: String, kind: String, key: String,
 	if not StoryArchive.commit(world,candidate,save_path,story_writer):
 		return story_action_failure(kind,"저장하지 못해 행동을 적용하지 않았습니다. 다시 시도해 주세요.")
 	return result
+
+func multiplayer_entry_policy() -> String:
+	return StoryAdmission.policy("--product-multiplayer" in OS.get_cmdline_user_args(),OS.has_feature("editor"))
+func trusted_single_completion(_actor: String) -> bool:
+	# Product completion attestation issuer is not implemented. Fail closed.
+	# Never accept the caller's look JSON, snapshot or local completion flag as proof.
+	return false
+@rpc("authority","call_remote","reliable")
+func multiplayer_entry_rejected() -> void:
+	if mode != "connecting": return
+	connection_failed()
+	input_host.placeholder_text = "서버에서 이야기 완료 권한을 확인할 수 없습니다."

@@ -1140,7 +1140,7 @@ func show_pages(text: String) -> void:
 
 func open_chapter1_notebook() -> void:
 	if world.is_empty() or not world.people.has(me): return
-	show_pages(Chapter1.notebook(world,me)+"\n\n자료 보존 의뢰\n"+RecordEpisode.guidance(record_view()))
+	show_pages(Chapter1.notebook(world,me)+"\n\n자료 보존 의뢰\n"+RecordEpisode.guidance(record_view())+"\n\n"+StoryGame.notebook(world.get("story_view",[]) if mode=="client" else story_view_for(me)))
 	if Chapter1.allowed(world,me):
 		chapter1_board_button.show()
 

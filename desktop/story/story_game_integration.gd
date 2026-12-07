@@ -98,3 +98,12 @@ static func mapped(entries: Array, kind: String, key: String) -> bool:
 		for route in entry.routes:
 			if route.kind == kind and route.key == key: return true
 	return false
+static func notebook(rows: Array) -> String:
+	var text := "이야기 진행\n────────────────────\n"
+	if rows.is_empty(): return text + "현재 안내할 수 있는 이야기가 없습니다."
+	for row in rows:
+		text += "\n" + String(row.get("title","이야기")) + "\n" + String(row.get("notice","")) + "\n"
+		for item in row.get("objectives",[]): text += "다음 행동 · " + String(item) + "\n"
+		for item in row.get("completed",[]): text += "완료 · " + String(item) + "\n"
+		for item in row.get("knowledge",[]): text += "확인한 내용 · " + String(item) + "\n"
+	return text

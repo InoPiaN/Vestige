@@ -20,3 +20,6 @@
 ## P7-C
 main의 실제 조사/E, 인증 대화 선택, 증거 조합, 기록물 열람 결과에 고정 route 매핑 연결. 범용 scene/choice RPC 없음. 미매핑 Chapter I/P5는 기존 동작 그대로. 매핑이 있으면 도메인 행동도 후보 world에서 실행하여 증거/대화/진행이 함께 저장되며 실패 시 모두 취소한다. 검증된 대화 선택 키→고정 branch choice 매핑을 사용하고 클라이언트 선택으로 임의 장면을 지정하지 않는다.
 합성 연결은 tests/fixtures/story_network_game에서만 주입. production route 0개이며 Chapter I/P5가 ACT I 선행 조건이 되지 않는다. 실제 main 경로17검사 PASS(거리/세션/저장 실패, E/NPC/조합/열람, 브란 회상 비저장). 저장 JSON 숫자가 float로 복원되는 정상 특성 때문에 원본 int 사전 직접 비교 테스트를 JSON 정규화 비교로 수정했다.
+
+## P7-D
+기존 N 수첩 하단에 이야기/현재 확인 가능한 목표/완료 행동/확인한 지식/스포일러 없는 차단 안내 추가. 별도 키·패널 없음. 승인된 presentation 데이터만 표시하고 미래 목표/개발 ID/raw state는 숨김. 제작용 승인 매핑이 없으므로 현재는 중립 안내만 표시. 헤드리스 실제 UI 객체6검사 PASS; 사람 QA가 아님.

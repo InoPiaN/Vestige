@@ -1,0 +1,15 @@
+# P7 실제 게임 통합 — 2026-12-07
+기준 codex/p6-story-progression@dc80dcb /1503 PASS. 작업 codex/p7-story-game-integration. 사용자 저장/스태시/타 worktree 보존. push/main 병합 금지.
+
+## 변경 전 영향/복구 계획
+- P5 RecordArchive.commit의 후보 world 저장→성공 후 적용 원칙 재사용. 별도 sidecar/Manager/Core 추가 없음.
+- v23의 선택적 story_archive에 기존 Runtime snapshot + revision 저장. 없는 구버전 저장은 유효. 물리 저장은 World.save_world→WorldStore.replace의 staging/backup 재사용.
+- WorldStore에는 선택적 스키마 검사 1개 연결. 정의/버전/그래프 의미 검사는 신뢰된 콘텐츠 조립 목록으로 Runtime 복원 시 검증. 미등록/불일치 상태를 초기화하거나 삭제하지 않음.
+- main은 인증된 기존 조사/대화/기록 결과, 본인 snapshot 투영, N수첩, 서버 진입 정책의 최소 연결점 변경. 클라이언트가 임의 scene 완료를 제출하는 RPC 추가 금지.
+- 실제 승인 장면 매핑은 현재 없음. Chapter I/P5를 메인 필수 조건으로 지정하지 않음. 합성 매핑은 tests fixture에서만 주입.
+- 실패하면 기존 world/파일을 유지하고 재시도 가능. 이전 생애 상태 보존, 새 생애 자동 승계 없음. 기존 저장 백업 계약/fsync 제한 유지.
+- 복구는 단위별 revert. story_archive가 있는 파일을 이전 버전으로 실행해 진행을 수정하는 것은 지원하지 않음; 통합 전 실행 파일은 그대로 유지.
+
+## P7-A
+선택적 story_archive(schema1/revision/Runtime snapshot)를 v23에 추가. 현재 장/완료/분기는 schema2 이벤트와 등록 정의로 재계산하며 모순될 수 있는 중복 캐시를 저장하지 않는다. 개인 지식은 승인된 정의의 완료 이벤트에서 투영할 수 있도록 하며 미승인 지식은 생성하지 않는다.
+실제 World.save_world/load_world, 실제 staging 실패, backup 복구, 구 v23, 중복·생애·버전 불일치 20검사 PASS. main 입력 연결은 다음 단계. 공통 Core 변경0. 모든 기존 세계 저장에서도 optional validator가 실행된다.

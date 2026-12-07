@@ -14,6 +14,7 @@ static func pages_valid(pages: Variant) -> bool:
 	return true
 
 static func valid(w: Dictionary) -> bool:
+	if not preload("res://story/story_archive.gd").valid_world(w): return false
 	if not preload("res://features/records/record_archive.gd").valid_world(w): return false
 	if (w.get("version")!=1 and w.get("version")!=2 and w.get("version")!=3 and w.get("version")!=4 and w.get("version")!=5 and w.get("version")!=6 and w.get("version")!=7 and w.get("version")!=8 and w.get("version")!=9 and w.get("version")!=10 and w.get("version")!=11 and w.get("version")!=12 and w.get("version")!=13 and w.get("version")!=14 and w.get("version")!=15 and w.get("version")!=16 and w.get("version")!=17 and w.get("version")!=18 and w.get("version")!=19 and w.get("version")!=20 and w.get("version")!=21 and w.get("version")!=22 and w.get("version")!=23) or not numbers(w,["time","saved"]): return false
 	if w.time<0 or w.saved<0: return false

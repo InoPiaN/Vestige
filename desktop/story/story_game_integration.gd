@@ -1,0 +1,64 @@
+extends RefCounted
+## Short-lived composition over existing Binding/Runtime; no second registry or event bus.
+const Binding = preload("res://content/content_binding.gd")
+const Adapter = preload("res://story/story_progress_content.gd")
+const Contract = preload("res://story/main_story_contract.gd")
+const Archive = preload("res://story/story_archive.gd")
+static func open(world: Dictionary, entries: Array, role: String, test_mode: bool = false) -> Dictionary:
+	if not Archive.valid_world(world): return {"accepted":false,"reason":"invalid_archive"}
+	var adapters := {}
+	var metadata: Array = []
+	for entry in entries:
+		if not entry is Dictionary or not entry.get("definition") is Dictionary or not entry.get("routes") is Array or not entry.get("presentation") is Dictionary: return {"accepted":false}
+		var d: Dictionary = entry.definition
+		if not Contract.valid_definition(d) or adapters.has(d.id): return {"accepted":false}
+		var route_keys := {}
+		for route in entry.routes:
+			if not route is Dictionary or route.get("kind") not in ["investigation","dialogue","evidence","record"]: return {"accepted":false}
+			for key in ["key","scene","choice"]:
+				if not route.get(key) is String: return {"accepted":false}
+			var route_key: String = route.kind + ":" + route.key
+			if route.key.is_empty() or route_keys.has(route_key): return {"accepted":false}
+			route_keys[route_key] = true
+			var found := false
+			for scene in d.scenes:
+				if scene.id == route.scene and scene.status == "approved":
+					found = (scene.choices.is_empty() and route.choice.is_empty()) or route.choice in scene.choices
+			if not found: return {"accepted":false}
+		var adapter = Adapter.new(d)
+		adapters[d.id] = adapter
+		metadata.append(adapter.definition())
+	var bound := Binding.build(metadata,adapters,role,test_mode)
+	if not bound.accepted: return bound
+	if world.has("story_archive") and not bound.runtime.restore(world.story_archive.snapshot):
+		close(bound)
+		return {"accepted":false,"reason":"incompatible_archive"}
+	for id in bound.order:
+		if not bound.runtime.enable_module(id):
+			close(bound)
+			return {"accepted":false}
+	bound.adapters = adapters
+	return bound
+static func close(bound: Dictionary) -> void:
+	if bound.has("runtime"):
+		bound.runtime.shutdown()
+		bound.runtime.free()
+static func prepare(world: Dictionary, entries: Array, role: String, actor: String, life: String, kind: String, key: String, test_mode: bool = false) -> Dictionary:
+	# Caller has already verified the domain action. Never called directly by an RPC.
+	if role not in ["single","server"] or life.is_empty(): return {"accepted":false,"reason":"authority"}
+	var person: Dictionary = world.get("people",{}).get(actor,{})
+	if person.get("life") != life or not person.get("alive",false) or person.get("offline",true): return {"accepted":false,"reason":"life"}
+	var bound := open(world,entries,role,test_mode)
+	if not bound.accepted: return bound
+	var changed := false
+	for entry in entries:
+		for route in entry.routes:
+			if route.kind != kind or route.key != key: continue
+			var adapter = bound.adapters[entry.definition.id]
+			# Canonical per-scene receipt; identities never leave authoritative archive.
+			var receipt := JSON.stringify([actor,life,route.scene]).sha256_text()
+			if adapter.submit(bound.runtime,world,actor,life,receipt,route.scene,route.choice): changed = true
+	var result := {"accepted":true,"changed":changed}
+	if changed: result.archive = {"schema":1,"revision":Archive.revision(world)+1,"snapshot":bound.runtime.snapshot()}
+	close(bound)
+	return result

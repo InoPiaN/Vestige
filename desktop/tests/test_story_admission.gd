@@ -25,5 +25,18 @@ func _initialize() -> void:
 	World.born(w,"local","Fixture")
 	check(not Policy.local_complete(w,game.story_entries(),"local",w.people.local.life),"unapproved ending cannot unlock local product entry")
 	check(not Policy.local_complete(w,Fixture.entries(),"local",w.people.local.life),"synthetic story refused at local product gate")
+	var e := Fixture.entries()
+	e[0].definition.test_only = false # Fixture-only simulation of approved content.
+	w.people.local.offline = false
+	for action in [["investigation","last_promise"],["evidence","E05:E07"],["record","review"]]:
+		var prepared := Policy.Game.prepare(w,e,"single","local",w.people.local.life,action[0],action[1])
+		w.story_archive = prepared.archive
+	check(not Policy.local_complete(w,e,"local",w.people.local.life),"completed side story cannot implicitly grant multiplayer")
+	e[0].grants_multiplayer_entry = true
+	check(Policy.local_complete(w,e,"local",w.people.local.life),"explicitly designated completed story satisfies local gate only")
+	w.people.local.alive = false
+	check(not Policy.local_complete(w,e,"local",w.people.local.life),"dead life completion does not decide inheritance policy")
+	w.people.local.alive = true
+	check(not Policy.local_complete(w,e,"local","old-life"),"wrong life cannot use local completion")
 	game.free()
 	quit(1 if failures else 0)

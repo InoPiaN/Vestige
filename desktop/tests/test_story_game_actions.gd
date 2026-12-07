@@ -55,6 +55,8 @@ func run() -> void:
 	check(game.choose_registered_dialogue("local",life,session,"token","kael_token",0).is_empty() and game.world == before,"mapped dialogue rolls back statement and branch on save failure")
 	game.fail_story_save = false
 	check(not game.choose_registered_dialogue("local",life,session,"token","kael_token",0).is_empty(),"verified NPC dialogue advances mapped optional scene")
+	before = game.world.duplicate(true)
+	check(not game.choose_registered_dialogue("local",life,session,"token","kael_token",0).is_empty() and game.world == before,"completed unchanged dialogue remains readable without duplicate progression")
 	game.fail_story_save = true
 	before = game.world.duplicate(true)
 	check(not game.reconstruct_registered("local","E05","E07",life).accepted and game.world == before,"evidence inference rolls back with failed story save")

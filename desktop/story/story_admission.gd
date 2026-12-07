@@ -5,6 +5,7 @@ const Completion = preload("res://story/story_completion_contract.gd")
 static func policy(product_requested: bool, editor_environment: bool) -> String:
 	return "development" if editor_environment and not product_requested else "product"
 static func local_complete(world: Dictionary, entries: Array, actor: String, life: String) -> bool:
+	if not world.get("people",{}).get(actor,{}).get("alive",false): return false
 	var bound := Game.open(world,entries,"single")
 	if not bound.accepted: return false
 	var complete := false

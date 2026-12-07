@@ -27,3 +27,20 @@ main의 실제 조사/E, 인증 대화 선택, 증거 조합, 기록물 열람 �
 ## P7-E
 실제 connect_world/register_player에 제품용 로컬 완료 검사 및 서버 verifier 경계 연결. 별도 grants_multiplayer_entry 승인 지정이 있는 콘텐츠만 로컬 진입 조건이 될 수 있다. 서버 verifier는 구현되지 않은 완료증명 발급자를 대신해 항상 false: 클라이언트 look JSON/완료 사전을 신뢰하지 않는다. 실제 허브/엔딩/재화 이전 없음.
 Godot 에디터 실행은 development 경로(메뉴 '개발 서버 접속'), export 실행은 product 기본값. 에디터에서도 --product-multiplayer로 제품 거절 경로 검사 가능. exported 게임에서 클라이언트 플래그로 개발 우회 불가. 기존 ENet 프로브는 editor 환경을 사용한다. 검사12 PASS. 새 거절 안내 RPC는 동일 버전 클라이언트/서버가 필요하며 register_player 인자 계약은 유지한다.
+
+## P7-F 최종 검증
+- 기준1503 + 신규69 = **1572 PASS**, FAILURES []. 저장20/권한투영9/실제게임행동18/UI6/진입16. 완료된 변경 없는 대사 재열람은 허용하면서 중복 진행/보상을 막는 회귀1개 및 멀티 지정/사망/생애4개를 마지막으로 보강했다.
+- 실제 P7 main RPC/자동저장/서버 재시작/클라이언트 N/두 클라이언트/생애 변경/제품용 위조 완료 거절 PASS. 합성 정의만 test subclass로 주입, 기존 command/register_player 경로를 사용했다.
+- 기존 P5 실제 ENet PASS, 제1장 P1-F 실제 ENet PASS. 각각 독립 임시 월드. 동일27180 포트를 쓰므로 순차 실행.
+- 실제 Godot OpenGL 창에서 수첩 before/after2장 캡처·확인. [조사 전](../validation/p7/notebook-before.png), [조사 후](../validation/p7/notebook-after.png). 합성 스토리임을 화면에 표시.
+- [회귀](../validation/p7/godot-regression.txt), [P7 ENet](../validation/p7/game-enet.json), [P5 ENet](../validation/p7/p5-enet.json), [제1장 ENet](../validation/p7/chapter1-enet.json).
+- 사람 QA NOT_RUN. [분리된 실행 명령/체크리스트](../MANUAL_QA_P7.md) 준비. 수동 실행기 자체의 사람 조작은 미검증. 기존 실행 파일 재빌드/삭제 없음.
+
+## 현재 범위와 한계
+- 실제 연결: 기존 v23 자동저장/복원, 검증된 조사·대화·조합·열람의 원자적 이벤트 전달, 본인 snapshot 투영, N수첩, 실제 제품용/개발용 접속 경계.
+- 실제 활성화된 메인 장면 **0개**: 정본 승인된 main 장면과 행동 매핑이 제공되지 않았기 때문. 제1장/P5는 그대로 이용 가능하며 메인 ACT I에 강제 편입하지 않았다.
+- 저장에는 현재 장/완료/분기/지식의 근거인 버전별 이벤트를 보존하며 화면 상태는 재계산. 임의 완료 플래그/중복 캐시 없음. 완료 이벤트 자체는 보상 발급기가 아니며 새 보상을 추가하지 않았다.
+- 콘텐츠 버전/모듈 목록 변경 시 자동 이관 없음. Runtime.restore는 정확한 등록 구성과 버전을 요구하므로 진행이 있는 월드에 새 모듈을 추가하려면 별도 승인된 이관이 필요하다. 불일치 archive를 지우지 않고 진행을 차단한다.
+- 기존 Runtime 모듈당 receipt1024 제한, 단일 서버 main-thread writer, 기존 WorldStore staging/backup/fsync 한계 유지. 대규모 운영/동시 프로세스 writer는 별도 과제.
+- 제품용 서버 완료증명 발급자는 미구현·기본 거절. 인터페이스만 연결했으며 Steam 인증/서명된 증명/실제 허브는 후속. 로컬 파일의 완료는 서버 권한 증명이 아니다.
+- 사망 후 계승, 길표식 기호 일치/과거 관계, 각 막의 실제 장면/선택/완료조건, 엔딩·계승 대상은 승인 전 보류.

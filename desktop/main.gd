@@ -1645,6 +1645,8 @@ func story_domain_action(actor: String, life: String, kind: String, key: String,
 	var success: bool = not result.is_empty() if kind == "dialogue" else result.get("recorded",result.get("accepted",false))
 	if not success: return result
 	var prepared := StoryGame.prepare(candidate,entries,mode,actor,life,kind,key,story_test_mode())
+	if prepared.get("accepted",false) and not prepared.get("changed",false) and candidate == world:
+		return result # Re-reading an already completed, unchanged dialogue is harmless.
 	if not prepared.get("accepted",false) or not prepared.get("changed",false):
 		return story_action_failure(kind,"지금은 이 이야기의 다음 행동을 진행할 수 없습니다.")
 	candidate.story_archive = prepared.archive

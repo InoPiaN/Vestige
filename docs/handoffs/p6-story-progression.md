@@ -28,3 +28,6 @@ B 범용 그래프·기존Director 일반화 + 합성검사 / C 프롤로그~ACT
 상태 소유자는 기존 Runtime이며 people→actor→life별 event 목록을 소유한다. InteractionContent가 활성/역할/현재 생애를 검사한다. Registry에 승인된 장/장면 및 선행 참조를 등록한다. 비활성화는 상태를 지우지 않는다. 오류는 bool/accepted=false와 Director reason으로 전달한다. 버전 불일치/잘못된 이벤트 순서는 reject_preserve다.
 
 분석 시 검토한 v23 story_progress 필드는 아직 추가하지 않았다. 미승인 실제 장면이 없는 상태에서 게임 저장/RPC를 먼저 확장하지 않고, 기존 ModuleStore의 합성 파일로 지속성 계약을 검증했다. 따라서 게임 자동저장 통합/공개 snapshot 연결은 미구현이며 본 단계의 저장 검사를 실제 게임 저장 연결 완료로 해석하지 않는다. 기존 Chapter I/P5/v23 및 main 변경0. ModuleStore의 기존 단일 writer/백업·fsync 미지원 제한도 유지한다.
+
+## P6-C 開発 골격
+프롤로그→ACT I~V→에필로그 7개 장과 각 1개 placeholder를 개발 카탈로그에 선언했다. 모든 실제 장은 blocked이며 정본 장면 원문/엔딩을 포함하지 않는다. 실제 게임 조립 목록에 미등록. 승인된 공개 장면 심볼도 0개다. 별개의 test_only 복사본으로 7회 전환과 전체 완료를 검증했으며 카탈로그 원본은 변하지 않는다. 관련 검사19 PASS. 기술 ID는 정본 증거 ID가 아니다.

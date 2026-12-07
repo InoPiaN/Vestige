@@ -13,3 +13,6 @@
 ## P7-A
 선택적 story_archive(schema1/revision/Runtime snapshot)를 v23에 추가. 현재 장/완료/분기는 schema2 이벤트와 등록 정의로 재계산하며 모순될 수 있는 중복 캐시를 저장하지 않는다. 개인 지식은 승인된 정의의 완료 이벤트에서 투영할 수 있도록 하며 미승인 지식은 생성하지 않는다.
 실제 World.save_world/load_world, 실제 staging 실패, backup 복구, 구 v23, 중복·생애·버전 불일치 20검사 PASS. main 입력 연결은 다음 단계. 공통 Core 변경0. 모든 기존 세계 저장에서도 optional validator가 실행된다.
+
+## P7-B
+기존 인증 peer→actor/요청 life 검사는 유지. 새 범용 완료 RPC 없음. main.send_snapshot은 본인용 story_view를 만든 뒤 raw story_archive 및 legacy main_story를 제거한다. 기술 ID/다른 생애/미발견 지식은 표시 투영에 포함하지 않는다. enabled=false는 저장을 유지하고 새 완료/목표를 차단한다. 관련9검사 PASS. main 변경 근거는 기존 snapshot 경로의 개인 정보 경계 연결이다.

@@ -11,6 +11,9 @@ const InspectionTargets = preload("res://content/inspection_targets.gd")
 const RecordEpisode = preload("res://story/record_episode.gd")
 var record_sessions: Dictionary = {}
 var local_record_token: String = ""
+const StoryGame = preload("res://story/story_game_integration.gd")
+const StoryArchive = preload("res://story/story_archive.gd")
+const StoryContent = preload("res://story/story_game_content.gd")
 const RecordArchive = preload("res://features/records/record_archive.gd")
 const ContentAssembly = preload("res://story/chapter1_content_assembly.gd")
 var inspection_adapters: Dictionary = {}
@@ -285,6 +288,8 @@ func send_snapshot(peer: int) -> void:
 	if not can_send_to_peer(peer): return
 	var snapshot: Dictionary=world.duplicate(true)
 	Rules.Investigation.redact(snapshot,peers[peer])
+	snapshot.story_view = story_view_for(String(peers[peer]))
+	StoryArchive.redact(snapshot)
 	RecordArchive.redact(snapshot,peers[peer],String(world.people[peers[peer]].life))
 	for id in snapshot.people:
 		if id!=peers[peer]:
@@ -1582,3 +1587,10 @@ func record_episode_end(token: String) -> void:
 	if mode!="server" or not peers.has(peer): return
 	var actor: String=peers[peer]
 	if record_sessions.get(actor,{}).get("token","")==token and not token.is_empty(): record_sessions.erase(actor)
+
+# P7 trusted composition hooks. Tests subclass these; no command-line content injection.
+func story_entries() -> Array: return StoryContent.entries()
+func story_test_mode() -> bool: return false
+func story_view_for(actor: String) -> Array:
+	return StoryGame.view(world,story_entries(),mode,actor,String(world.get("people",{}).get(actor,{}).get("life","")),story_test_mode())
+func story_writer(candidate: Dictionary,path: String) -> bool: return Rules.save_world(candidate,path)

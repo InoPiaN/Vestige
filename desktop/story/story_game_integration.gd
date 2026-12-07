@@ -34,6 +34,10 @@ static func open(world: Dictionary, entries: Array, role: String, test_mode: boo
 		close(bound)
 		return {"accepted":false,"reason":"incompatible_archive"}
 	for id in bound.order:
+		var enabled := true
+		for entry in entries:
+			if entry.definition.id == id: enabled = entry.get("enabled",true)
+		if not enabled: continue
 		if not bound.runtime.enable_module(id):
 			close(bound)
 			return {"accepted":false}
@@ -62,3 +66,35 @@ static func prepare(world: Dictionary, entries: Array, role: String, actor: Stri
 	if changed: result.archive = {"schema":1,"revision":Archive.revision(world)+1,"snapshot":bound.runtime.snapshot()}
 	close(bound)
 	return result
+static func view(world: Dictionary, entries: Array, role: String, actor: String, life: String, test_mode: bool = false) -> Array:
+	if world.get("people",{}).get(actor,{}).get("life") != life: return []
+	var bound := open(world,entries,role,test_mode)
+	if not bound.accepted: return [{"title":"이야기 기록","notice":"지금은 진행 기록을 확인할 수 없습니다.","completed":[],"objectives":[],"knowledge":[]}]
+	var output: Array = []
+	for entry in entries:
+		var labels: Dictionary = entry.presentation
+		if not labels.get("title") is String or labels.title.is_empty(): continue
+		var adapter = bound.adapters[entry.definition.id]
+		var state: Dictionary = bound.runtime.state_for(entry.definition.id).people.get(actor,{}).get(life,Contract.initial_state(entry.definition))
+		var p := Contract.project(entry.definition,state)
+		if p.is_empty(): continue
+		var row := {"title":labels.title,"notice":"다음 행동을 확인해 주세요.","completed":[],"objectives":[],"knowledge":[]}
+		for scene in entry.definition.scenes:
+			if scene.status != "approved": continue
+			if p.completed.has(scene.id):
+				if labels.get("scenes",{}).has(scene.id): row.completed.append(labels.scenes[scene.id])
+				for fact in labels.get("knowledge",{}).get(scene.id,[]):
+					if fact is String and fact not in row.knowledge: row.knowledge.append(fact)
+			elif adapter.available() and Contract._reason(entry.definition,p,scene.id,scene.choices[0] if not scene.choices.is_empty() else "") == "ok":
+				if labels.get("objectives",{}).has(scene.id): row.objectives.append(labels.objectives[scene.id])
+		if not adapter.available(): row.notice = "지금은 이 이야기를 진행할 수 없습니다."
+		elif p.complete: row.notice = "현재 이야기의 진행을 마쳤습니다."
+		elif row.objectives.is_empty(): row.notice = "지금 확인할 수 있는 다음 행동이 없습니다."
+		output.append(row)
+	close(bound)
+	return output
+static func mapped(entries: Array, kind: String, key: String) -> bool:
+	for entry in entries:
+		for route in entry.routes:
+			if route.kind == kind and route.key == key: return true
+	return false

@@ -16,3 +16,7 @@
 
 ## P7-B
 기존 인증 peer→actor/요청 life 검사는 유지. 새 범용 완료 RPC 없음. main.send_snapshot은 본인용 story_view를 만든 뒤 raw story_archive 및 legacy main_story를 제거한다. 기술 ID/다른 생애/미발견 지식은 표시 투영에 포함하지 않는다. enabled=false는 저장을 유지하고 새 완료/목표를 차단한다. 관련9검사 PASS. main 변경 근거는 기존 snapshot 경로의 개인 정보 경계 연결이다.
+
+## P7-C
+main의 실제 조사/E, 인증 대화 선택, 증거 조합, 기록물 열람 결과에 고정 route 매핑 연결. 범용 scene/choice RPC 없음. 미매핑 Chapter I/P5는 기존 동작 그대로. 매핑이 있으면 도메인 행동도 후보 world에서 실행하여 증거/대화/진행이 함께 저장되며 실패 시 모두 취소한다. 검증된 대화 선택 키→고정 branch choice 매핑을 사용하고 클라이언트 선택으로 임의 장면을 지정하지 않는다.
+합성 연결은 tests/fixtures/story_network_game에서만 주입. production route 0개이며 Chapter I/P5가 ACT I 선행 조건이 되지 않는다. 실제 main 경로17검사 PASS(거리/세션/저장 실패, E/NPC/조합/열람, 브란 회상 비저장). 저장 JSON 숫자가 float로 복원되는 정상 특성 때문에 원본 int 사전 직접 비교 테스트를 JSON 정규화 비교로 수정했다.

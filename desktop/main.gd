@@ -403,7 +403,7 @@ func chapter1_dialogue_choose(token: String, choice: String, request_life: Strin
 	if choice=="leave":
 		dialogue_sessions.erase(peer)
 		return
-	var reply: Dictionary=inspection_adapters["chapter1.dialogue"].choose(world,player_id,request_life,session,token,choice,Time.get_ticks_msec())
+	var reply: Dictionary=choose_registered_dialogue(player_id,request_life,session,token,choice,Time.get_ticks_msec())
 	if reply.is_empty(): return
 	var choices: Array=[]
 	for item in reply.choices: choices.append(String(item.id))
@@ -458,7 +458,7 @@ func choose_chapter1_option(choice: String) -> void:
 			finish_chapter1_dialogue()
 			return
 		if not ensure_inspection_content(): return
-		var reply: Dictionary=inspection_adapters["chapter1.dialogue"].choose(world,me,String(world.people[me].life),local_dialogue_session,String(local_dialogue_session.get("token","")),choice,Time.get_ticks_msec())
+		var reply: Dictionary=choose_registered_dialogue(me,String(world.people[me].life),local_dialogue_session,String(local_dialogue_session.get("token","")),choice,Time.get_ticks_msec())
 		if reply.is_empty(): return
 		local_dialogue_session=make_dialogue_session(me,reply,String(local_dialogue_session.token))
 		show_chapter1_dialogue(reply,"")
@@ -539,7 +539,9 @@ func chapter1_reconstruct_reply(request_id: int, result: Dictionary) -> void:
 func reconstruct_registered(actor: String, first: String, second: String, request_life: String="") -> Dictionary:
 	if not ensure_inspection_content(): return {"accepted":false,"text":"현재 이 기록을 검토할 수 없습니다."}
 	var life: String = request_life if not request_life.is_empty() else String(world.get("people",{}).get(actor,{}).get("life",""))
-	return inspection_adapters["chapter1.inferences"].combine(world,actor,life,first,second)
+	var pair := [first,second]
+	pair.sort()
+	return story_domain_action(actor,life,"evidence",":".join(pair),func(candidate): return inspection_adapters["chapter1.inferences"].combine(candidate,actor,life,first,second))
 
 func submit_chapter1_combination(first: String, second: String) -> void:
 	if chapter1_board==null or not chapter1_board.visible: return
@@ -731,21 +733,25 @@ func inspection_request_allowed(peer: int, request_life: String) -> bool:
 	return world.get("people",{}).get(peers[peer],{}).get("life","") == request_life
 
 func inspect_chapter1(actor: String, target: String, request_life: String="") -> Dictionary:
-	var current_life: String = world.get("people",{}).get(actor,{}).get("life","")
+	var life: String = request_life if not request_life.is_empty() else String(world.get("people",{}).get(actor,{}).get("life",""))
+	return story_domain_action(actor,life,"investigation",target,func(candidate): return inspect_chapter1_on(candidate,actor,target,life))
+
+func inspect_chapter1_on(state: Dictionary, actor: String, target: String, request_life: String="") -> Dictionary:
+	var current_life: String = state.get("people",{}).get(actor,{}).get("life","")
 	if not request_life.is_empty() and request_life != current_life:
 		return InspectionTargets.failure("life_mismatch","생애가 변경되어 조사 요청을 취소했습니다.")
 	if not ensure_inspection_content(): return {"recorded":false, "message":"콘텐츠를 준비하지 못했습니다."}
 	if inspection_targets.has(target):
-		return InspectionTargets.execute(inspection_targets,inspection_adapters,world,actor,current_life,target)
+		return InspectionTargets.execute(inspection_targets,inspection_adapters,state,actor,current_life,target)
 	# Only the explicitly known, not-yet-migrated legacy targets retain their old route.
 	if not Chapter1Investigation.EVIDENCE.has(target): return InspectionTargets.failure("unregistered","지금은 이 대상을 조사할 수 없습니다.")
 	if not chapter1_interaction_adapter_enabled:
 		if mode not in ["single", "server"]: return {"recorded":false, "message":"권한이 없는 조사 요청입니다."}
-		var existed := Chapter1Investigation.has_evidence(world.people.get(actor, {}), target)
-		var report := Chapter1.inspect(world, actor, target)
-		return {"recorded":not existed and Chapter1Investigation.has_evidence(world.people.get(actor, {}), target), "message":report}
-	var life: String = world.get("people", {}).get(actor, {}).get("life", "")
-	return Chapter1Interaction.execute(world, actor, target, mode, life)
+		var existed := Chapter1Investigation.has_evidence(state.people.get(actor, {}), target)
+		var report := Chapter1.inspect(state, actor, target)
+		return {"recorded":not existed and Chapter1Investigation.has_evidence(state.people.get(actor, {}), target), "message":report}
+	var life: String = state.get("people", {}).get(actor, {}).get("life", "")
+	return Chapter1Interaction.execute(state, actor, target, mode, life)
 
 func interact() -> void:
 	if RecordEpisode.nearby(world,me)=="house":
@@ -1524,8 +1530,18 @@ func record_choose_authority(actor: String,life: String,token: String,action: St
 	var candidate: Dictionary=adapter.prepare(world,actor,life,action,int(session.revision),session.station,session.witness)
 	if candidate.is_empty(): return record_response(actor,life,session.station,"상태가 바뀌어 요청을 취소했습니다. 다시 확인해 주세요.")
 	if candidate.get("review",false):
+		if StoryGame.mapped(story_entries(),"record",action):
+			var reviewed := story_domain_action(actor,life,"record",action,func(_candidate): return {"accepted":true})
+			if not reviewed.get("accepted",false): return record_response(actor,life,session.station,String(reviewed.get("text","진행을 저장하지 못했습니다.")))
 		return record_response(actor,life,session.station,RecordEpisode.Data.scene("review"),true)
-	if not RecordArchive.commit(world,candidate,save_path,Rules.save_world):
+	var saved := false
+	if StoryGame.mapped(story_entries(),"record",action):
+		var outcome := story_domain_action(actor,life,"record",action,func(copy):
+			copy.record_archive = candidate.duplicate(true)
+			return {"accepted":true})
+		saved = outcome.get("accepted",false)
+	else: saved = RecordArchive.commit(world,candidate,save_path,Rules.save_world)
+	if not saved:
 		return record_response(actor,life,session.station,"저장하지 못해 행동을 적용하지 않았습니다. 다시 시도해 주세요.")
 	var flags:=RecordArchive.flags(candidate,actor,life)
 	var text:=RecordEpisode.Data.scene(action,flags.get("shared",false))
@@ -1594,3 +1610,33 @@ func story_test_mode() -> bool: return false
 func story_view_for(actor: String) -> Array:
 	return StoryGame.view(world,story_entries(),mode,actor,String(world.get("people",{}).get(actor,{}).get("life","")),story_test_mode())
 func story_writer(candidate: Dictionary,path: String) -> bool: return Rules.save_world(candidate,path)
+
+func choose_registered_dialogue(actor: String, life: String, session: Dictionary, token: String, choice: String, now: int) -> Dictionary:
+	if not ensure_inspection_content(): return {}
+	var key: String = String(session.get("npc_id","")) + ":" + choice
+	return story_domain_action(actor,life,"dialogue",key,func(candidate): return inspection_adapters["chapter1.dialogue"].choose(candidate,actor,life,session,token,choice,now))
+
+func story_action_failure(kind: String, text: String) -> Dictionary:
+	if kind == "dialogue":
+		if mode == "single": message(text)
+		return {}
+	return {"recorded":false,"accepted":false,"message":text,"text":text}
+
+func story_domain_action(actor: String, life: String, kind: String, key: String, operation: Callable) -> Dictionary:
+	var entries := story_entries()
+	# Unmapped Chapter I/P5 retain their exact existing semantics and save contract.
+	if not StoryGame.mapped(entries,kind,key): return operation.call(world)
+	var person: Dictionary = world.get("people",{}).get(actor,{})
+	if mode not in ["single","server"] or person.get("life") != life or not person.get("alive",false) or person.get("offline",true):
+		return story_action_failure(kind,"현재 이 행동을 진행할 수 없습니다.")
+	var candidate := world.duplicate(true)
+	var result: Dictionary = operation.call(candidate)
+	var success: bool = not result.is_empty() if kind == "dialogue" else result.get("recorded",result.get("accepted",false))
+	if not success: return result
+	var prepared := StoryGame.prepare(candidate,entries,mode,actor,life,kind,key,story_test_mode())
+	if not prepared.get("accepted",false) or not prepared.get("changed",false):
+		return story_action_failure(kind,"지금은 이 이야기의 다음 행동을 진행할 수 없습니다.")
+	candidate.story_archive = prepared.archive
+	if not StoryArchive.commit(world,candidate,save_path,story_writer):
+		return story_action_failure(kind,"저장하지 못해 행동을 적용하지 않았습니다. 다시 시도해 주세요.")
+	return result

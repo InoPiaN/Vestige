@@ -21,3 +21,10 @@ main_story_contract/director/snapshot 및 브랜치의 foundation/ACT I/waymarke
 ### 이후 단계 및 위험
 B 범용 그래프·기존Director 일반화 + 합성검사 / C 프롤로그~ACT V~에필로그의 blocked 개발 카탈로그 / D 길표식 비활성 연결 검토 / E 싱글 완료·허브 인계 계약 / F 전체 회귀·실제ENet·가이드.
 범위 밖: 승인 없는 원문/결말/정체/캐릭터 이전, P5 실내맵/운반/최종아트. 실제 스토리는 미승인 장면을 완료/노출하지 않으며 합성 장면은 test_only다. 새 허브 진입은 완료 검증 후 인터페이스만 제공하고 기존 ENet 검증/직접 개발서버 경로와 구분한다. 인계 payload는 기록/칭호/반응의 승인된 ID 후보만 포함하며 아이템/재화/캐릭터 직접 이전 없음.
+
+## P6-B 구현 및 관련 검사
+38개 합성 검사 PASS (`test_story_progress.gd`). 기존 Contract/Director의 선행 검사 원칙을 schema2 그래프로 일반화했다. chapter.required 완료 시 다음 장, 마지막 승인 장 완료 시 complete를 투영한다. 선택은 장면당 한 번이며 저장된 events를 순서대로 재검증하여 완료 플래그 위조를 거부한다. 그래프 정의는 신뢰된 구성 데이터, submit 호출은 인증된 서버의 완료 이벤트 경계다. 임의 클라이언트 scene ID를 이 메서드에 전달하는 RPC는 제공하지 않는다.
+
+상태 소유자는 기존 Runtime이며 people→actor→life별 event 목록을 소유한다. InteractionContent가 활성/역할/현재 생애를 검사한다. Registry에 승인된 장/장면 및 선행 참조를 등록한다. 비활성화는 상태를 지우지 않는다. 오류는 bool/accepted=false와 Director reason으로 전달한다. 버전 불일치/잘못된 이벤트 순서는 reject_preserve다.
+
+분석 시 검토한 v23 story_progress 필드는 아직 추가하지 않았다. 미승인 실제 장면이 없는 상태에서 게임 저장/RPC를 먼저 확장하지 않고, 기존 ModuleStore의 합성 파일로 지속성 계약을 검증했다. 따라서 게임 자동저장 통합/공개 snapshot 연결은 미구현이며 본 단계의 저장 검사를 실제 게임 저장 연결 완료로 해석하지 않는다. 기존 Chapter I/P5/v23 및 main 변경0. ModuleStore의 기존 단일 writer/백업·fsync 미지원 제한도 유지한다.

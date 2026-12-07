@@ -1,0 +1,23 @@
+# P6 메인 스토리 진행 — 2026-12-07
+기준 d021c12 /1423 PASS, 브랜치 codex/p6-story-progression. P5 사람 QA 미실행 상태를 유지한다. 기존 사용자 저장/스태시/타 작업트리 보호, push/main 병합 없음.
+
+## P6-A 분석 완료
+| 브랜치 | 확인 HEAD | 실제 범위 |
+|---|---|---|
+| feature/main-story-state-contract-v1 | 59544aa | person.main_story의 선택적 schema1, current_act1~5, 사건/지식/결정/관계 및 특정 인물 엔딩 필드. Store 미연결 |
+| feature/main-story-director-v1 | 3eba79d | apply_event의 선행 사건/지식/중복/현재막 검사 후 변이, 명시적 advance_act |
+| feature/main-story-act1-foundation-v1 | 961c7f1 | 길표식 정의·증거 텍스트·세라 조건부대사, main snapshot의 타인 main_story 제거 |
+| feature/main-story-waymarker-interaction-v1 | 9235e4a | 좌표3,16/반경1.25, 서버·싱글/생애/지역/거리 검증, main E/N 경로와 증거 생성 |
+
+main_story_contract/director/snapshot 및 브랜치의 foundation/ACT I/waymarker 문서를 git show로 확인했다. 전체 브랜치 병합 없음. 과거 문서의 정본 확정 주장은 현 승인 근거를 대신하지 않는다. 길표식 텍스트의 '과거 탐사 수첩 기호와 일치'·주인공 과거 경로·세라 발화는 이번에 활성화하지 않는다.
+
+### 재사용·중복·충돌 판단
+- MainStoryDirector의 '모든 선행조건 확인 후 한 번만 변이'와 Contract의 flags/정확한 정수/비파괴 초기화 원칙을 동일 파일명의 범용 schema2 구현으로 발전시킨다. 고정1~5막과 인물별 엔딩 enum을 새 진행 코드에 이식하지 않는다. 코드 출처를 파일에 명시한다.
+- 기존 ContentRegistry는 정의 ID/참조/의존 등록, Binding/Runtime은 모듈 수명/역할 담당. 스토리 그래프 검증은 장·장면의 콘텐츠 의미만 추가하며 Registry/Manager/Event Bus를 새로 만들지 않는다.
+- P4 InteractionContent의 actor/life/권한·활성 검사를 재사용. P5 원장과 main_story/Chapter I 상태는 서로 변환하거나 병합하지 않는다.
+- 기존 branch main.gd를 반입하면 P4/P5 RPC·세션·snapshot 변경과 충돌한다. main은 새 저장 투영/허브 진입 계약에 필요한 작은 연결만 검토한다.
+- 저장은 별도 선택적 story_progress 네임스페이스에 actor/life/storyID별 상태를 보존한다. old person.main_story schema1은 자동 이관하지 않는다. 새 schema 형식과 정의 버전이 맞지 않으면 원본 보존/거절. 과거 main_story도 타인 snapshot에서 삭제하는 기존 helper 원칙을 재사용한다.
+
+### 이후 단계 및 위험
+B 범용 그래프·기존Director 일반화 + 합성검사 / C 프롤로그~ACT V~에필로그의 blocked 개발 카탈로그 / D 길표식 비활성 연결 검토 / E 싱글 완료·허브 인계 계약 / F 전체 회귀·실제ENet·가이드.
+범위 밖: 승인 없는 원문/결말/정체/캐릭터 이전, P5 실내맵/운반/최종아트. 실제 스토리는 미승인 장면을 완료/노출하지 않으며 합성 장면은 test_only다. 새 허브 진입은 완료 검증 후 인터페이스만 제공하고 기존 ENet 검증/직접 개발서버 경로와 구분한다. 인계 payload는 기록/칭호/반응의 승인된 ID 후보만 포함하며 아이템/재화/캐릭터 직접 이전 없음.

@@ -17,3 +17,8 @@
 - [제1장 승인 결정 상세](CHAPTER_I_APPROVED_DECISIONS.md): DEC-01/02 및 A~AC 총 31개 승인 기록.
 - [출처·충돌·누락 대응표](STORY_SOURCE_RECONCILIATION.md): 고정 커밋 출처, 미복원 범위 및 구현 차이.
 - [콘텐츠 등록 계약 제안](CONTENT_MODULE_CONTRACT.md): Core와 독립된 등록/검증 경계. 구현 승인과 별개.
+
+## 2026-12-08 STORY BIBLE 통합 (3차)
+- [STORY BIBLE 통합 인덱스](STORY_BIBLE.md)를 제작 시작점으로 사용한다.
+- sources/chapter1/에 기존 인물·지식·장면 초안 4개, sources/concept/에 초기 콘셉트 1개, sources/main/에 메인 인계 3개 원문을 보존했다. 원래 상대 링크/실행 명령은 역사적 기록이며 현재 경로와 일치하지 않을 수 있다.
+- 기존 초안의 승인 상태는 변경하지 않는다. 메인 22장면 원문 및 DEC-02AD~AW는 여전히 미확보.

@@ -36,3 +36,6 @@
 
 ## DEC-WORLD-002/003 (승인)
 공식 명칭 잿빛 마을(Ash Village). 세라와 카엘은 메인/지역 서사에서 각각 동일 인물. 지역 사건과 메인 사고의 인과를 결합하지 않는다. [NPC 생활 및 동선 제작 제안](production/VILLAGE_NPC_FLOW.md).
+
+## DEC-WORLD-004 (승인)
+스토리 진행에 따른 제한적 NPC 이동. 지역 조사 독립성 유지, 카엘 ACT II 보급 지점 재회 유지. [NPC 동선](production/VILLAGE_NPC_FLOW.md). [마을 아트 디렉션](production/ASH_VILLAGE_VISUAL_DIRECTION.md)은 다음 결정 후보.

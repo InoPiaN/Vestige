@@ -44,3 +44,6 @@ Godot 에디터 실행은 development 경로(메뉴 '개발 서버 접속'), exp
 - 기존 Runtime 모듈당 receipt1024 제한, 단일 서버 main-thread writer, 기존 WorldStore staging/backup/fsync 한계 유지. 대규모 운영/동시 프로세스 writer는 별도 과제.
 - 제품용 서버 완료증명 발급자는 미구현·기본 거절. 인터페이스만 연결했으며 Steam 인증/서명된 증명/실제 허브는 후속. 로컬 파일의 완료는 서버 권한 증명이 아니다.
 - 사망 후 계승, 길표식 기호 일치/과거 관계, 각 막의 실제 장면/선택/완료조건, 엔딩·계승 대상은 승인 전 보류.
+
+## P7-G (2026-12-08)
+[누적 기준점](../P7_INTEGRATION_BASELINE.md)과 변경 파일/커밋 목록 작성 완료. 콘텐츠 P1~P7 신규466/전체1572, P7 신규69. 기존 Core 개발 구간과 구분, 저장/RPC 호환성·콘텐츠 추가·승인 후 원격 백업/통합 계획 명시. 실제 push/main 병합 없음. A c1c3a32 / B b6ae481 / C 1c53045 / D 5deaa8f / E 542ded3 / F 4c48ac1 / G 이 안내 포함 커밋.

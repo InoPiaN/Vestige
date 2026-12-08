@@ -1,3 +1,5 @@
+> 2026-12-08 P7: 실제 v23 저장·검증된 상호작용·본인 snapshot·N수첩·제품/개발용 접속 경계 통합. 기준1503+신규69=1572 PASS, 실제 P7/P5/제1장 ENet PASS. Core0, main 및 world_store 최소 연결. 제작용 승인 메인 장면0, 완료증명 발급자 미구현·제품용 기본 거절. 사람 QA NOT_RUN. 브랜치 `codex/p7-story-game-integration`. [구현·검증](handoffs/p7-story-game-integration.md) · [누적 기준점/백업 계획](P7_INTEGRATION_BASELINE.md) · [수동 QA](MANUAL_QA_P7.md). push/main 병합 없음.
+
 > 2026-12-07 P6: 콘텐츠 계층 진행 구조·차단된 7장 골격·로컬 완료 계약 구현. 기존1423+신규80=1503 PASS, P6 합성/기존 P5 실제 ENet PASS. Core/main/v23 변경0. 실제 게임 자동저장·허브·길표식 활성화는 미연결, 사람 QA NOT_RUN. [범위/제약](handoffs/p6-story-progression.md), [등록 가이드](STORY_CONTENT_AUTHORING.md). 브랜치 `codex/p6-story-progression`, push/main 병합 없음.
 
 > 2026-12-04 P5-A~G: 공통 원장·선택적 v23 저장·승인 에피소드 상태·기존 대사 draft 연결·전체1423/실제ENet·화면/수동QA 준비 완료. 사람 P5 QA는 NOT_RUN. 다음은 사용자 QA 발견 문제만 수정, 최종 실내 표현/아트 교체와 미확정 서사 결정은 별도 범위. [결과](handoffs/p5-record-episode.md) · [임시 목록](PLACEHOLDER_MANIFEST.md).

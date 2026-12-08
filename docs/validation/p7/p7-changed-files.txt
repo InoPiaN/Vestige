@@ -1,0 +1,26 @@
+As of P7-F 4c48ac1; documentation-only P7-G is separate.
+M	desktop/main.gd
+A	desktop/story/story_admission.gd
+A	desktop/story/story_archive.gd
+A	desktop/story/story_game_content.gd
+A	desktop/story/story_game_integration.gd
+A	desktop/tests/capture_story_game.gd
+A	desktop/tests/fixtures/story_game_fixture.gd
+A	desktop/tests/fixtures/story_network_game.gd
+A	desktop/tests/manual_story_qa.gd
+A	desktop/tests/network_story_game.gd
+A	desktop/tests/test_story_admission.gd
+A	desktop/tests/test_story_game_actions.gd
+A	desktop/tests/test_story_game_ui.gd
+A	desktop/tests/test_story_privacy.gd
+A	desktop/tests/test_story_world_store.gd
+M	desktop/world_store.gd
+A	docs/MANUAL_QA_P7.md
+A	docs/handoffs/p7-story-game-integration.md
+A	docs/validation/p7/chapter1-enet.json
+A	docs/validation/p7/game-enet.json
+A	docs/validation/p7/godot-regression.txt
+A	docs/validation/p7/notebook-after.png
+A	docs/validation/p7/notebook-before.png
+A	docs/validation/p7/p5-enet.json
+A	scripts/run_story_game_enet.py

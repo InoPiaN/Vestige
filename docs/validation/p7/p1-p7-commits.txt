@@ -1,0 +1,33 @@
+1264400 feat: add content metadata registration and reference validation
+6835a7e feat: bind E01 investigation through reusable content adapter
+2f3a2a6 docs: record P2 content adapter contracts and validation
+cef2fc0 fix: validate investigation requests against authenticated life
+4387222 feat: route inspections through explicit target definitions
+4f57299 feat: register E05 with shared evidence content adapter
+cf9b1ef feat: register remaining Chapter I physical evidence
+f37a37b feat: distinguish content failures and prioritize available interactions
+62c0d7c feat: bind Chapter I dialogue to authenticated content sessions
+8a64893 feat: bind existing inference board and Sera review permissions
+58367c6 docs: explain physical dialogue and inference content registration
+60136a0 test: prepare isolated manual Chapter I QA workflow
+ec6a3bf docs: audit P4 integration and propose P5 record preservation
+31424c0 fix: render registered Chapter I residents and investigation landmark
+dadb48d feat: validate private record aggregates and isolated persistence
+bf6d538 feat: checkpoint record aggregates atomically with v23 worlds
+9da1543 feat: model provisional archive episode through approved decisions
+95667c5 feat: connect archive episode sessions and sourced draft dialogue
+691020d test: verify archive episode ENet isolation restart and session revocation
+c05177b test: capture archive episode screens and prepare manual QA
+d021c12 docs: inventory provisional archive data and hand off P5 validation
+9764455 docs: analyze main story branches and define P6 integration boundaries
+2a6a623 feat: add data-driven story progression through existing content runtime
+335266a feat: add blocked main story skeleton and synthetic full progression checks
+37a01a2 docs: map legacy waymarker to content contracts without activating unapproved lore
+ab7f8ed feat: define fail-closed story completion eligibility and empty carryover proposal
+dc80dcb test: verify story isolation restart and full regression with authoring handoff
+c1c3a32 feat: persist story runtime atomically inside optional v23 archive
+b6ae481 feat: project only current-life story progress in game snapshots
+1c53045 feat: connect verified gameplay actions to atomic story progression
+5deaa8f feat: show spoiler-safe story progress in existing notebook
+542ded3 feat: enforce server-owned product admission with isolated editor access
+4c48ac1 test: verify real game story persistence networking and notebook QA

@@ -1,3 +1,5 @@
+> P7 갱신 (2026-12-08): 아래 P6의 실제 게임 저장/UI/접속 미연결 설명은 당시 상태다. 현재는 기존 v23의 선택적 story_archive, main의 검증된 상호작용과 N수첩 및 접속 계약에 연결됐다. 제작용 장면 승인 매핑과 서버 완료증명 발급자는 여전히 보류. [최신 추가 절차/호환성](P7_INTEGRATION_BASELINE.md), [검증](handoffs/p7-story-game-integration.md).
+
 # 스토리 진행 콘텐츠 연결 가이드 — P6
 
 상태: 콘텐츠 계층과 분리된 저장/ENet 합성 검증 완료. 실제 게임의 자동저장·허브·UI 연결은 미구현. `main_story_catalog.gd`는 개발용 차단 골격이며 production 조립 목록에 없다.

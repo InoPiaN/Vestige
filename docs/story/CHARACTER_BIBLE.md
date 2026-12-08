@@ -24,4 +24,8 @@
 작가가 아는 확정 사실과 NPC/플레이어가 알게 된 사실을 분리한다. 미발견 사실은 수첩, UI, 네트워크 및 NPC 응답에 선공개하지 않는다.
 
 ## 별도 이렌 조사 콘텐츠
-이렌·브란·세라·카엘의 지역 설정은 [인물 설정집 원문](sources/chapter1/CHAPTER1_CHARACTER_BIBLE_DRAFT.md), [지식 트리](sources/chapter1/CHAPTER1_CHARACTER_KNOWLEDGE_TREE_DRAFT.md), [승인 결정](CHAPTER_I_APPROVED_DECISIONS.md)에 보존된다. 기존 코드의 세라·카엘을 메인 인물과 자동 동일시하거나 서로 다른 인물로 확정하지 않는다. 매핑과 시간 관계는 보류.
+이렌·브란·세라·카엘의 지역 설정은 [인물 설정집 원문](sources/chapter1/CHAPTER1_CHARACTER_BIBLE_DRAFT.md), [지식 트리](sources/chapter1/CHAPTER1_CHARACTER_KNOWLEDGE_TREE_DRAFT.md), [승인 결정](CHAPTER_I_APPROVED_DECISIONS.md)에 보존된다. DEC-WORLD-003 A 승인: 지역 세라와 메인 세라는 동일 인물이며, 지역 카엘과 메인 카엘도 동일 인물이다. 기존 NPC 기술 ID 매핑과 등장 시점 및 사건의 시간 관계는 보류. 두 콘텐츠의 지식·권한·진행 상태는 별도 관리한다.
+
+## 통합 인물의 추가 경계
+세라는 사고 이후 주인공을 만난 독립 기록 보존자이며 지역 조사 의뢰·보존도 담당한다. 지역 반출 승인 주체가 세라 본인이라고 확정하지 않는다. 브란 개인 회상 공유 내용은 저장·기록하지 않는 기존 규칙을 유지한다.
+카엘은 옛 조사단 안전·물류 담당자 및 구조자이며 지역 사건의 표식 소유·예배당 방문을 진술했다. 과거 구조 활동은 지역 사건의 무죄 근거가 아니고 지역 사건의 의혹은 조사단 사고의 새로운 책임 근거가 아니다. 이렌 실종 원인 및 카엘의 실제 조작 여부는 미확정이다. ACT II 재회 장소는 옛 보급 지점이다. 구체적인 체류/이동 시점은 별도 결정.

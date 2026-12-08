@@ -1,5 +1,14 @@
 # 기존 콘텐츠 연결 가이드
-2026-12-03 · P4. 이 문서는 승인된 기존 콘텐츠를 연결하는 개발 가이드다. 새 사실·증거·결말의 승인을 대신하지 않는다.
+2026-12-08 · P7 기준 검토. 아래 1~3절은 P4의 기존 조사·대화·추론 재사용 예제이며, P7 저장·진행 연결은 상단 보충과 [제작 인계](CONTENT_PRODUCTION_HANDOFF.md)를 따른다. 이 문서는 승인된 기존 콘텐츠를 연결하는 개발 가이드다. 새 사실·증거·결말의 승인을 대신하지 않는다.
+
+## P7 제작 전환 기준
+기반 시스템 확장은 보류한다. 정본/콘텐츠 자료가 제공되면 현재 계약으로 작은 콘텐츠 단위를 연결한다. 제작용 메인 장면0, 사람 P5/P6/P7 QA 미실행 상태다. 신규 지역/NPC/음악까지 데이터만 넣으면 작동하는 도구가 완성된 것은 아니다.
+
+- 콘텐츠별 입력/실제 연결 파일/미구현 경계: [콘텐츠 제작 인계 명세](CONTENT_PRODUCTION_HANDOFF.md).
+- 장/장면 그래프: [스토리 작성 가이드](STORY_CONTENT_AUTHORING.md). 메인 조립은 `desktop/story/story_game_content.gd`, 제1장 조립은 `desktop/story/chapter1_content_assembly.gd`로 구분.
+- 저장: v23 선택적 story_archive, 이벤트/분기/정의 버전 보존, 장/목표/지식은 재계산. 모듈 집합이나 정의 버전 변경에 대한 자동 이관은 없다.
+- 권한: 기존 서버 검증 후 고정 route 사용. investigation=target, dialogue=NPC:choice, evidence=정렬된 증거 ID쌍, record=action. 범용 완료 RPC를 추가하지 않는다.
+- 테스트:1572 PASS는 P7 최종 실행 결과, 실제 ENet PASS와 사람 QA는 별개. 이번 문서 갱신으로 재실행한 결과가 아니다.
 
 ## 공통 작업 순서
 1. docs/story-canon-recovery@ad3eea6와 해당 승인 결정/구현 대응표를 확인한다. 미복원 장면을 채우지 않는다.
@@ -12,7 +21,7 @@
 - ContentBinding.build(definitions,adapters,role,test_mode=false)는 Registry 검증→실제 ID/key/schema/dependencies 대조→비활성 Runtime을 만든다.
 - main.ensure_inspection_content는 타깃 검증 후 기존 Runtime으로 활성화한다. 직접 여러 번 구독하거나 자동 스캔하지 않는다.
 - manifest의 content_version과 state_schema_version은 별개다. approval_status=approved, test_only=false, canon_sources에는 고정 커밋/문서/결정 ID를 넣는다. 승인 문자열이 실질 승인을 보증하지는 않는다.
-- state_scope는 person/life/private다. 실제 데이터는 world.people[actor].story에만 저장한다. Runtime에는 증거/관계의 사본을 두지 않는다.
+- state_scope는 person/life/private다. 제1장 실제 증거/관계는 world.people[actor].story에 저장하고 Runtime에 중복 사본을 두지 않는다. P5 기록은 world.record_archive, P7 메인 진행은 world.story_archive의 Runtime snapshot에 별도로 저장한다. 서로 강제로 병합하지 않는다.
 - adapter 인자는 신뢰된 조립 코드가 제공한다. actor는 로컬 me 또는 서버 peers[peer], life는 요청 당시 생애다. RPC payload에서 actor/완료/보상/지식 값을 받아 쓰지 않는다.
 
 ## 1. 물리적 조사 대상
@@ -83,7 +92,7 @@ chapter1.inferences를 등록하고 main.reconstruct_registered를 통해 호출
 
 세라 대화 어댑터는 optional review_content로 동일 추론 모듈의 활성 여부를 조회한다. 일반 NPC 대화는 추론 모듈 없이도 가능하므로 필수 lifecycle dependency로 묶지 않는다. 추론 비활성 시 새 verify 선택지를 숨기고 이미 열린 선택지도 실행하지 않는다. 실제 검증은 기존 Chapter1Dialogue가 처리한다.
 
-결과는 {accepted,text,...}다. accepted는 메모리 변경이며 영구 저장 완료가 아니다. 저장 실패 안내·재시도는 기존 checkpoint 계약을 따른다. I01/I02/I05/I06/identity/결말을 임의 해금하지 않는다.
+결과는 {accepted,text,...}다. 기존 미매핑 제1장 경로의 accepted는 메모리 변경이며 영구 저장 완료가 아니다. P7의 승인된 메인 진행 route에 매핑된 경우 main.story_domain_action이 도메인 행동과 진행을 후보 세계에서 실행하고 저장 성공 후 함께 반영한다. 실패하면 둘 다 취소한다. 따라서 직접 어댑터 호출로 P7 저장 경계를 우회하지 않는다. 미매핑 경로의 저장 실패 안내·재시도는 기존 checkpoint 계약을 따른다. I01/I02/I05/I06/identity/결말을 임의 해금하지 않는다.
 
 필수 테스트: 증거 미보유, 타인 소유, 뒤집힌 조합 중복, 생애 변경/지연, module off/on, 세라 검토 off/on, v23 복원, ENet 재접속. 예: test_inference_content.gd.
 

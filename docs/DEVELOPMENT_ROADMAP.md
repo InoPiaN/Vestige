@@ -1,3 +1,5 @@
+> 2026-12-08 콘텐츠 제작 전환: 기반 개발을 보류하고 승인된 정본/실제 콘텐츠 자료를 기다린다. P7 코드 기준 `codex/p7-story-game-integration@c92b230`은 P1~P6 포함을 확인한 원격 백업 후보이며 push/main 병합은 미실행. [보존 기준점](CONTENT_PRODUCTION_BASELINE.md) · [콘텐츠별 입력/연결 명세](CONTENT_PRODUCTION_HANDOFF.md) · [갱신된 작성 가이드](CONTENT_AUTHORING_GUIDE.md). 이번 작업은 문서만 변경, 기존1572 PASS/사람 QA NOT_RUN 유지.
+
 > 2026-12-08 P7: 실제 v23 저장·검증된 상호작용·본인 snapshot·N수첩·제품/개발용 접속 경계 통합. 기준1503+신규69=1572 PASS, 실제 P7/P5/제1장 ENet PASS. Core0, main 및 world_store 최소 연결. 제작용 승인 메인 장면0, 완료증명 발급자 미구현·제품용 기본 거절. 사람 QA NOT_RUN. 브랜치 `codex/p7-story-game-integration`. [구현·검증](handoffs/p7-story-game-integration.md) · [누적 기준점/백업 계획](P7_INTEGRATION_BASELINE.md) · [수동 QA](MANUAL_QA_P7.md). push/main 병합 없음.
 
 > 2026-12-07 P6: 콘텐츠 계층 진행 구조·차단된 7장 골격·로컬 완료 계약 구현. 기존1423+신규80=1503 PASS, P6 합성/기존 P5 실제 ENet PASS. Core/main/v23 변경0. 실제 게임 자동저장·허브·길표식 활성화는 미연결, 사람 QA NOT_RUN. [범위/제약](handoffs/p6-story-progression.md), [등록 가이드](STORY_CONTENT_AUTHORING.md). 브랜치 `codex/p6-story-progression`, push/main 병합 없음.

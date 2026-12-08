@@ -39,3 +39,6 @@
 
 ## DEC-WORLD-004 (승인)
 스토리 진행에 따른 제한적 NPC 이동. 지역 조사 독립성 유지, 카엘 ACT II 보급 지점 재회 유지. [NPC 동선](production/VILLAGE_NPC_FLOW.md). [마을 아트 디렉션](production/ASH_VILLAGE_VISUAL_DIRECTION.md)은 다음 결정 후보.
+
+## DEC-WORLD-005 (승인)
+잿빛 마을의 시각 정체성: 생활의 온기가 남은 회색 마을, 더 깊은 어둠 속 꺼지기 전 등불처럼 희미한 사람의 온기. [아트 디렉션](production/ASH_VILLAGE_VISUAL_DIRECTION.md), [환경 마스터 시트 브리프](production/ASH_VILLAGE_ENV_MASTER_BRIEF.md). 시각적 비유이며 추가 사건 설정은 아니다.

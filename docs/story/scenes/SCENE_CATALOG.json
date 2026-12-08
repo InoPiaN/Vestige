@@ -1,0 +1,458 @@
+{
+  "source": "VESTIGE_스토리_통합정리_v3.1.docx",
+  "source_sha256": "738ba3bff2b1d1384e6fadcfb706c0483253eea0bb6d87bd05c5a56642602aa4",
+  "status": "draft_catalog_not_runtime_schema",
+  "numbered_scene_count": 22,
+  "framing_scene_count": 2,
+  "acts": [
+    {
+      "act": "act1",
+      "heading": "ACT I — 돌아온 길",
+      "source_excerpt": "막의 목적: 과거의 자신에 대해 알고 있던 추상적 설명을 직접 확인 가능한 경로와 자료로 바꾼다. 주인공은 이미 잿빛 마을에서 생활하고 있으므로 기\n억상실 사실의 재발견으로 시작하지 않는다."
+    },
+    {
+      "act": "act2",
+      "heading": "ACT II — 사라진 조사단",
+      "source_excerpt": "막의 목적: 주인공이 과거에 혼자 일한 것이 아니라 동등한 동료와 협업했다는 사실을 체험한다. 카엘의 증언은 직접 관찰한 범위로 제한한다."
+    },
+    {
+      "act": "act3",
+      "heading": "ACT III — 살아 있는 지도",
+      "source_excerpt": "막의 목적: 잔향과 기록의 차이를 이해하고, 계승의 길의 본질을 직접 확인한다. 영혼이나 기억의 초자연적 재생으로 연출하지 않는다."
+    },
+    {
+      "act": "act4",
+      "heading": "ACT IV — 완전한 기록",
+      "source_excerpt": "막의 목적: 과거의 책임과 현재의 위험을 입증 가능한 자료로 구분한다. 아르덴은 과거 동등한 동료였으며, 현재 의견이 다른 인물이지 처음부터 계획\n된 악역은 아니다."
+    },
+    {
+      "act": "act5",
+      "heading": "ACT V — 나의 흔적",
+      "source_excerpt": "막의 목적: 플레이어가 지금까지 해 온 조사·기록 비교·근거 분리를 최종 시설에 적용한다. 세계 소멸 위기는 없으며, 지역 통행망의 오인증과 제한만 발\n생한다."
+    }
+  ],
+  "scenes": [
+    {
+      "technical_id": "main.prologue",
+      "original_number": null,
+      "section": "prologue",
+      "title": "두 권의 수첩",
+      "source_heading": "프롤로그 — 두 권의 수첩",
+      "source_pages": [
+        5,
+        5
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/prologue/prologue.md",
+      "quoted_lines": [
+        "“옛 이름을 알고 있지만 그 이름으로 살았던 시간은 멀게 느껴진다. 반면 지금 적어 놓은 오늘의 일은 기억할 수 있다.”"
+      ]
+    },
+    {
+      "technical_id": "main.scene.01",
+      "original_number": 1,
+      "section": "act1",
+      "title": "마을에서의 하루",
+      "source_heading": "01. 마을에서의 하루",
+      "source_pages": [
+        5,
+        5
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act1/01.md",
+      "quoted_lines": [
+        "“세라: “그래도 길은 길이지. 위험한 건 없는지 확인해야 해.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.02",
+      "original_number": 2,
+      "section": "act1",
+      "title": "이정표",
+      "source_heading": "02. 이정표",
+      "source_pages": [
+        5,
+        5
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act1/02.md",
+      "quoted_lines": [
+        "“주인공: “내가 여기까지 왔었다는 거네. 그런데 왜 이 길을 걸었는지는 모르겠어.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.03",
+      "original_number": 3,
+      "section": "act1",
+      "title": "세라의 기록실",
+      "source_heading": "03. 세라의 기록실",
+      "source_pages": [
+        5,
+        6
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act1/03.md",
+      "quoted_lines": [
+        "“세라: “기록으로 알던 사실과 직접 확인한 사실은 다르지.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.04",
+      "original_number": 4,
+      "section": "act2",
+      "title": "서로 다른 두 지도",
+      "source_heading": "04. 서로 다른 두 지도",
+      "source_pages": [
+        6,
+        6
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act2/04.md",
+      "quoted_lines": []
+    },
+    {
+      "technical_id": "main.scene.05",
+      "original_number": 5,
+      "section": "act2",
+      "title": "카엘과의 재회",
+      "source_heading": "05. 카엘과의 재회",
+      "source_pages": [
+        6,
+        6
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act2/05.md",
+      "quoted_lines": [
+        "“카엘: “지도에 없는 길을 발견하면 그냥 지나가지 못하는 거.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.06",
+      "original_number": 6,
+      "section": "act2",
+      "title": "네 사람이 함께했던 시간",
+      "source_heading": "06. 네 사람이 함께했던 시간",
+      "source_pages": [
+        6,
+        6
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act2/06.md",
+      "quoted_lines": [
+        "“주인공: “둘 중 누가 맞았는데?” / 카엘: “둘 다.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.07",
+      "original_number": 7,
+      "section": "act2",
+      "title": "사고와 리안의 죽음",
+      "source_heading": "07. 사고와 리안의 죽음",
+      "source_pages": [
+        6,
+        6
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act2/07.md",
+      "quoted_lines": [
+        "“카엘: “그건 내가 대신 말할 수 없겠네. 하지만 그녀가 무슨 일을 했는지는 확인할 수 있을 거야.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.08",
+      "original_number": 8,
+      "section": "act3",
+      "title": "리안의 미완성 지도",
+      "source_heading": "08. 리안의 미완성 지도",
+      "source_pages": [
+        7,
+        7
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act3/08.md",
+      "quoted_lines": [
+        "“주인공: “리안이 잘못 그린 게 아니었어. 그때는 여기까지밖에 확인할 수 없었던 거야.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.09",
+      "original_number": 9,
+      "section": "act3",
+      "title": "지역 관측소의 발견",
+      "source_heading": "09. 지역 관측소의 발견",
+      "source_pages": [
+        7,
+        7
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act3/09.md",
+      "quoted_lines": [
+        "“주인공: “나는 이걸 알고 있었구나. 그래도 지금은 내가 직접 확인했어.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.10",
+      "original_number": 10,
+      "section": "act3",
+      "title": "리안이 남긴 공백",
+      "source_heading": "10. 리안이 남긴 공백",
+      "source_pages": [
+        7,
+        7
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act3/10.md",
+      "quoted_lines": [
+        "“주인공: “난 아직 이 사람을 잘 모르겠어. 그래도 어떤 일을 했는지는 조금 알 것 같아.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.11",
+      "original_number": 11,
+      "section": "act3",
+      "title": "열린 경로 실험의 기록",
+      "source_heading": "11. 열린 경로 실험의 기록",
+      "source_pages": [
+        7,
+        7
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act3/11.md",
+      "quoted_lines": []
+    },
+    {
+      "technical_id": "main.scene.12",
+      "original_number": 12,
+      "section": "act4",
+      "title": "아르덴과의 재회",
+      "source_heading": "12. 아르덴과의 재회",
+      "source_pages": [
+        7,
+        8
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act4/12.md",
+      "quoted_lines": [
+        "“아르덴: “우린 서로가 확인하지 못한 부분을 찾았지. 그래서 더 멀리 갈 수 있었어.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.13",
+      "original_number": 13,
+      "section": "act4",
+      "title": "사고의 원본",
+      "source_heading": "13. 사고의 원본",
+      "source_pages": [
+        8,
+        8
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act4/13.md",
+      "quoted_lines": [
+        "“주인공: “우리는 중단하자고 했어.” / 아르덴: “알고 있어.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.14",
+      "original_number": 14,
+      "section": "act4",
+      "title": "완전한 지도의 제안",
+      "source_heading": "14. 완전한 지도의 제안",
+      "source_pages": [
+        8,
+        8
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act4/14.md",
+      "quoted_lines": [
+        "“주인공: “신뢰할 수 있는 추정과 확인된 사실은 다르잖아.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.15",
+      "original_number": 15,
+      "section": "act4",
+      "title": "중단 요청",
+      "source_heading": "15. 중단 요청",
+      "source_pages": [
+        8,
+        8
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act4/15.md",
+      "quoted_lines": []
+    },
+    {
+      "technical_id": "main.scene.16",
+      "original_number": 16,
+      "section": "act4",
+      "title": "다시 선택의 순간으로",
+      "source_heading": "16. 다시 선택의 순간으로",
+      "source_pages": [
+        8,
+        8
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act4/16.md",
+      "quoted_lines": [
+        "“주인공: “그때 있었던 일을 이제는 알고 있으니까.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.17",
+      "original_number": 17,
+      "section": "act5",
+      "title": "완전한 지도",
+      "source_heading": "17. 완전한 지도",
+      "source_pages": [
+        8,
+        9
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/17.md",
+      "quoted_lines": [
+        "“주인공: “네가 확인한 건 믿을 수 있어. 확인하지 않은 부분까지 사실이라고 할 수는 없어.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.18",
+      "original_number": 18,
+      "section": "act5",
+      "title": "경고",
+      "source_heading": "18. 경고",
+      "source_pages": [
+        9,
+        9
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/18.md",
+      "quoted_lines": []
+    },
+    {
+      "technical_id": "main.scene.19",
+      "original_number": 19,
+      "section": "act5",
+      "title": "이번에는 멈춘다",
+      "source_heading": "19. 이번에는 멈춘다",
+      "source_pages": [
+        9,
+        9
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/19.md",
+      "quoted_lines": [
+        "“최종 해결은 버튼 한 번이 아니라 “대조 → 분리 → 복구 → 검증”의 연속 행동이다.”"
+      ]
+    },
+    {
+      "technical_id": "main.scene.20",
+      "original_number": 20,
+      "section": "act5",
+      "title": "아르덴과의 마지막 대화",
+      "source_heading": "20. 아르덴과의 마지막 대화",
+      "source_pages": [
+        9,
+        9
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/20.md",
+      "quoted_lines": [
+        "“아르덴: “아직 완성되지 않았군.” / 주인공: “응. 그럼 또 누군가 확인해야겠지.””"
+      ]
+    },
+    {
+      "technical_id": "main.scene.21",
+      "original_number": 21,
+      "section": "act5",
+      "title": "사고의 마지막 기록",
+      "source_heading": "21. 사고의 마지막 기록",
+      "source_pages": [
+        9,
+        9
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/21.md",
+      "quoted_lines": []
+    },
+    {
+      "technical_id": "main.scene.22",
+      "original_number": 22,
+      "section": "act5",
+      "title": "미완성 지도",
+      "source_heading": "22. 미완성 지도",
+      "source_pages": [
+        9,
+        10
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/act5/22.md",
+      "quoted_lines": [
+        "“주인공: “여기까지는 알겠어. 그 뒤는 아직 모르겠네.””"
+      ]
+    },
+    {
+      "technical_id": "main.epilogue",
+      "original_number": null,
+      "section": "epilogue",
+      "title": "다음 여행자",
+      "source_heading": "에필로그 — 다음 여행자",
+      "source_pages": [
+        10,
+        10
+      ],
+      "status": "draft",
+      "production_activation": false,
+      "source_file": "../sources/main/VESTIGE_STORY_v3.1_extracted.txt",
+      "document": "../scenes/epilogue/epilogue.md",
+      "quoted_lines": [
+        "“응. 아직 모르는 길이 많아.”"
+      ]
+    }
+  ]
+}

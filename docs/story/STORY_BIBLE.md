@@ -42,3 +42,6 @@
 
 ## DEC-WORLD-005 (승인)
 잿빛 마을의 시각 정체성: 생활의 온기가 남은 회색 마을, 더 깊은 어둠 속 꺼지기 전 등불처럼 희미한 사람의 온기. [아트 디렉션](production/ASH_VILLAGE_VISUAL_DIRECTION.md), [환경 마스터 시트 브리프](production/ASH_VILLAGE_ENV_MASTER_BRIEF.md). 시각적 비유이며 추가 사건 설정은 아니다.
+
+## 전문 AI 제작 분업 (2026-12-09)
+사용자 지시에 따라 ChatGPT는 텍스트 시안/명세/프롬프트/검수, 전문 AI는 실제 에셋 생성, Codex는 규격 및 게임 연결을 담당한다. [제작 운영 규칙](production/AI_PRODUCTION_WORKFLOW.md), [환경/지면 제작 프롬프트](production/ASH_VILLAGE_ASSET_PROMPTS.md). 별도 요청 없이 직접 이미지·음악·영상 생성하지 않는다.

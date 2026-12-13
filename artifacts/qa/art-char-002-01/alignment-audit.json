@@ -1,0 +1,491 @@
+{
+  "grips": [
+    {
+      "direction": "down",
+      "frame": 0,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 0,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 0,
+      "weapon": "sword",
+      "grip_source": [
+        30,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 0,
+      "weapon": "bow",
+      "grip_source": [
+        30,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 0,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 0,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 0,
+      "weapon": "sword",
+      "grip_source": [
+        41,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 0,
+      "weapon": "bow",
+      "grip_source": [
+        41,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 1,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 1,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 1,
+      "weapon": "sword",
+      "grip_source": [
+        30,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 1,
+      "weapon": "bow",
+      "grip_source": [
+        30,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 1,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 1,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 1,
+      "weapon": "sword",
+      "grip_source": [
+        41,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 1,
+      "weapon": "bow",
+      "grip_source": [
+        41,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 2,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 2,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 2,
+      "weapon": "sword",
+      "grip_source": [
+        30,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 2,
+      "weapon": "bow",
+      "grip_source": [
+        30,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 2,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 2,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 2,
+      "weapon": "sword",
+      "grip_source": [
+        41,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 2,
+      "weapon": "bow",
+      "grip_source": [
+        41,
+        36
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 3,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "down",
+      "frame": 3,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 3,
+      "weapon": "sword",
+      "grip_source": [
+        30,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "left",
+      "frame": 3,
+      "weapon": "bow",
+      "grip_source": [
+        30,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 3,
+      "weapon": "sword",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "up",
+      "frame": 3,
+      "weapon": "bow",
+      "grip_source": [
+        46,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 3,
+      "weapon": "sword",
+      "grip_source": [
+        41,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "direction": "right",
+      "frame": 3,
+      "weapon": "bow",
+      "grip_source": [
+        41,
+        37
+      ],
+      "hand_alpha_distance": 0.0,
+      "handle_pixel_distance": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "layers": [
+    {
+      "file": "base.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "b9edf8e77e709f83e918d698898ffe16c2d90eed1deeccc366bd753b87bd9ed2"
+    },
+    {
+      "file": "cloak.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "41ffb4fb7a2b1f9cecc39fe16bba9c6f926efd6633120ea877eaa298f7f1df9d"
+    },
+    {
+      "file": "cloth.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "767760a4b3a9d816faff894dcf917f91618713fe8ba51aa6452a17502f653ac8"
+    },
+    {
+      "file": "hair0.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "30e8eaf6fa227c039376c083a781905b2f0efe4af5b8debf70b98a6cb047c83e"
+    },
+    {
+      "file": "hair1.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "b49c4f9396616a7c2944954c81fa1ff7921a48c9d1b6f87f5275d62eba6bac45"
+    },
+    {
+      "file": "hair2.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "3a9b005451fd20012387db3af02baa0dd14cc756a7541d5881bcd73119214e04"
+    },
+    {
+      "file": "hood.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "688f989489b9097c9b4700d261379f8c1625ba4cc97f0ec57ec939afb8479bdb"
+    },
+    {
+      "file": "iron.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "9f15a842fa2f933648a6633bd8d033dffb5c135f5e5ccd04e272459550481968"
+    },
+    {
+      "file": "leather.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "ea8e8a1ae69565d1ae1234f2b9cda5d5a2fa7d20cbab0d87516c284417e956c0"
+    },
+    {
+      "file": "skin.png",
+      "size": [
+        288,
+        288
+      ],
+      "binary_alpha": true,
+      "sixteen_nonempty_padded_cells": true,
+      "sha256": "30c34622e7589586675a6c7da21e5503af90b5d5bfad9611bd49f54ce99fe543"
+    }
+  ],
+  "note": "Source pixel alignment, independent of rendering; actual composition captured by Godot."
+}

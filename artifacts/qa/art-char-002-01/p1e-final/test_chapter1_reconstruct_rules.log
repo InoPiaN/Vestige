@@ -1,0 +1,24 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: unowned evidence denied
+PASS: gathered chapel_traces
+PASS: gathered device_log
+PASS: other player cannot borrow evidence
+PASS: same coordinates in wrong region denied
+PASS: owned evidence cannot be combined outside Ash Village
+PASS: reversed E05/E07 proves I03 limited connection
+PASS: duplicate I03 cannot be applied
+PASS: I06/operator identity not unlocked
+PASS: no automatic Chapter I ending
+PASS: gathered kael_token
+PASS: Kael evidence choice requires an active session
+PASS: Kael confirms only his own statement
+PASS: E08 recorded as testimony after authorized dialogue
+PASS: I04 limited testimony comparison
+PASS: gathered device_key
+PASS: I07 limited tool/log connection
+PASS: three limited inferences do not resolve missing story truths
+PASS: v23 records per-life deductions
+PASS: three limited connections persist
+PASS: other person's story stays separate
+CHAPTER1_RECONSTRUCT_RULES: PASS failures=0

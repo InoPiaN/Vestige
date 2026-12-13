@@ -1,0 +1,46 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: isolated single-world QA launched
+PASS: default spawn remains (9,9)
+PASS: default spawn is not inside house or other blocking footprint
+PASS: solid forge footprint blocks movement
+PASS: solid library footprint blocks movement
+PASS: solid inn footprint blocks movement
+PASS: solid home footprint blocks movement
+PASS: walkable spawn path to last_promise
+PASS: World.move physically follows path to last_promise
+PASS: E focus selects last_promise after walking
+PASS: E captures E01 by actual movement
+PASS: walkable spawn path to chapel_traces
+PASS: World.move physically follows path to chapel_traces
+PASS: E focus selects chapel_traces after walking
+PASS: server-side evidence range permits chapel_traces
+PASS: walkable spawn path to kael_token
+PASS: World.move physically follows path to kael_token
+PASS: E focus selects kael_token after walking
+PASS: server-side evidence range permits kael_token
+PASS: walkable spawn path to device_log
+PASS: World.move physically follows path to device_log
+PASS: E focus selects device_log after walking
+PASS: server-side evidence range permits device_log
+PASS: walkable spawn path to device_key
+PASS: World.move physically follows path to device_key
+PASS: E focus selects device_key after walking
+PASS: server-side evidence range permits device_key
+PASS: walkable spawn path to bran NPC
+PASS: World.move reaches bran NPC
+PASS: T NPC target after walking: bran
+PASS: T opens bran dialogue
+PASS: walkable spawn path to sera NPC
+PASS: World.move reaches sera NPC
+PASS: T NPC target after walking: sera
+PASS: T opens sera dialogue
+PASS: walkable spawn path to kael NPC
+PASS: World.move reaches kael NPC
+PASS: T NPC target after walking: kael
+PASS: T opens kael dialogue
+PASS: E keeps existing forge interaction near Bran
+PASS: T can talk to Bran in forge overlap
+PASS: wrong-region clue is not authorized
+PASS: p1g movement/interaction fixture saves with v23
+P1G_NAVIGATION: PASS failures=0

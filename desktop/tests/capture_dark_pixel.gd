@@ -233,5 +233,9 @@ func run() -> void:
 				sheet.entries.append(e)
 			sheet.queue_redraw()
 			await save_view(vp,"motion/%s-%02d" %[state,f])
+	await capture_extra(vp)
 	print("CAPTURE_FAILURES: ",failures)
 	quit(1 if failures else 0)
+
+func capture_extra(_viewport: SubViewport) -> void:
+	pass

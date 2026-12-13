@@ -1,0 +1,494 @@
+{
+  "body_sizes": [
+    {
+      "direction": "down",
+      "candidate": false,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            24,
+            6,
+            50,
+            55
+          ],
+          "height_source_px": 49
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            24,
+            5,
+            50,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            24,
+            5,
+            50,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            24,
+            6,
+            50,
+            55
+          ],
+          "height_source_px": 49
+        }
+      ]
+    },
+    {
+      "direction": "down",
+      "candidate": true,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            24,
+            5,
+            49,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            24,
+            4,
+            49,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            24,
+            4,
+            49,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            24,
+            5,
+            49,
+            55
+          ],
+          "height_source_px": 50
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "candidate": false,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            26,
+            6,
+            46,
+            55
+          ],
+          "height_source_px": 49
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            26,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            26,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            26,
+            6,
+            46,
+            55
+          ],
+          "height_source_px": 49
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "candidate": true,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            26,
+            5,
+            44,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            26,
+            4,
+            44,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            26,
+            4,
+            44,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            26,
+            5,
+            44,
+            55
+          ],
+          "height_source_px": 50
+        }
+      ]
+    },
+    {
+      "direction": "up",
+      "candidate": false,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            24,
+            6,
+            50,
+            55
+          ],
+          "height_source_px": 49
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            24,
+            5,
+            50,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            24,
+            5,
+            50,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            24,
+            6,
+            50,
+            55
+          ],
+          "height_source_px": 49
+        }
+      ]
+    },
+    {
+      "direction": "up",
+      "candidate": true,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            24,
+            5,
+            49,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            24,
+            4,
+            49,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            24,
+            4,
+            49,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            24,
+            5,
+            49,
+            55
+          ],
+          "height_source_px": 50
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "candidate": false,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            28,
+            6,
+            46,
+            55
+          ],
+          "height_source_px": 49
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            28,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            28,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            28,
+            6,
+            46,
+            55
+          ],
+          "height_source_px": 49
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "candidate": true,
+      "body": [
+        {
+          "frame": 0,
+          "bounds": [
+            28,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        },
+        {
+          "frame": 1,
+          "bounds": [
+            28,
+            4,
+            46,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 2,
+          "bounds": [
+            28,
+            4,
+            46,
+            55
+          ],
+          "height_source_px": 51
+        },
+        {
+          "frame": 3,
+          "bounds": [
+            28,
+            5,
+            46,
+            55
+          ],
+          "height_source_px": 50
+        }
+      ]
+    }
+  ],
+  "transition": [
+    {
+      "direction": "down",
+      "legacy": true,
+      "changed_render_pixels": 270,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "down",
+      "legacy": false,
+      "changed_render_pixels": 855,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "left",
+      "legacy": true,
+      "changed_render_pixels": 243,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "left",
+      "legacy": false,
+      "changed_render_pixels": 708,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "up",
+      "legacy": true,
+      "changed_render_pixels": 246,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "up",
+      "legacy": false,
+      "changed_render_pixels": 855,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "right",
+      "legacy": true,
+      "changed_render_pixels": 231,
+      "cell_pixels": 5184
+    },
+    {
+      "direction": "right",
+      "legacy": false,
+      "changed_render_pixels": 684,
+      "cell_pixels": 5184
+    }
+  ],
+  "protected_atlases": [
+    {
+      "file": "desktop/art/dark_pixel/animation/hair2.png",
+      "unchanged": true,
+      "sha256": "76fd5f9ac15f58b55b2833a4ee09f61e4562c94f24d8f04d0f2e12427048ed77"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/bow.png",
+      "unchanged": true,
+      "sha256": "108f3d0534b4f5991995a975bdda7ff645b87519c736b06f6dd970d71e7b2e8f"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/hair1.png",
+      "unchanged": true,
+      "sha256": "e52c9e75a9eddecb3050bf251ea48b2ba99174f3fdb5cf6e626ab5834d891395"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/hair0.png",
+      "unchanged": true,
+      "sha256": "15e182ad095bfbb721450c34eaefecf0486a89be6a9dddf1c9457b4a0d9d9b4b"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/effect.png",
+      "unchanged": true,
+      "sha256": "3c2faa3cca87eb3e447ea34900e8ef38451cc5662ad645242dffda4ccd892fe8"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/cloth.png",
+      "unchanged": true,
+      "sha256": "7959f5eb3af55ff2712280ea77803b99b01569c504fef25ba241f02fff1d4f54"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/cloak.png",
+      "unchanged": true,
+      "sha256": "d62fb4f4e43cce8fc6eefef830381aa91e1110b15e16f477f41722858f29df31"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/sword.png",
+      "unchanged": true,
+      "sha256": "28917629e7b98928ca3687a1852d503ca7d23f24fcf7e0975e6b3372574c012c"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/hood.png",
+      "unchanged": true,
+      "sha256": "2c7fb9ef02a0c4c49416a80defe6b67665ce7426e998544c02e2129ea8281c00"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/leather.png",
+      "unchanged": true,
+      "sha256": "3e7851b1596f349b922a1c9b0320695f5332d2795cdb29d8334480cebcec1429"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/base.png",
+      "unchanged": true,
+      "sha256": "76fe41e7911c571deec8fddedf6b95b415e639cf173db83f6f4f5445b2ad8a3f"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/npc_walk.png",
+      "unchanged": true,
+      "sha256": "97826b90d92ceff22690ab4d779db58824776ee7cdc12c63021398199cdf79b7"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/skin.png",
+      "unchanged": true,
+      "sha256": "77a72c88a217da698b4119a755f47628338308533402bb93864450a7f3135cff"
+    },
+    {
+      "file": "desktop/art/dark_pixel/animation/iron.png",
+      "unchanged": true,
+      "sha256": "9998bbfe07b61a419cfa6482ffa06fdd93c4251dca8c9c7ec8327b897b54dee3"
+    }
+  ]
+}

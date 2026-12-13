@@ -1,23 +1,27 @@
 extends RefCounted
 ## D-style art. The fourth atlas column is Iren, reserved for author reference.
 const ATLAS = preload("res://art/dark_pixel/characters_atlas.png")
+const DIRECTIONS = preload("res://art/dark_pixel/npc_directions.png")
+const DIRECTION_COLUMNS := {"down":0,"left":1,"up":2,"right":3}
 const IDS := {"bran":0,"sera":1,"kael":2}
 static var _sprites: Dictionary = {}
 static var _portraits: Dictionary = {}
 
-static func sprite_for(key: String) -> Texture2D:
+static func sprite_for(key: String, direction: String="down") -> Texture2D:
 	if not IDS.has(key):
 		return null
-	if not _sprites.has(key):
+	var col := int(DIRECTION_COLUMNS.get(direction,0))
+	var cache_key := key+":"+str(col)
+	if not _sprites.has(cache_key):
 		var texture := AtlasTexture.new()
-		texture.atlas=ATLAS
-		texture.region=Rect2(int(IDS[key])*32,64,32,52)
+		texture.atlas=DIRECTIONS
+		texture.region=Rect2(col*32,int(IDS[key])*52,32,52)
 		texture.filter_clip=true
-		_sprites[key]=texture
-	return _sprites[key]
+		_sprites[cache_key]=texture
+	return _sprites[cache_key]
 
-static func draw_sprite(canvas: Node2D, key: String, x: float, y: float) -> bool:
-	var texture := sprite_for(key)
+static func draw_sprite(canvas: Node2D, key: String, x: float, y: float, direction: String="down") -> bool:
+	var texture := sprite_for(key,direction)
 	if texture == null:
 		return false
 	canvas.draw_texture_rect(texture,Rect2(Vector2(roundf(x)-8,roundf(y)-17.5),Vector2(16,26)),false)

@@ -1,4 +1,5 @@
 extends RefCounted
+const PlayerArt=preload("res://art/dark_pixel/player_layer_art.gd")
 # 32x52 logical sprite, drawn at half world-texel scale in a 2x canvas.
 var canvas: CanvasItem
 var look: Dictionary
@@ -44,30 +45,10 @@ func draw_character(p: Dictionary,animation: Dictionary,clock: float) -> void:
 		r(24,29,2,12,"577277")
 		r(9,39,4,4,"182c31")
 		r(19,38,4,6,"20343b")
-	part="boots"
-	# Boots with toe planes and separate trouser legs.
-	r(9,36,5,11,"1c2426")
-	r(18,36,5,11,"182123")
-	r(10,36,3,6,"444a45")
-	r(19,36,3,6,"353e3a")
-	r(8,43,6,5,"292e2d")
-	r(18,43,7,5,"282c2b")
-	r(8,46,5,1,"797061")
-	r(19,46,5,1,"625e52")
-	r(9,43,4,1,"9b8060")
-	r(19,43,3,1,"86694d")
-	part="cloth"
-	# Tunic silhouette and three-value fabric folds.
-	r(8,21,15,17,"252b2b")
-	r(9,22,12,14,"91604d")
-	r(10,24,3,9,"b27b5f")
-	r(14,23,5,12,"a36c52")
-	r(19,25,2,10,"704c40")
-	r(13,29,1,6,"69473c")
-	r(16,32,3,2,"c18a67")
-	r(9,35,5,3,"7d5544")
-	r(16,35,5,3,"9b6b50")
-	r(14,35,2,4,"302b29")
+	# PNG cloth and leg frames replace only the basic fabric/boots layers.
+	# Existing equipment, hair, face, strike/recovery and effects still use the same painter.
+	PlayerArt.draw_boots(canvas,pose,PlayerArt.frame_for(p))
+	PlayerArt.draw_cloth(canvas,pose,CLOTHS[look.cloth])
 	part="fixed"
 	# Collar, neck and diagonal shoulder strap.
 	r(13,19,6,5,"76513d")
@@ -175,8 +156,7 @@ func draw_character(p: Dictionary,animation: Dictionary,clock: float) -> void:
 			r(10,10,12,12,"354c50")
 			r(11,11,3,9,"66858a")
 	if pose.direction=="up":
-		part="cloth"
-		r(10,22,12,14,"91604d")
+		PlayerArt.draw_cloth(canvas,pose,CLOTHS[look.cloth])
 		part="fixed"
 		if gear.get("body")=="leather":
 			r(10,23,12,12,"63472f")

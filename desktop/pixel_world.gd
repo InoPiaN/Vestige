@@ -438,7 +438,7 @@ func draw_content_markers() -> void:
 		var x: float = marker.x * 16.0
 		var y: float = marker.y * 16.0
 		if marker.kind=="npc":
-			if not Chapter1CharacterArt.draw_sprite(self,String(marker.get("art_key","")),x,y):
+			if not Chapter1CharacterArt.draw_sprite(self,String(marker.get("art_key","")),x,y,String(marker.person.get("direction","down"))):
 				hero(x,y,marker.person,true)
 		elif not village_art.draw(self,"entry_marker",x,y):
 			# Small entrance bookshelf/sign, not a new solid house footprint.

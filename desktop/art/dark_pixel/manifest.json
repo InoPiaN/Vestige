@@ -69,5 +69,10 @@
   "tests": {
     "imageBytesVerified": true,
     "engine": "NOT_RUN"
+  },
+  "directional_art": {
+    "file": "directional_manifest.json",
+    "status": "integrated; engine verification pending",
+    "note": "NPC front sprites now sourced from npc_directions.png. Portraits remain in characters_atlas.png."
   }
 }

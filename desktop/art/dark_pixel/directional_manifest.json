@@ -1,0 +1,81 @@
+{
+  "decision": "DEC-ART-001",
+  "style": "D / Dark Pixel Realism",
+  "status": "runtime provisional",
+  "source": "NPC four-direction idle cells extracted from previously generated VESTIGE reference image. Player textile and boot layers drawn as modular pixel art. No external source art.",
+  "npc": {
+    "file": "npc_directions.png",
+    "size": [
+      128,
+      208
+    ],
+    "cell": [
+      32,
+      52
+    ],
+    "columns": [
+      "down",
+      "left",
+      "up",
+      "right"
+    ],
+    "rows": [
+      "bran",
+      "sera",
+      "kael",
+      "iren"
+    ],
+    "publicRows": [
+      0,
+      1,
+      2
+    ],
+    "display": [
+      16,
+      26
+    ],
+    "anchor": [
+      8,
+      17.5
+    ],
+    "motion": "directional idle only; existing fixed NPC behavior retained"
+  },
+  "player": {
+    "cloth": {
+      "file": "player_cloth.png",
+      "size": [
+        128,
+        52
+      ]
+    },
+    "walk": {
+      "file": "player_walk.png",
+      "size": [
+        128,
+        208
+      ]
+    },
+    "cell": [
+      32,
+      52
+    ],
+    "columns": [
+      "down",
+      "left",
+      "up",
+      "right"
+    ],
+    "rows": [
+      "neutral",
+      "stride_a",
+      "neutral",
+      "stride_b"
+    ],
+    "runtimeLeft": "right column mirrored by existing PixelWorld",
+    "note": "4 phase slots (2 neutral slots), cloth tint from existing look; head/hair/arms/armor/cloak/weapon/effects continue in procedural painter"
+  },
+  "verification": {
+    "blobHashesVerified": true,
+    "engine": "NOT_RUN"
+  }
+}

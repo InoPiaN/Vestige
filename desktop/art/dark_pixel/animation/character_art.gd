@@ -69,7 +69,9 @@ static func draw_person(canvas: CanvasItem, p: Dictionary, visual: Dictionary, c
 	var armor_grade: int = grade_for(p,"body",body) if body in ["leather","iron_armor"] else 0
 	if body in ["leather","iron_armor"]:
 		var armor_key: String = "iron" if body=="iron_armor" else "leather"
-		layer(canvas,armor_key,dst,src,tint_for(grade_tint(armor_grade),state))
+		# A back-facing cloak suppresses upgrade tint even at animated edge pixels.
+		var visible_grade: int = 0 if back and cloak else armor_grade
+		layer(canvas,armor_key,dst,src,tint_for(grade_tint(visible_grade),state))
 	if cloak and back:
 		layer(canvas,"cloak",dst,src,plain)
 	if gear.get("head","none")=="hood" and not p.get("hide_helmet",false):

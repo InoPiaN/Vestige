@@ -38,7 +38,7 @@ static func presentation(adapters_by_id: Dictionary, registered_targets: Diction
 	if adapters_by_id.has(Dialogue.ID):
 		for id in PresentationBridge.Dialogue.NPCS:
 			var npc: Dictionary = PresentationBridge.Dialogue.NPCS[id]
-			result.append({"kind":"npc","label":npc.name,"x":npc.x,"y":npc.y,"region":"village",
+			result.append({"kind":"npc","art_key":id,"label":npc.name,"x":npc.x,"y":npc.y,"region":"village",
 				"radius":PresentationBridge.Dialogue.RADIUS,"key":"T","active":adapters_by_id[Dialogue.ID].available(),
 				"person":{"look":NPC_LOOKS.get(id,{}),"direction":"down","equipment":{"cloak":"traveler"}}})
 	if adapters_by_id.has(RecordEpisode.Data.ID):

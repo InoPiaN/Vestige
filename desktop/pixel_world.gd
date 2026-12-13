@@ -1,6 +1,7 @@
 extends Node2D
 
 const CharacterMotion=preload("res://animation.gd")
+const Chapter1CharacterArt=preload("res://art/placeholders/chapter1_character_art.gd")
 const Rules=preload("res://world.gd")
 var world: Dictionary={}
 var player_id: String=""
@@ -417,7 +418,8 @@ func draw_content_markers() -> void:
 		var x: float = marker.x * 16.0
 		var y: float = marker.y * 16.0
 		if marker.kind=="npc":
-			hero(x,y,marker.person,true)
+			if not Chapter1CharacterArt.draw_sprite(self,String(marker.get("art_key","")),x,y):
+				hero(x,y,marker.person,true)
 		elif not village_art.draw(self,"entry_marker",x,y):
 			# Small entrance bookshelf/sign, not a new solid house footprint.
 			box(x-7,y-9,14,12,"584932")

@@ -66,6 +66,8 @@ var chapter1_board_last_response: int=0
 var chapter1_reconstruct_recent: Dictionary={}
 var chapter1_reconstruct_seen: Dictionary={}
 var dialogue_buttons: VBoxContainer
+var dialogue_portrait: TextureRect
+const Chapter1CharacterArt = preload("res://art/placeholders/chapter1_character_art.gd")
 var dialogue_npc: String=""
 var dialogue_session_token: String=""
 var dialogue_sessions: Dictionary={}
@@ -246,6 +248,9 @@ func connect_world() -> void:
 	input_name.editable=false
 
 func connection_failed() -> void:
+	if dialogue_portrait!=null:
+		dialogue_portrait.hide()
+		dialogue_portrait.texture=null
 	dialogue_session_token=""
 	dialogue_npc=""
 	chapter1_board_pending_request=0
@@ -479,6 +484,9 @@ func choose_chapter1_option(choice: String) -> void:
 func show_chapter1_dialogue(reply: Dictionary, token: String) -> void:
 	show_pages(String(reply.get("name","주민"))+" · 대화\n────────────────────\n\n"+String(reply.get("text","")))
 	dialogue_npc=String(reply.npc_id)
+	if dialogue_portrait!=null:
+		dialogue_portrait.texture=Chapter1CharacterArt.portrait_for(dialogue_npc)
+		dialogue_portrait.visible=dialogue_portrait.texture!=null
 	dialogue_session_token=token
 	for choice in reply.get("choices",[]):
 		var choice_id: String=String(choice.id)
@@ -494,6 +502,9 @@ func show_chapter1_dialogue(reply: Dictionary, token: String) -> void:
 	dialogue_buttons.show()
 
 func finish_chapter1_dialogue() -> void:
+	if dialogue_portrait!=null:
+		dialogue_portrait.hide()
+		dialogue_portrait.texture=null
 	if not local_record_token.is_empty():
 		if mode=="client": record_episode_end.rpc_id(1,local_record_token)
 		elif mode=="single": record_sessions.erase(me)
@@ -961,12 +972,25 @@ func build_ui() -> void:
 	close.text="기록 덮기 · ESC"
 	close.pressed.connect(finish_chapter1_dialogue)
 	column.add_child(close)
+	var dialogue_row:=HBoxContainer.new()
+	dialogue_row.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	dialogue_row.add_theme_constant_override("separation",18)
+	column.add_child(dialogue_row)
+	dialogue_portrait=TextureRect.new()
+	dialogue_portrait.custom_minimum_size=Vector2(112,112)
+	dialogue_portrait.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
+	dialogue_portrait.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	dialogue_portrait.size_flags_vertical=Control.SIZE_SHRINK_BEGIN
+	dialogue_portrait.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	dialogue_row.add_child(dialogue_portrait)
+	dialogue_portrait.hide()
 	panel_text=RichTextLabel.new()
+	panel_text.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	panel_text.bbcode_enabled=false
 	panel_text.add_theme_color_override("default_color",Color("343e32"))
 	panel_text.add_theme_font_size_override("normal_font_size",18)
 	panel_text.size_flags_vertical=Control.SIZE_EXPAND_FILL
-	column.add_child(panel_text)
+	dialogue_row.add_child(panel_text)
 	chapter1_board_button=Button.new()
 	chapter1_board_button.text="제1장 · 증거 두 개 조합하기"
 	chapter1_board_button.pressed.connect(open_chapter1_board)
@@ -1127,6 +1151,9 @@ func message(text: String) -> void:
 		if forge.visible: forge.feedback.text=text
 
 func show_pages(text: String) -> void:
+	if dialogue_portrait!=null:
+		dialogue_portrait.hide()
+		dialogue_portrait.texture=null
 	if chapter1_board!=null: chapter1_board.hide()
 	if chapter1_board_button!=null: chapter1_board_button.hide()
 	travel.hide()

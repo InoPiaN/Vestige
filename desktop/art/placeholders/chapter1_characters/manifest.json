@@ -1,0 +1,71 @@
+{
+  "status": "placeholder",
+  "source": "Original pixel-style SVG generated for this development iteration; character bible DEC-05 appearance unresolved",
+  "art_direction": "DEC-WORLD-005",
+  "sprite": {
+    "source_size": [
+      32,
+      52
+    ],
+    "display_size": [
+      16,
+      26
+    ],
+    "anchor": [
+      8,
+      17.5
+    ],
+    "direction": "down",
+    "frames": 1
+  },
+  "portrait": {
+    "source_size": [
+      96,
+      96
+    ],
+    "display_size": [
+      112,
+      112
+    ]
+  },
+  "characters": [
+    {
+      "id": "bran",
+      "role": "대장장이",
+      "design": "회색 머리, 푸른 작업복, 갈색 앞치마",
+      "sprite": "bran_sprite.svg",
+      "portrait": "bran_portrait.svg",
+      "binding": "existing_npc_and_dialogue",
+      "status": "placeholder"
+    },
+    {
+      "id": "sera",
+      "role": "기록 담당자",
+      "design": "적갈색 머리, 보랏빛 옷, 단순한 책",
+      "sprite": "sera_sprite.svg",
+      "portrait": "sera_portrait.svg",
+      "binding": "existing_npc_and_dialogue",
+      "status": "placeholder"
+    },
+    {
+      "id": "kael",
+      "role": "떠돌이",
+      "design": "갈색 머리, 녹회색 여행 망토",
+      "sprite": "kael_sprite.svg",
+      "portrait": "kael_portrait.svg",
+      "binding": "existing_npc_and_dialogue",
+      "status": "placeholder"
+    },
+    {
+      "id": "iren",
+      "role": "약초사",
+      "design": "올리브색 작업복, 약초 주머니; 작가용 제안",
+      "sprite": "iren_sprite.svg",
+      "portrait": "iren_portrait.svg",
+      "binding": "author_reference_only",
+      "status": "placeholder"
+    }
+  ],
+  "gameplay_changes": false,
+  "engine_test": "NOT_RUN"
+}

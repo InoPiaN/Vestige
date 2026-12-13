@@ -1,0 +1,69 @@
+{
+  "decision": "DEC-ART-001",
+  "work": "ART-CHAR-002-01",
+  "status": "candidate runtime idle remaster; not production-approved",
+  "source": "Original hand-authored pixel polygons, value clusters and deterministic material grain. Reproducible scripts/build_idle_remaster.py, Pillow.",
+  "baseCommit": "b16dbb1fa75684562e524e0b466806f5b81421ca",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    288,
+    288
+  ],
+  "directions": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "display": [
+    36,
+    36
+  ],
+  "bodyAnchor": [
+    36,
+    41
+  ],
+  "measuredBodyHeight": [
+    50,
+    51
+  ],
+  "layers": [
+    "base",
+    "cloth",
+    "skin",
+    "hair0",
+    "hair1",
+    "hair2",
+    "cloak",
+    "hood",
+    "leather",
+    "iron"
+  ],
+  "legacyLayers": [
+    "sword",
+    "bow",
+    "effect"
+  ],
+  "grip": "matches legacy idle hand coordinates: front/back (46,37+bob); right (41,37+bob); left (30,37+bob); bob [0,-1,-1,0]",
+  "feet": "source y54; collision unchanged",
+  "scope": "Idle state, existing player and generic NPC hero/creation preview route; named Chapter I NPC art unchanged. Walk/run/combat/death remain QA-002 source art.",
+  "audit": "audit.json",
+  "verification": {
+    "pngDecode": true,
+    "binaryAlpha": true,
+    "allLayerCellsNonempty": true,
+    "minCellMargin": 2,
+    "gitBlobHashes": true,
+    "engine": "NOT_RUN",
+    "visualApproval": "PENDING"
+  }
+}

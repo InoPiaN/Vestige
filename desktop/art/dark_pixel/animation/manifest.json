@@ -138,5 +138,12 @@
     "pngDecodedAndAudited": true,
     "blobHashesVerified": true,
     "engine": "Godot 4.5.1 / macOS Apple M2: imported, parsed, runtime and real-renderer QA executed. See docs/handoffs/chapter1-character-art-validation.md for measured results and remaining visual-quality issues."
+  },
+  "idleRemaster": {
+    "decision": "ART-CHAR-002",
+    "stage": "01 / idle-only candidate",
+    "manifest": "idle_remaster/manifest.json",
+    "status": "integrated; engine and visual approval pending",
+    "note": "10 aligned 288x288 PNGs override 16 idle slots. Original sword/bow and all non-idle frames unchanged. QA-002 still applies only to original verified art."
   }
 }

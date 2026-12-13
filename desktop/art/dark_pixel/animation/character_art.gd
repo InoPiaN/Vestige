@@ -18,12 +18,32 @@ const LAYERS := {
 	"bow": preload("res://art/dark_pixel/animation/bow.png"),
 	"effect": preload("res://art/dark_pixel/animation/effect.png")
 }
+## ART-CHAR-002 stage 1: override only the four idle rows. The validated 224-slot atlases remain intact.
+const IDLE_LAYERS := {
+	"base": preload("res://art/dark_pixel/animation/idle_remaster/base.png"),
+	"cloth": preload("res://art/dark_pixel/animation/idle_remaster/cloth.png"),
+	"skin": preload("res://art/dark_pixel/animation/idle_remaster/skin.png"),
+	"hair0": preload("res://art/dark_pixel/animation/idle_remaster/hair0.png"),
+	"hair1": preload("res://art/dark_pixel/animation/idle_remaster/hair1.png"),
+	"hair2": preload("res://art/dark_pixel/animation/idle_remaster/hair2.png"),
+	"cloak": preload("res://art/dark_pixel/animation/idle_remaster/cloak.png"),
+	"hood": preload("res://art/dark_pixel/animation/idle_remaster/hood.png"),
+	"leather": preload("res://art/dark_pixel/animation/idle_remaster/leather.png"),
+	"iron": preload("res://art/dark_pixel/animation/idle_remaster/iron.png")
+}
 const SKINS := [Color("e0b78a"),Color("b88963"),Color("805c49")]
 const HAIRS := [Color("927348"),Color("c3a56c"),Color("b27060"),Color("c4c8c0")]
 const CLOTHS := [Color("a36c52"),Color("637e9b"),Color("63877b"),Color("967fa0")]
 
+static func texture_for(key: String, src: Rect2) -> Texture2D:
+	# Idle rows are exactly 0..3, and keep the same region and body anchor.
+	# Weapon and effect textures intentionally remain the previous validated assets.
+	if src.position.y>=0.0 and src.end.y<=288.0 and IDLE_LAYERS.has(key):
+		return IDLE_LAYERS[key]
+	return LAYERS.get(key)
+
 static func layer(canvas: CanvasItem, key: String, dst: Rect2, src: Rect2, tint: Color=Color.WHITE) -> void:
-	var tex: Texture2D = LAYERS[key]
+	var tex: Texture2D = texture_for(key,src)
 	canvas.draw_texture_rect_region(tex,dst,src,tint,false,true)
 
 static func tint_for(color: Color, state: String) -> Color:

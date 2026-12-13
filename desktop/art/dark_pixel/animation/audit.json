@@ -1,0 +1,83 @@
+{
+  "idle": {
+    "slots_per_direction": 4,
+    "distinct_by_direction": [
+      3,
+      2,
+      2,
+      2
+    ]
+  },
+  "walk": {
+    "slots_per_direction": 8,
+    "distinct_by_direction": [
+      5,
+      7,
+      5,
+      7
+    ]
+  },
+  "run": {
+    "slots_per_direction": 8,
+    "distinct_by_direction": [
+      5,
+      7,
+      5,
+      7
+    ]
+  },
+  "melee": {
+    "slots_per_direction": 8,
+    "distinct_by_direction": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "ranged": {
+    "slots_per_direction": 8,
+    "distinct_by_direction": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "guard": {
+    "slots_per_direction": 4,
+    "distinct_by_direction": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "dodge": {
+    "slots_per_direction": 6,
+    "distinct_by_direction": [
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "hit": {
+    "slots_per_direction": 4,
+    "distinct_by_direction": [
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "death": {
+    "slots_per_direction": 6,
+    "distinct_by_direction": [
+      6,
+      6,
+      6,
+      6
+    ]
+  }
+}

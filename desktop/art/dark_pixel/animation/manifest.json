@@ -1,0 +1,142 @@
+{
+  "decision": "DEC-ART-001",
+  "style": "D / Dark Pixel Realism",
+  "status": "runtime provisional, integrated statically; not production-approved",
+  "source": "Project-specific original procedural pixel raster frames; NPC walking adapted from the prior generated VESTIGE direction sheet. Reproducible generator scripts/build_dark_pixel_animation.py.",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    288,
+    4032
+  ],
+  "displayCell": [
+    36,
+    36
+  ],
+  "bodyAnchor": [
+    36,
+    41
+  ],
+  "directions": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "states": [
+    {
+      "key": "idle",
+      "row": 0,
+      "frames": 4,
+      "directionalSlots": 16
+    },
+    {
+      "key": "walk",
+      "row": 4,
+      "frames": 8,
+      "directionalSlots": 32
+    },
+    {
+      "key": "run",
+      "row": 12,
+      "frames": 8,
+      "directionalSlots": 32
+    },
+    {
+      "key": "melee",
+      "row": 20,
+      "frames": 8,
+      "directionalSlots": 32
+    },
+    {
+      "key": "ranged",
+      "row": 28,
+      "frames": 8,
+      "directionalSlots": 32
+    },
+    {
+      "key": "guard",
+      "row": 36,
+      "frames": 4,
+      "directionalSlots": 16
+    },
+    {
+      "key": "dodge",
+      "row": 40,
+      "frames": 6,
+      "directionalSlots": 24
+    },
+    {
+      "key": "hit",
+      "row": 46,
+      "frames": 4,
+      "directionalSlots": 16
+    },
+    {
+      "key": "death",
+      "row": 50,
+      "frames": 6,
+      "directionalSlots": 24
+    }
+  ],
+  "totalSlots": 224,
+  "layers": [
+    "base",
+    "cloth",
+    "skin",
+    "hair0",
+    "hair1",
+    "hair2",
+    "cloak",
+    "hood",
+    "leather",
+    "iron",
+    "sword",
+    "bow",
+    "effect"
+  ],
+  "npcWalk": {
+    "file": "npc_walk.png",
+    "cell": [
+      32,
+      52
+    ],
+    "atlas": [
+      128,
+      1664
+    ],
+    "directions": [
+      "down",
+      "left",
+      "up",
+      "right"
+    ],
+    "rows": [
+      "bran",
+      "sera",
+      "kael",
+      "iren"
+    ],
+    "framesPerDirection": 8,
+    "publicRows": [
+      0,
+      1,
+      2
+    ],
+    "note": "Fixed NPCs remain fixed; walk selection is conditional on existing motion data; ordinary moving NPCs use full player renderer."
+  },
+  "statePolicy": {
+    "run": "Cosmetic transition after 0.55 s continuous existing movement, no separate sprint or speed change.",
+    "death": "Only a locally observed alive-to-dead transition; 0.6 s then invisible as before; no corpse/record creation.",
+    "combat": "Existing timers and actual hits/projectile timing preserved. Art timing is presentation-only.",
+    "priority": "death > dodge > hit > initial guard / attack > guard > move > idle"
+  },
+  "audit": "audit.json records distinct pixel compositions; repeated neutral frames are intentional, not 224 unique poses.",
+  "verification": {
+    "pngDecodedAndAudited": true,
+    "blobHashesVerified": true,
+    "engine": "NOT_RUN"
+  }
+}

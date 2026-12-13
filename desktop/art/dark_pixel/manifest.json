@@ -74,5 +74,10 @@
     "file": "directional_manifest.json",
     "status": "integrated; engine verification pending",
     "note": "NPC front sprites now sourced from npc_directions.png. Portraits remain in characters_atlas.png."
+  },
+  "full_character_animation": {
+    "file": "animation/manifest.json",
+    "status": "raster integration; Godot verification pending",
+    "note": "The hero renderer uses 13 aligned raster layer atlases and 224 state/direction slots. NPC walk atlas conditional on existing motion."
   }
 }

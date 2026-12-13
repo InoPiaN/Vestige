@@ -1,6 +1,9 @@
 extends Node2D
 
 const CharacterMotion=preload("res://animation.gd")
+const VisualMotion=preload("res://art/dark_pixel/animation/visual_state.gd")
+const FullCharacterArt=preload("res://art/dark_pixel/animation/character_art.gd")
+var visual_motion := VisualMotion.new()
 const Chapter1CharacterArt=preload("res://art/placeholders/chapter1_character_art.gd")
 const Rules=preload("res://world.gd")
 var world: Dictionary={}
@@ -132,19 +135,13 @@ func house(x: float,y: float,type: String) -> void:
 	lamp(x+20,y+17)
 
 func hero(x: float,y: float,p: Dictionary,other: bool=false) -> void:
-	if not p.get("alive",true): return
-	var pose:=CharacterMotion.pose(p)
-	var mirror: float=-1.0 if pose.direction=="left" else 1.0
+	var visual: Dictionary = visual_motion.observe(p,clock)
+	if not visual.visible: return
 	var person:=p.duplicate()
 	if not person.has("look"): person.look={"cloth":2 if other else 0}
-	var painter:=preload("res://character_detail.gd").new()
-	painter.canvas=self
-	draw_set_transform(Vector2(roundf(x)-8*mirror,roundf(y)+pose.bob-17.5),0,Vector2(0.5*mirror,0.5))
-	painter.draw_character(person,pose,clock)
-	draw_set_transform(Vector2.ZERO)
-	if p.get("guard_time",0)>0:
-		draw_arc(Vector2(x,y),12,PI,TAU,12,Color("9ccddd"),1,false)
-	if p.get("shot_time",0)>0:
+	FullCharacterArt.draw_person(self,person,visual,clock,x,y)
+	# Keep the existing authoritative projectile display; only the actor art changes.
+	if p.get("alive",true) and p.get("shot_time",0)>0:
 		var origin:=Vector2(x,y-5)
 		var target:=Vector2(p.shot_x*16,p.shot_y*16-5)
 		var tip:=origin.lerp(target,1.0-float(p.shot_time)/0.2)
@@ -438,7 +435,7 @@ func draw_content_markers() -> void:
 		var x: float = marker.x * 16.0
 		var y: float = marker.y * 16.0
 		if marker.kind=="npc":
-			if not Chapter1CharacterArt.draw_sprite(self,String(marker.get("art_key","")),x,y,String(marker.person.get("direction","down"))):
+			if not Chapter1CharacterArt.draw_sprite(self,String(marker.get("art_key","")),x,y,String(marker.person.get("direction","down")),marker.person):
 				hero(x,y,marker.person,true)
 		elif not village_art.draw(self,"entry_marker",x,y):
 			# Small entrance bookshelf/sign, not a new solid house footprint.

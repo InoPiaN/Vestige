@@ -131,6 +131,30 @@ func run() -> void:
 	bow.direction="down"
 	bow.guard_time=2
 	check(await frame(bow)!=bow_pixels,"Guard stance draws readable protection arc")
+	# Raster state/pose regression: use the same hero rendering path.
+	var moving := p.duplicate(true)
+	moving.motion=0.12
+	moving.steps=1
+	moving.direction="right"
+	var first_step:=await frame(moving)
+	moving.steps=2
+	check(await frame(moving)!=first_step,"Walk sprite frames differ")
+	var strike := p.duplicate(true)
+	strike.attack=0.5
+	var initial_strike:=await frame(strike)
+	strike.attack=0.25
+	check(await frame(strike)!=initial_strike,"Melee atlas frames differ")
+	var dying := p.duplicate(true)
+	dying.life="visual-test-life"
+	await frame(dying,10.0)
+	dying.alive=false
+	var fall_start:=await frame(dying,10.1)
+	var fall_mid:=await frame(dying,10.4)
+	check(fall_start!=fall_mid,"Witnessed death progresses through raster poses")
+	await frame(dying,10.55)
+	var fallen:=await frame(dying,10.75)
+	var empty_fall:=Image.create(128,128,false,Image.FORMAT_RGBA8)
+	check(fallen==hash(empty_fall.get_data()),"Witnessed death expires")
 	p.alive=false
 	var dead:=await frame(p)
 	var empty:=Image.create(128,128,false,Image.FORMAT_RGBA8)

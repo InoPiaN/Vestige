@@ -35,12 +35,13 @@ func _initialize() -> void:
 	for e in examples:
 		check(Motion.choose(e[0],0.0).state==e[1],"state "+String(e[1]))
 	check(Motion.choose({"motion":0.12},0.0,true).state=="run","visual run")
-	check(Motion.choose({"attack":0.5},0.0).frame==0,"attack first")
+	check(Motion.choose({"attack":0.5},0.0).frame==2,"immediate attack starts on contact pose")
 	check(Motion.choose({"attack":0.001},0.0).frame==7,"attack last")
 	check(Motion.choose({"alive":false},0.0,false,0.0).visible,"witnessed death starts")
 	check(not Motion.choose({"alive":false},0.0).visible,"preexisting dead hidden")
 	check(not Motion.choose({"alive":false},0.0,false,0.6).visible,"death expires")
 	var tracker := Motion.new()
+	tracker.sustained_run_preview=true
 	var a := {"life":"qa-life-a","alive":true,"motion":0.12}
 	check(tracker.observe(a,0.0).state=="walk","walk starts")
 	tracker.observe(a,0.3)

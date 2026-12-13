@@ -9,6 +9,10 @@ const ROWS := {
 const CELL := Vector2(72,72)
 const FALL_DURATION := 0.6
 const RUN_VISUAL_DELAY := 0.55
+# Same authoritative speed has no reason to acquire a running silhouette.
+# Opt-in comparison only; all 224 source slots remain available.
+var sustained_run_preview := false
+const DISTANCE_PHASE := 2.0 # Preserve cadence: steps=distance*2.5, 5 frames/unit.
 var _history: Dictionary = {}
 
 static func timed_frame(remaining: float, duration: float, count: int) -> int:
@@ -46,10 +50,14 @@ static func choose(p: Dictionary, clock: float, run_hint: bool=false, death_elap
 	elif attack>0.0:
 		var bow: bool = p.get("equipment",{}).get("weapon","none")=="shortbow"
 		state="ranged" if bow else "melee"
-		frame=timed_frame(attack,0.7 if bow else 0.5,8)
+		if bow:
+			var shot: float = float(p.get("shot_time",0.0))
+			frame=5+timed_frame(shot,0.2,3) if shot>0.0 else 5+timed_frame(maxf(attack-0.5,0.0),0.2,3)
+		else:
+			frame=[2,3,4,5,6,7,7,7][timed_frame(attack,0.5,8)]
 	elif float(p.get("motion",0.0))>0.0:
 		state="run" if run_hint else "walk"
-		frame=posmod(floori(float(p.get("steps",0.0))*(2.5 if run_hint else 2.0)),8)
+		frame=posmod(floori(float(p.get("steps",0.0))*DISTANCE_PHASE),8)
 	return {"state":state,"direction":direction,"frame":frame,"visible":visible}
 
 func observe(p: Dictionary, clock: float) -> Dictionary:
@@ -77,4 +85,4 @@ func observe(p: Dictionary, clock: float) -> Dictionary:
 			if clock-float(_history[key].seen)>10.0:
 				_history.erase(key)
 	var death_elapsed: float = clock-fall_at if fall_at>=0.0 else -1.0
-	return choose(p,clock,moving and clock-motion_since>=RUN_VISUAL_DELAY,death_elapsed)
+	return choose(p,clock,sustained_run_preview and moving and clock-motion_since>=RUN_VISUAL_DELAY,death_elapsed)

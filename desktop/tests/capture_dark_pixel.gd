@@ -7,6 +7,7 @@ const Paths=preload("res://tests/fixtures/test_paths.gd")
 const Rules=preload("res://world.gd")
 var output: String
 var failures:=0
+var live_view: CanvasItem
 class Sheet extends Node2D:
 	var entries: Array=[]
 	func _draw() -> void:
@@ -28,6 +29,7 @@ func check(ok: bool,label: String) -> void:
 		push_error(label)
 func _initialize() -> void: call_deferred("run")
 func save_view(v: Viewport,name: String) -> void:
+	if is_instance_valid(live_view): live_view.queue_redraw()
 	await process_frame
 	await RenderingServer.frame_post_draw
 	var img:=v.get_texture().get_image()
@@ -51,6 +53,7 @@ func run() -> void:
 	game.set_physics_process(false)
 	game.save_path=Paths.path("art-validation-world.json")
 	game.start_single()
+	live_view=game.view
 	check(game.mode=="single","main scene synthetic single world")
 	await save_view(root,"village")
 	var overlay=load("res://tests/p1h_visual_collision_overlay.gd").new()
@@ -77,7 +80,7 @@ func run() -> void:
 		game.view.queue_redraw()
 		await save_view(root,"motion/world-walk-%02d" % i)
 	check(is_equal_approx(p.x,12.2),"real input keeps 3.2 speed through visual run")
-	check(game.view.visual_motion.observe(p,0.96).state=="run","real continuous movement enters run")
+	check(game.view.visual_motion.observe(p,0.96).state=="walk","same speed retains grounded walk")
 	movement_key.pressed=false
 	Input.parse_input_event(movement_key)
 	Input.flush_buffered_events()
@@ -101,13 +104,18 @@ func run() -> void:
 		p.hurt=0.0
 		p.attack=0.0
 		p.stamina=100
+		if weapon=="iron_sword": p.sword=1
+		else: p.belongings.shortbow=1
 		p.equipment.weapon=weapon
-		p.equipped_ids.weapon="qa-weapon"
-		p.gear_instances["qa-weapon"]=weapon
-		p.gear_condition["qa-weapon"]=100
+		var weapon_id: String="gear-qa-"+weapon
+		p.equipped_ids.weapon=weapon_id
+		p.gear_instances[weapon_id]=weapon
+		p.gear_condition[weapon_id]=100
 		game.world.wolf.hp=100
 		game.perform("attack")
-		check(game.world.wolf.hp<100 and Motion.choose(p,0).frame==0,"immediate hit precedes visual windup "+weapon)
+		check(p.equipment.weapon==weapon,"combat fixture retains real equipped weapon "+weapon)
+		print("CONTACT_SAMPLE: ",weapon," hp=",game.world.wolf.hp," visual=",Motion.choose(p,0)," attack=",p.attack," shot=",p.shot_time," hurt=",p.hurt)
+		check(game.world.wolf.hp<100 and Motion.choose(p,0).frame==(5 if weapon=="shortbow" else 2),"immediate hit matches visual contact "+weapon)
 		await save_view(root,"combat-initial-"+weapon)
 		for i in range(15):
 			Rules.tick(game.world,0.05)

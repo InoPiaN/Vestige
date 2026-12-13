@@ -2,10 +2,14 @@
 from pathlib import Path
 import hashlib
 import json
+import argparse
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1]
-out = root / 'artifacts/qa/dark-pixel-character'
+parser = argparse.ArgumentParser()
+parser.add_argument('--output', type=Path)
+args = parser.parse_args()
+out = args.output.resolve() if args.output else root / 'artifacts/qa/dark-pixel-character'
 rendered = out / 'rendered'
 for name in ['walk', 'melee', 'ranged', 'dodge', 'death', 'world-walk',
              'world-dodge', 'world-iron_sword', 'world-shortbow']:

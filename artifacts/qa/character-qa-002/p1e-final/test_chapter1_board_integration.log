@@ -1,0 +1,19 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: isolated single QA session
+PASS: N notebook exposes evidence board
+PASS: board opens from N notebook
+PASS: empty board informs missing evidence
+PASS: unowned evidence cannot generate inference
+PASS: E05 authorized
+PASS: E07 authorized
+PASS: board selection is pair of owned IDs
+PASS: I03 limited inference recorded
+PASS: board shows accepted server-rule feedback
+PASS: duplicate combination rejected
+PASS: operator identity not inferred
+PASS: no automatic chapter ending
+PASS: close board returns to N notebook
+PASS: v23 stores inference
+PASS: I03 persists after reload
+CHAPTER1_BOARD_INTEGRATION: PASS failures=0

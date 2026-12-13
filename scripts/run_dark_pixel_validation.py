@@ -8,11 +8,13 @@ import time
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--godot', required=True)
+parser.add_argument('--output', type=Path, help='Separate evidence directory for a new QA iteration')
 parser.add_argument('--only', nargs='+', default=[], help='Rerun named checks and retain the other measured results')
 args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
-out = root / 'artifacts/qa/dark-pixel-character'
+out = args.output.resolve() if args.output else root / 'artifacts/qa/dark-pixel-character'
 out.mkdir(parents=True, exist_ok=True)
+os.environ['VESTIGE_VISUAL_OUTPUT'] = str(out / 'rendered')
 base = [args.godot, '--path', str(root / 'desktop')]
 results = json.loads((out / 'engine-report.json').read_text()) if args.only and (out / 'engine-report.json').exists() else {}
 

@@ -1,6 +1,7 @@
 extends RefCounted
 ## Full 72x72 raster layer stack; shared region per pose, original world footprint.
 const Rules = preload("res://world.gd")
+const Sockets = preload("res://art/dark_pixel/animation/weapon_sockets.gd")
 const Motion = preload("res://art/dark_pixel/animation/visual_state.gd")
 const LAYERS := {
 	"base": preload("res://art/dark_pixel/animation/base.png"),
@@ -89,8 +90,9 @@ static func draw_person(canvas: CanvasItem, p: Dictionary, visual: Dictionary, c
 		if armor_grade==3 and not (back and cloak):
 			spark(canvas,Vector2(x-2,y-5),clock,0.6,Color("b7dedb"))
 		if sword_grade==3:
-			var side: float = -1.0 if direction=="left" else 1.0
-			spark(canvas,Vector2(x+side*7,y-6),clock,1.0,Color("b4e4eb"))
+			var index: int = int(src.position.y/72)*4+int(src.position.x/72)
+			var socket: Array = Sockets.SWORD[index]
+			spark(canvas,dst.position+Vector2(socket[0],socket[1])*0.5,clock,1.0,Color("b4e4eb"))
 
 static func spark(canvas: CanvasItem, center: Vector2, clock: float, rate: float, color: Color) -> void:
 	# Complete the 3-column / 4-row path before repeating (LCM = 12).

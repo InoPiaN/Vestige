@@ -1,0 +1,20 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: disconnected or offline transport cannot receive snapshots
+PASS: unknown peer rejected
+PASS: invalid serial rejected
+PASS: unowned clues rejected with result
+PASS: replayed request ID denied
+PASS: rapid request receives rejection result
+PASS: oversized ID rejected
+PASS: E05 fixture
+PASS: E07 fixture
+PASS: other peer cannot borrow clues
+PASS: owned clues permit I03
+PASS: already applied inference rejected
+PASS: personal I03 recorded
+PASS: peer B untouched
+PASS: no invented story resolution
+PASS: v23 persists server-authored inference
+PASS: I03 roundtrip
+CHAPTER1_REPLAY_GATE: PASS failures=0

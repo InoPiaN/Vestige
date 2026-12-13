@@ -128,9 +128,9 @@
     "note": "Fixed NPCs remain fixed; walk selection is conditional on existing motion data; ordinary moving NPCs use full player renderer."
   },
   "statePolicy": {
-    "run": "Cosmetic transition after 0.55 s continuous existing movement, no separate sprint or speed change.",
+    "run": "Disabled by default at unchanged speed; explicit presentation preview retains run slots. Walk/run share floor(steps*2) phase.",
     "death": "Only a locally observed alive-to-dead transition; 0.6 s then invisible as before; no corpse/record creation.",
-    "combat": "Existing timers and actual hits/projectile timing preserved. Art timing is presentation-only.",
+    "combat": "Immediate existing hit preserved: melee starts at source frame2, ranged at source frame5. Ranged release follows existing 0.2s shot_time; no added authoritative timer.",
     "priority": "death > dodge > hit > initial guard / attack > guard > move > idle"
   },
   "audit": "audit.json records distinct pixel compositions; repeated neutral frames are intentional, not 224 unique poses.",

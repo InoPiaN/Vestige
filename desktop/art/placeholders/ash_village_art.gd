@@ -1,24 +1,31 @@
 extends RefCounted
-## Temporary presentation art; each source can be replaced independently.
+## D-style atlas art; old entry marker is retained until its replacement is ready.
+const ATLAS = preload("res://art/dark_pixel/environment_atlas.png")
+const ENTRY = preload("res://art/placeholders/ash_village/entry_marker.svg")
+# source rectangle, display footprint, world-relative anchor
 const ASSETS := {
-	"tree_ash": {"path":"res://art/placeholders/ash_village/tree_ash.svg", "size":Vector2(26,42), "anchor":Vector2(13,30)},
-	"tree_dark": {"path":"res://art/placeholders/ash_village/tree_dark.svg", "size":Vector2(26,42), "anchor":Vector2(13,30)},
-	"lantern": {"path":"res://art/placeholders/ash_village/lantern.svg", "size":Vector2(12,32), "anchor":Vector2(6,18)},
-	"house": {"path":"res://art/placeholders/ash_village/house.svg", "size":Vector2(68,78), "anchor":Vector2(32,53)},
-	"forge": {"path":"res://art/placeholders/ash_village/forge.svg", "size":Vector2(68,78), "anchor":Vector2(32,53)},
-	"library": {"path":"res://art/placeholders/ash_village/library.svg", "size":Vector2(68,78), "anchor":Vector2(32,53)},
-	"chapel_ruin": {"path":"res://art/placeholders/ash_village/chapel_ruin.svg", "size":Vector2(64,68), "anchor":Vector2(32,45)},
-	"entry_marker": {"path":"res://art/placeholders/ash_village/entry_marker.svg", "size":Vector2(14,12), "anchor":Vector2(7,9)}
+	"house": {"region":Rect2(0,0,68,78),"size":Vector2(58,66),"anchor":Vector2(29,55)},
+	"forge": {"region":Rect2(68,0,68,78),"size":Vector2(64,74),"anchor":Vector2(32,62)},
+	"library": {"region":Rect2(136,0,68,78),"size":Vector2(58,66),"anchor":Vector2(29,55)},
+	"chapel_ruin": {"region":Rect2(204,0,64,68),"size":Vector2(56,60),"anchor":Vector2(28,46)},
+	"tree_ash": {"region":Rect2(0,78,26,42),"size":Vector2(26,42),"anchor":Vector2(13,33)},
+	"tree_dark": {"region":Rect2(26,78,26,42),"size":Vector2(26,42),"anchor":Vector2(13,33)},
+	"lantern": {"region":Rect2(52,78,12,32),"size":Vector2(12,32),"anchor":Vector2(6,34)},
+	"entry_marker": {"size":Vector2(14,12),"anchor":Vector2(7,9)}
 }
 var textures: Dictionary = {}
 
 func load_assets() -> void:
+	textures.clear()
 	for key in ASSETS:
-		var path: String = ASSETS[key].path
-		if ResourceLoader.exists(path):
-			var texture := ResourceLoader.load(path) as Texture2D
-			if texture != null:
-				textures[key] = texture
+		if key=="entry_marker":
+			textures[key]=ENTRY
+		else:
+			var texture := AtlasTexture.new()
+			texture.atlas=ATLAS
+			texture.region=ASSETS[key].region
+			texture.filter_clip=true
+			textures[key]=texture
 
 func draw(canvas: Node2D, key: String, x: float, y: float) -> bool:
 	var texture: Texture2D = textures.get(key)
@@ -28,5 +35,9 @@ func draw(canvas: Node2D, key: String, x: float, y: float) -> bool:
 	var anchor: Vector2 = row.anchor
 	var size: Vector2 = row.size
 	var origin := Vector2(roundf(x),roundf(y)) - anchor
-	canvas.draw_texture_rect(texture,Rect2(origin,size),false)
+	var tint := Color("bdc7cf") if key=="tree_dark" else Color.WHITE
+	if key=="lantern":
+		canvas.draw_rect(Rect2(roundf(x),roundf(y)-9,2,19),Color("453a30"))
+		canvas.draw_rect(Rect2(roundf(x),roundf(y)-7,1,16),Color("78604a"))
+	canvas.draw_texture_rect(texture,Rect2(origin,size),false,tint)
 	return true

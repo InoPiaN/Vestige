@@ -17,23 +17,43 @@ func _ready() -> void:
 	texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
 	font=ThemeDB.fallback_font
 	village_art.load_assets()
+	# Presentation only: use the same road mask; never alter walkability.
 	var img:=Image.create(480,320,false,Image.FORMAT_RGB8)
 	var rng:=RandomNumberGenerator.new()
 	rng.seed=9831
+	var stone_colors: Array[Color]=[Color("39434c"),Color("414a52"),Color("343c44"),Color("4e565b"),Color("4b4e50")]
+	var earth_colors: Array[Color]=[Color("252c30"),Color("2b3336"),Color("303a3b"),Color("373e3b"),Color("292f2e")]
 	for y in range(320):
 		for x in range(480):
 			var road:=absi(y-152)<10 or (absi(x-144)<8 and y>52 and y<252)
-			var base:=Color("514c43") if road else (Color("3b4140") if x<272 else Color("2c3837"))
-			img.set_pixel(x,y,base)
-	# Sparse clusters leave quiet ground around readable silhouettes.
-	for i in range(440):
+			var color: Color
+			if road:
+				var band:=floori(y/5.0)
+				var shifted:=x+(band%2)*4
+				var stone:=floori(shifted/8.0)
+				color=stone_colors[posmod(stone*17+band*13,stone_colors.size())]
+				if y%5==0 or shifted%8==0:
+					color=Color("20282e")
+				elif y%5==1:
+					color=color.lightened(0.10)
+				elif y%5==4:
+					color=color.darkened(0.17)
+			else:
+				var patch:=posmod(floori(x/7.0)*13+floori(y/6.0)*7,earth_colors.size())
+				color=earth_colors[patch]
+				if x>272:
+					color=color.darkened(0.12)
+			if rng.randi_range(0,10)==0:
+				color=color.lightened(0.07)
+			img.set_pixel(x,y,color)
+	# Sparse slate fragments and wet highlights; keep the ground readable.
+	for i in range(260):
 		var px:=rng.randi_range(2,476)
 		var py:=rng.randi_range(2,316)
 		var road:=absi(py-152)<10 or (absi(px-144)<8 and py>52 and py<252)
-		var shade:=Color("696052") if road else Color("4a5350")
-		for dx in range(rng.randi_range(2,4)):
+		var shade:=Color("616972") if road else Color("48514b")
+		for dx in range(rng.randi_range(1,3)):
 			img.set_pixel(px+dx,py,shade)
-		if not road: img.set_pixel(px+1,py-1,shade)
 	terrain=ImageTexture.create_from_image(img)
 
 func _process(dt: float) -> void:
@@ -74,7 +94,7 @@ func lamp(x: float,y: float) -> void:
 
 func house(x: float,y: float,type: String) -> void:
 	if use_village_art and village_art.draw(self, type if type in ["forge","library"] else "house",x,y):
-		if type=="forge": box(x-16,y-55-int(clock*2)%4,5,4,"6b7165")
+		# The new forge image already includes chimney smoke.
 		lamp(x+20,y+17)
 		return
 	box(x-25,y+7,53,6,"202b23")

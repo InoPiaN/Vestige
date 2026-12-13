@@ -962,7 +962,12 @@ func build_ui() -> void:
 	panel.position=Vector2(230,100)
 	panel.size=Vector2(820,590)
 	var paper:=StyleBoxFlat.new()
-	paper.bg_color=Color("d6cfb5")
+	paper.bg_color=Color("1c2024")
+	paper.border_color=Color("8a7052")
+	paper.set_border_width_all(2)
+	paper.set_corner_radius_all(3)
+	paper.shadow_color=Color("00000080")
+	paper.shadow_size=6
 	paper.set_content_margin_all(24)
 	panel.add_theme_stylebox_override("panel",paper)
 	root.add_child(panel)
@@ -987,7 +992,7 @@ func build_ui() -> void:
 	panel_text=RichTextLabel.new()
 	panel_text.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	panel_text.bbcode_enabled=false
-	panel_text.add_theme_color_override("default_color",Color("343e32"))
+	panel_text.add_theme_color_override("default_color",Color("e2d4bd"))
 	panel_text.add_theme_font_size_override("normal_font_size",18)
 	panel_text.size_flags_vertical=Control.SIZE_EXPAND_FILL
 	dialogue_row.add_child(panel_text)

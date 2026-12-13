@@ -1,0 +1,73 @@
+{
+  "decision": "DEC-ART-001",
+  "style": "D / Dark Pixel Realism",
+  "status": "temporary runtime art; not final production",
+  "source": "Generated VESTIGE dark fantasy asset sheet, 2026-12-13, image gen 76dc6d26-9b92-481e-9a56-64514ad0722b; extracted image regions, background mask, resized, indexed PNG.",
+  "characterAtlas": {
+    "file": "characters_atlas.png",
+    "size": [
+      256,
+      116
+    ],
+    "portraitSize": [
+      64,
+      64
+    ],
+    "spriteSize": [
+      32,
+      52
+    ],
+    "spriteDisplay": [
+      16,
+      26
+    ],
+    "anchor": [
+      8,
+      17.5
+    ],
+    "entries": [
+      {
+        "id": "bran",
+        "index": 0,
+        "runtime": true
+      },
+      {
+        "id": "sera",
+        "index": 1,
+        "runtime": true
+      },
+      {
+        "id": "kael",
+        "index": 2,
+        "runtime": true
+      },
+      {
+        "id": "iren",
+        "index": 3,
+        "runtime": false
+      }
+    ]
+  },
+  "environmentAtlas": {
+    "file": "environment_atlas.png",
+    "size": [
+      272,
+      120
+    ],
+    "entries": [
+      "house",
+      "forge",
+      "library",
+      "chapel_ruin",
+      "tree_ash",
+      "tree_dark",
+      "lantern"
+    ],
+    "note": "tree variants share source crop with different renderer tint; entry marker uses prior SVG"
+  },
+  "scope": "Existing village, fixed NPC and shared dialogue/record page appearance; no layout, collision, story or save changes",
+  "tests": {
+    "imageBytesVerified": true,
+    "engine": "NOT_RUN"
+  }
+}

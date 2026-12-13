@@ -9,24 +9,27 @@ var content_markers: Array = []
 var clock:=0.0
 var terrain: ImageTexture
 var font: Font
+var village_art := preload("res://art/placeholders/ash_village_art.gd").new()
+var use_village_art := false
 
 func _ready() -> void:
 	texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
 	font=ThemeDB.fallback_font
+	village_art.load_assets()
 	var img:=Image.create(480,320,false,Image.FORMAT_RGB8)
 	var rng:=RandomNumberGenerator.new()
 	rng.seed=9831
 	for y in range(320):
 		for x in range(480):
 			var road:=absi(y-152)<10 or (absi(x-144)<8 and y>52 and y<252)
-			var base:=Color("514c39") if road else (Color("344033") if x<272 else Color("25372f"))
+			var base:=Color("514c43") if road else (Color("3b4140") if x<272 else Color("2c3837"))
 			img.set_pixel(x,y,base)
 	# Sparse clusters leave quiet ground around readable silhouettes.
 	for i in range(440):
 		var px:=rng.randi_range(2,476)
 		var py:=rng.randi_range(2,316)
 		var road:=absi(py-152)<10 or (absi(px-144)<8 and py>52 and py<252)
-		var shade:=Color("666049") if road else Color("42503b")
+		var shade:=Color("696052") if road else Color("4a5350")
 		for dx in range(rng.randi_range(2,4)):
 			img.set_pixel(px+dx,py,shade)
 		if not road: img.set_pixel(px+1,py-1,shade)
@@ -40,6 +43,7 @@ func box(x: float,y: float,w: float,h: float,hex: String) -> void:
 	draw_rect(Rect2(roundf(x),roundf(y),w,h),Color(hex))
 
 func tree(x: float,y: float,variant: int=0) -> void:
+	if use_village_art and village_art.draw(self,"tree_ash" if variant==0 else "tree_dark",x,y): return
 	box(x-10,y+5,21,4,"17251f")
 	box(x-2,y-8,5,17,"423b2d")
 	box(x-1,y-7,2,14,"82654a")
@@ -60,6 +64,7 @@ func tree(x: float,y: float,variant: int=0) -> void:
 
 func lamp(x: float,y: float) -> void:
 	draw_circle(Vector2(x,y-8),13,Color(0.85,0.56,0.23,0.05))
+	if use_village_art and village_art.draw(self,"lantern",x,y): return
 	box(x,y-10,2,20,"3b3027")
 	box(x-2,y-16,6,8,"9b7541")
 	box(x-1,y-15,4,5,"f7ce7e")
@@ -67,6 +72,10 @@ func lamp(x: float,y: float) -> void:
 	box(x-3,y-18,8,2,"312e25")
 
 func house(x: float,y: float,type: String) -> void:
+	if use_village_art and village_art.draw(self, type if type in ["forge","library"] else "house",x,y):
+		if type=="forge": box(x-16,y-55-int(clock*2)%4,5,4,"6b7165")
+		lamp(x+20,y+17)
+		return
 	box(x-25,y+7,53,6,"202b23")
 	box(x-23,y-20,46,31,"76745c")
 	box(x-20,y-18,40,27,"a39b77")
@@ -121,6 +130,7 @@ func hero(x: float,y: float,p: Dictionary,other: bool=false) -> void:
 		draw_line(tip-(target-origin).normalized()*7,tip,Color("dfc999"),1,false)
 
 func ruin(x: float,y: float) -> void:
+	if use_village_art and village_art.draw(self,"chapel_ruin",x,y): return
 	box(x-24,y-10,47,25,"4b5448")
 	box(x-19,y-6,37,22,"252e28")
 	for s in [-1,1]:
@@ -136,6 +146,7 @@ func ruin(x: float,y: float) -> void:
 	for i in range(5): box(x-29+i*12,y+19+(i%2)*3,6,4,"7a7b64")
 
 func _draw() -> void:
+	use_village_art=false
 	if terrain==null: return
 	if world.get("people",{}).has(player_id) and Rules.Interior.inside(world.people[player_id]):
 		draw_interior()
@@ -143,6 +154,7 @@ func _draw() -> void:
 	if world.get("people",{}).has(player_id) and Rules.Travel.region(world.people[player_id])!="village":
 		draw_travel()
 		return
+	use_village_art=true
 	draw_texture(terrain,Vector2.ZERO)
 	for x in range(0,480,18):
 		tree(x,17,x%2)
@@ -406,7 +418,7 @@ func draw_content_markers() -> void:
 		var y: float = marker.y * 16.0
 		if marker.kind=="npc":
 			hero(x,y,marker.person,true)
-		else:
+		elif not village_art.draw(self,"entry_marker",x,y):
 			# Small entrance bookshelf/sign, not a new solid house footprint.
 			box(x-7,y-9,14,12,"584932")
 			box(x-6,y-8,12,1,"c3ad7b")

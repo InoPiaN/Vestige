@@ -1,0 +1,114 @@
+{
+  "status": "placeholder",
+  "source": "Original procedural SVG artwork created for VESTIGE development preview; not canon",
+  "decision_reference": "DEC-WORLD-005 visual mood, provisional implementation",
+  "scope": "village presentation only",
+  "assets": [
+    {
+      "key": "tree_ash",
+      "file": "tree_ash.svg",
+      "display_size": [
+        26,
+        42
+      ],
+      "anchor": [
+        13,
+        30
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "tree_dark",
+      "file": "tree_dark.svg",
+      "display_size": [
+        26,
+        42
+      ],
+      "anchor": [
+        13,
+        30
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "lantern",
+      "file": "lantern.svg",
+      "display_size": [
+        12,
+        32
+      ],
+      "anchor": [
+        6,
+        18
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "house",
+      "file": "house.svg",
+      "display_size": [
+        68,
+        78
+      ],
+      "anchor": [
+        32,
+        53
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "forge",
+      "file": "forge.svg",
+      "display_size": [
+        68,
+        78
+      ],
+      "anchor": [
+        32,
+        53
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "library",
+      "file": "library.svg",
+      "display_size": [
+        68,
+        78
+      ],
+      "anchor": [
+        32,
+        53
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "chapel_ruin",
+      "file": "chapel_ruin.svg",
+      "display_size": [
+        64,
+        68
+      ],
+      "anchor": [
+        32,
+        45
+      ],
+      "status": "placeholder"
+    },
+    {
+      "key": "entry_marker",
+      "file": "entry_marker.svg",
+      "display_size": [
+        14,
+        12
+      ],
+      "anchor": [
+        7,
+        9
+      ],
+      "status": "placeholder"
+    }
+  ],
+  "gameplay_changes": false,
+  "engine_test": "NOT_RUN"
+}

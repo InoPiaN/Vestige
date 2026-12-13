@@ -1,0 +1,50 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M2
+
+PASS: Actual pixels change for customization: hair
+PASS: Actual pixels change for customization: hair_color
+PASS: Actual pixels change for customization: skin
+PASS: Actual pixels change for customization: cloth
+PASS: Actual pixels change for equipment: body
+PASS: Actual pixels change for equipment: head
+PASS: Actual pixels change for equipment: cloak
+PASS: Iron and leather armor have distinct actual pixels
+PASS: Iron armor back plate differs from leather
+PASS: Hidden hood restores exact hair pixels
+PASS: Distinct actual directional frame: down
+PASS: Distinct actual directional frame: up
+PASS: Distinct actual directional frame: left
+PASS: Distinct actual directional frame: right
+PASS: Actual action pixels: walk
+PASS: Actual action pixels: strike
+PASS: Actual action pixels: recover
+PASS: Actual action pixels: hurt
+PASS: Actual action pixels: dodge
+PASS: Each upgrade has distinct visible blade: +1
+PASS: Each upgrade has distinct visible blade: +2
+PASS: Each upgrade has distinct visible blade: +3
+PASS: High upgrade particles animate locally
+PASS: Unequipped sword does not leave enhancement glow
+PASS: Unknown legacy enhancement defaults to unenhanced rendering
+PASS: Armor enhancement distinct pixels: +1
+PASS: Armor enhancement distinct pixels: +2
+PASS: Armor enhancement distinct pixels: +3
+PASS: Armor +3 particles animate
+PASS: Armor enhancement follows direction: left
+PASS: Armor enhancement follows direction: right
+PASS: Armor enhancement follows direction: up
+PASS: Back cloak occludes armor highlights
+PASS: Removed armor leaves no glow
+PASS: Leather armor also displays upgrade
+PASS: Bow has distinct actual pixels from sword and bare hand
+PASS: Bow draw animation differs from idle
+PASS: Bow directional pixels: down
+PASS: Bow directional pixels: up
+PASS: Bow directional pixels: left
+PASS: Bow directional pixels: right
+PASS: Guard stance draws readable protection arc
+PASS: Walk sprite frames differ
+PASS: Melee atlas frames differ
+PASS: Witnessed death progresses through raster poses
+PASS: Witnessed death expires
+PASS: Dead character renders no sprite or glow

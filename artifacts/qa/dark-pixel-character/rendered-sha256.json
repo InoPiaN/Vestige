@@ -1,0 +1,138 @@
+[
+  {
+    "file": "rendered/collision.png",
+    "sha256": "b8f4e39029ebc384e7dbd2f4e6f8d2aeab710cebe6c5ee4681201c31a8e485f4"
+  },
+  {
+    "file": "rendered/combat-initial-iron_sword.png",
+    "sha256": "1c08dd59df4a139fa163fd7c8e1d69e219a949301e4870477c04161d15a3f45a"
+  },
+  {
+    "file": "rendered/combat-initial-shortbow.png",
+    "sha256": "2bb9b01aa60281eb36ddb44b88dd55dd13da515dfb143638a5e58aa3c944b0e8"
+  },
+  {
+    "file": "rendered/creation-preview.png",
+    "sha256": "191e72ab0bf607c2af6714ff0061d01ae2decfb988618b97630356d5a5819c7b"
+  },
+  {
+    "file": "rendered/death.gif",
+    "sha256": "debe19e8656264f74d67b27743f73757968ec456db719bfb51c00cf96312c612"
+  },
+  {
+    "file": "rendered/dialogue-bran.png",
+    "sha256": "e66b4bd7ccd6420460dd896c9cc91c808563ec4a74e15aae35035d81092641b8"
+  },
+  {
+    "file": "rendered/dialogue-kael.png",
+    "sha256": "29a11d247cff74253fe8cce3c28725a22b03ae41d1ce562a10cdb9cdc97175b3"
+  },
+  {
+    "file": "rendered/dialogue-sera.png",
+    "sha256": "e21d89f44cf52c7323206d70cb558356004ed31ff2c71e6a8a4c6effe89a2173"
+  },
+  {
+    "file": "rendered/directions-and-feet.png",
+    "sha256": "8b2e056a4bb4d3c74ebe483540bd22f62a9b71050bea736d4b5ea8e5749ba5f2"
+  },
+  {
+    "file": "rendered/dodge.gif",
+    "sha256": "acba85dd1a956c464565bce7f9ba20dfc10eb7c53bde2c4b255f61082e28dd73"
+  },
+  {
+    "file": "rendered/equipment-down.png",
+    "sha256": "06acc8c2544769ec7e46aa611f7a6370955379e8f8fc698e54980bf3fd837964"
+  },
+  {
+    "file": "rendered/equipment-left.png",
+    "sha256": "a73e89c2e052b22145a97d90bfce32e2687fabb7f9f2599f43ad2a5a260987b7"
+  },
+  {
+    "file": "rendered/equipment-right.png",
+    "sha256": "4f6e06331ffb9e6cb36eac371eb3842e8012d371c411c35bdc686018a057c651"
+  },
+  {
+    "file": "rendered/equipment-up.png",
+    "sha256": "897a55fe846173affb2da02d284fc0518eca57f880b367efbe46b91944722224"
+  },
+  {
+    "file": "rendered/frames-death.png",
+    "sha256": "2acb43298317027a5b0405c0c459427b2484a8c1089c64bfb0a973a3747d9c1b"
+  },
+  {
+    "file": "rendered/frames-dodge.png",
+    "sha256": "5f1672ef74dd791267c82c063648eecf87bd00b02a6a61db98489b340b4d7fac"
+  },
+  {
+    "file": "rendered/frames-guard.png",
+    "sha256": "44b0596948d0aa71db7ab54b4b23dde2b7c971cb99dd02558df67c48393f2303"
+  },
+  {
+    "file": "rendered/frames-hit.png",
+    "sha256": "fe3bd03185f3a1ecc853105a74d7a063a8617a3a17f847d1b0c508187ea0de82"
+  },
+  {
+    "file": "rendered/frames-idle.png",
+    "sha256": "86d1bed02f724328d6403440642ee787caaac3b94e24b81ce6cee7f06c0bea00"
+  },
+  {
+    "file": "rendered/frames-melee.png",
+    "sha256": "73ccc057f1ab8801a4b57e5858a3be3616c6f721b164b9123845a6bcfc4e589b"
+  },
+  {
+    "file": "rendered/frames-ranged.png",
+    "sha256": "a742114e4f0d627e4aec888c93ff350888e90f234ac5165e5d2846246b75c1e5"
+  },
+  {
+    "file": "rendered/frames-run.png",
+    "sha256": "ed503fb1969f66a815d0e2c7bf7814da9eccf0f69c762da5692ab8bb85964f91"
+  },
+  {
+    "file": "rendered/frames-walk.png",
+    "sha256": "9fd7bd6e774bf602cea42c68b2428716266a1649fc54c7419f8f09522b036d02"
+  },
+  {
+    "file": "rendered/melee.gif",
+    "sha256": "662d4d04fd401a46c95d002fe20f7e8cd68288c364b97bb4f6120a81b7437f48"
+  },
+  {
+    "file": "rendered/npc-walk-bran.png",
+    "sha256": "849a784a4a2ff1248614d7adfcfd07b27945595ddffe6358ce7b7310ca4c4349"
+  },
+  {
+    "file": "rendered/npc-walk-kael.png",
+    "sha256": "84608db2b1b8e0c3608ff402b63cd732a5dd89c37023ef73a866a6c1d1696123"
+  },
+  {
+    "file": "rendered/npc-walk-sera.png",
+    "sha256": "b17101b8ec308f6449835b1a6b5a2dbf0876f621ae0400303d8f98d4934a2159"
+  },
+  {
+    "file": "rendered/ranged.gif",
+    "sha256": "694ce3df543e946d2f32485c4b5f1c47320844c1d3993a5388a4abd12e3fa47f"
+  },
+  {
+    "file": "rendered/village.png",
+    "sha256": "6339baf3897a3522202289f1ecdfa0422bd57e9a583ca357dac995e9bbca00ae"
+  },
+  {
+    "file": "rendered/walk.gif",
+    "sha256": "90881828a38ca4abc2fbe4300bcaafa821bbed83ccba37f83378f2631b14b12e"
+  },
+  {
+    "file": "rendered/world-dodge.gif",
+    "sha256": "3599bcf418357d9ff024b9671f7da93f5a8076e0fb8273428569b7afc9760994"
+  },
+  {
+    "file": "rendered/world-iron_sword.gif",
+    "sha256": "591400c1fb68426ed09398dbc604aa0e68ab594e62f3ebd96681f6a602d846c3"
+  },
+  {
+    "file": "rendered/world-shortbow.gif",
+    "sha256": "584abd49e0c08ae264646591094944351143e9bc832af055558f6e56cdfc7793"
+  },
+  {
+    "file": "rendered/world-walk.gif",
+    "sha256": "4b71a42c7ac55a599e8988e31f32b293122caee3ca5702a687c8471d19d05ad0"
+  }
+]

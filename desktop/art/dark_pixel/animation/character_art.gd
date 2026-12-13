@@ -93,6 +93,8 @@ static func draw_person(canvas: CanvasItem, p: Dictionary, visual: Dictionary, c
 			spark(canvas,Vector2(x+side*7,y-6),clock,1.0,Color("b4e4eb"))
 
 static func spark(canvas: CanvasItem, center: Vector2, clock: float, rate: float, color: Color) -> void:
-	var frame: int = posmod(floori(clock*8.0*rate),8)
+	# Complete the 3-column / 4-row path before repeating (LCM = 12).
+	# An 8-frame reset jumps early and aliases the one-second idle comparison.
+	var frame: int = posmod(floori(clock*8.0*rate),12)
 	var at := (center+Vector2(float(frame%3)-1.0,-float(frame%4))).round()
 	canvas.draw_rect(Rect2(at,Vector2(1,1)),color)

@@ -1,0 +1,132 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M2
+
+RENDERER: Apple M2 / macOS
+PASS: main scene synthetic single world
+PASS: capture village
+PASS: capture collision
+PASS: real dialogue bran
+PASS: capture dialogue-bran
+PASS: real dialogue sera
+PASS: capture dialogue-sera
+PASS: real dialogue kael
+PASS: capture dialogue-kael
+ERROR: Condition "!viewport->canvas_map.has(p_canvas)" is true.
+   at: viewport_set_canvas_transform (servers/rendering/renderer_viewport.cpp:1285)
+   GDScript backtrace (most recent call first):
+       [0] run (res://tests/capture_dark_pixel.gd:76)
+PASS: capture frames-idle
+PASS: capture frames-walk
+PASS: capture frames-run
+PASS: capture frames-melee
+PASS: capture frames-ranged
+PASS: capture frames-guard
+PASS: capture frames-dodge
+PASS: capture frames-hit
+PASS: capture frames-death
+PASS: capture equipment-down
+PASS: capture equipment-left
+PASS: capture equipment-up
+PASS: capture equipment-right
+PASS: capture directions-and-feet
+PASS: capture motion/walk-00
+PASS: capture motion/walk-01
+PASS: capture motion/walk-02
+PASS: capture motion/walk-03
+PASS: capture motion/walk-04
+PASS: capture motion/walk-05
+PASS: capture motion/walk-06
+PASS: capture motion/walk-07
+PASS: capture motion/walk-08
+PASS: capture motion/walk-09
+PASS: capture motion/walk-10
+PASS: capture motion/walk-11
+PASS: capture motion/walk-12
+PASS: capture motion/walk-13
+PASS: capture motion/walk-14
+PASS: capture motion/walk-15
+PASS: capture motion/walk-16
+PASS: capture motion/walk-17
+PASS: capture motion/walk-18
+PASS: capture motion/walk-19
+PASS: capture motion/melee-00
+PASS: capture motion/melee-01
+PASS: capture motion/melee-02
+PASS: capture motion/melee-03
+PASS: capture motion/melee-04
+PASS: capture motion/melee-05
+PASS: capture motion/melee-06
+PASS: capture motion/melee-07
+PASS: capture motion/melee-08
+PASS: capture motion/melee-09
+PASS: capture motion/melee-10
+PASS: capture motion/melee-11
+PASS: capture motion/melee-12
+PASS: capture motion/melee-13
+PASS: capture motion/melee-14
+PASS: capture motion/melee-15
+PASS: capture motion/melee-16
+PASS: capture motion/melee-17
+PASS: capture motion/melee-18
+PASS: capture motion/melee-19
+PASS: capture motion/ranged-00
+PASS: capture motion/ranged-01
+PASS: capture motion/ranged-02
+PASS: capture motion/ranged-03
+PASS: capture motion/ranged-04
+PASS: capture motion/ranged-05
+PASS: capture motion/ranged-06
+PASS: capture motion/ranged-07
+PASS: capture motion/ranged-08
+PASS: capture motion/ranged-09
+PASS: capture motion/ranged-10
+PASS: capture motion/ranged-11
+PASS: capture motion/ranged-12
+PASS: capture motion/ranged-13
+PASS: capture motion/ranged-14
+PASS: capture motion/ranged-15
+PASS: capture motion/ranged-16
+PASS: capture motion/ranged-17
+PASS: capture motion/ranged-18
+PASS: capture motion/ranged-19
+PASS: capture motion/dodge-00
+PASS: capture motion/dodge-01
+PASS: capture motion/dodge-02
+PASS: capture motion/dodge-03
+PASS: capture motion/dodge-04
+PASS: capture motion/dodge-05
+PASS: capture motion/dodge-06
+PASS: capture motion/dodge-07
+PASS: capture motion/dodge-08
+PASS: capture motion/dodge-09
+PASS: capture motion/dodge-10
+PASS: capture motion/dodge-11
+PASS: capture motion/dodge-12
+PASS: capture motion/dodge-13
+PASS: capture motion/dodge-14
+PASS: capture motion/dodge-15
+PASS: capture motion/dodge-16
+PASS: capture motion/dodge-17
+PASS: capture motion/dodge-18
+PASS: capture motion/dodge-19
+PASS: capture motion/death-00
+PASS: capture motion/death-01
+PASS: capture motion/death-02
+PASS: capture motion/death-03
+PASS: capture motion/death-04
+PASS: capture motion/death-05
+PASS: capture motion/death-06
+PASS: capture motion/death-07
+PASS: capture motion/death-08
+PASS: capture motion/death-09
+PASS: capture motion/death-10
+PASS: capture motion/death-11
+PASS: capture motion/death-12
+PASS: capture motion/death-13
+PASS: capture motion/death-14
+PASS: capture motion/death-15
+PASS: capture motion/death-16
+PASS: capture motion/death-17
+PASS: capture motion/death-18
+PASS: capture motion/death-19
+CAPTURE_FAILURES: 0

@@ -1,7 +1,7 @@
 extends SceneTree
 # Run after Godot editor import.
 const Art = preload("res://art/placeholders/chapter1_character_art.gd")
-const Environment = preload("res://art/placeholders/ash_village_art.gd")
+const VillageEnvironment = preload("res://art/placeholders/ash_village_art.gd")
 const PlayerArt = preload("res://art/dark_pixel/player_layer_art.gd")
 func _initialize() -> void:
 	var failures: Array[String] = []
@@ -20,15 +20,15 @@ func _initialize() -> void:
 	for key in ["iren","","unknown"]:
 		if Art.sprite_for(key)!=null or Art.portrait_for(key)!=null:
 			failures.append(key+" must not bind to public runtime")
-	var env := Environment.new()
+	var env := VillageEnvironment.new()
 	env.load_assets()
-	for key in Environment.ASSETS:
+	for key in VillageEnvironment.ASSETS:
 		var tex: Texture2D = env.textures.get(key)
 		if tex == null:
 			failures.append(key+" missing environment texture")
 		elif key!="entry_marker":
 			var atlas_texture := tex as AtlasTexture
-			if atlas_texture==null or atlas_texture.region.end.x>Environment.ATLAS.get_width() or atlas_texture.region.end.y>Environment.ATLAS.get_height():
+			if atlas_texture==null or atlas_texture.region.end.x>VillageEnvironment.ATLAS.get_width() or atlas_texture.region.end.y>VillageEnvironment.ATLAS.get_height():
 				failures.append(key+" invalid atlas region")
 	if Art.DIRECTIONS.get_size()!=Vector2(128,208) or PlayerArt.CLOTH.get_size()!=Vector2(128,52) or PlayerArt.WALK.get_size()!=Vector2(128,208):
 		failures.append("directional atlas dimensions")

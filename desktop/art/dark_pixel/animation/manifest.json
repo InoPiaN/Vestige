@@ -137,6 +137,6 @@
   "verification": {
     "pngDecodedAndAudited": true,
     "blobHashesVerified": true,
-    "engine": "NOT_RUN"
+    "engine": "Godot 4.5.1 / macOS Apple M2: imported, parsed, runtime and real-renderer QA executed. See docs/handoffs/chapter1-character-art-validation.md for measured results and remaining visual-quality issues."
   }
 }

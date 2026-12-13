@@ -1,0 +1,45 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: story-free v23 gameplay world remains valid
+PASS: old-style v23 fixture saves without story
+PASS: existing story-free v23 fixture still loads
+PASS: load does not invent Chapter I evidence
+PASS: load checkpoint did not delete save
+PASS: v22 fixture saves without Chapter I story
+PASS: v22 gameplay fixture continues loading as v23
+PASS: v22 migration does not invent Chapter I events
+PASS: record E01 in isolated life
+PASS: valid E01 story accepted by G store
+PASS: valid Chapter I story checkpoint
+PASS: create known good .bak fixture
+PASS: invalid evidence order rejected
+PASS: G store rejects malformed story before save
+PASS: malformed story cannot overwrite checkpoint
+PASS: malformed save attempt leaves primary bytes unchanged
+PASS: open isolated corrupt primary fixture
+PASS: falls back to valid backup story
+PASS: backup preserves logical provenance
+PASS: other player life remains untouched
+PASS: fabricated E01 logical link rejected
+PASS: unsupported operator inference rejected
+PASS: unknown Chapter I schema rejected
+PASS: broken story type rejected
+PASS: write isolated malformed primary
+PASS: write isolated malformed backup
+PASS: invalid primary and backup never create fresh world
+PASS: both damaged files are preserved for recovery
+PASS: future v24 still refused
+PASS: standalone validator rejects forged evidence
+PASS: valid recovered story can be saved
+PASS: record persists on repeated load
+PASS: evidence source unchanged
+PASS: recovery creates no fictional deductions
+CHAPTER1_SAVE_COMPATIBILITY: PASS failures=0
+
+[stderr]
+ERROR: 월드 저장 실패: /var/folders/9l/vqxm2t6d3zz9z8nm7jzkqj600000gn/T/vestige-fixture-36892-284297/vestige-story-save-36892.json
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] checkpoint (res://world.gd:514)
+       [1] save_world (res://world.gd:500)
+       [2] _initialize (res://tests/test_chapter1_save_compatibility.gd:60)

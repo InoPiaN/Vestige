@@ -164,9 +164,11 @@ def art(state,f,n,direction):
     line('sword',[(root[0]-nx*4,root[1]-ny*4),(root[0]+nx*4,root[1]+ny*4)],'#9e8051',2)
     dot('sword',hx-dx*3,hy-dy*3,'#c7ad78')
     # Bow body and tension string; no change to authoritative projectile rule.
-    bx,by=hx,hy-3
     pull=[1,3,5,7,6,2,1,1][f] if state=='ranged' else 1
     rot=0 if side else (-math.pi/2 if back else math.pi/2)
+    # Local grip is (5, 0). Pin that point to the same animated hand as
+    # the sword, including up/down rotation, before the shared body transform.
+    bx,by=hx-5*math.cos(rot),hy-5*math.sin(rot)
     def bow_pt(x,y): return (bx+x*math.cos(rot)-y*math.sin(rot),by+x*math.sin(rot)+y*math.cos(rot))
     pts=[bow_pt(x,y) for x,y in [(-3,-12),(3,-9),(6,-4),(6,4),(3,9),(-3,12)]]
     line('bow',pts,outline,3);line('bow',pts,'#806746',2);line('bow',pts,'#c1a06b',1)

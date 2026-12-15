@@ -1,0 +1,14 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: QA world started
+PASS: E route collects Chapter I diary
+PASS: logical E01 linked
+PASS: repeat E does not duplicate evidence
+PASS: N journal UI opens
+PASS: N shows Chapter I evidence
+PASS: other region cannot collect Chapter I clues
+PASS: offline direct call denied
+PASS: QA world saves via G v23 store
+PASS: G world version remains unchanged
+PASS: Chapter I record survives G store
+CHAPTER1_INPUT_INTEGRATION: PASS failures=0

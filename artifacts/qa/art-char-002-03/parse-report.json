@@ -1,0 +1,1117 @@
+[
+  {
+    "file": "desktop/animation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/armor_crafting.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/armor_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/armor_stats.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/armor_upgrade.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/melee_remaster/melee_sockets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/visual_state.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/walk_refinement/walk_sockets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/walk_remaster/walk_sockets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/animation/weapon_sockets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/dark_pixel/player_layer_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/placeholders/ash_village_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/art/placeholders/chapter1_character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/character_detail.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/content_binding.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/content_registry.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/dialogue_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/inference_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/inspection_targets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/interaction_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/content/record_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/core/game_module.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/core/module_runtime.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/core/module_store.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/core/save_checkpoint.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/craft_mastery.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/craft_plan.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/craft_plan_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/craft_quality.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/craft_supply.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/crafting_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/death_belongings.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/evidence_items.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/expedition.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/expedition_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/features/records/record_archive.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/features/records/record_rules.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/foraging.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/foraging_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/forge_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/forge_repair.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/gear_record.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/home_crafting.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/house_interior.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/house_storage.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/inventory_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/investigation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/investigation_demo.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/items.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/main.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/market_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/npc_life.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/persistence/world_module_bundle.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/pixel_world.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/portrait.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/profession_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/professions.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/request_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/sky_clock.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/storage_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_bridge.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_content_assembly.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_dialogue.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_dialogue_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_diary_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_evidence_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_inference_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_interaction_adapter.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_investigation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_rules.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/chapter1_save_contract.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/evidence_board_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/evidence_board_rules.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/main_story_catalog.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/main_story_contract.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/main_story_director.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/record_episode.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/record_episode_data.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_admission.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_archive.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_completion_contract.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_game_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_game_integration.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/story/story_progress_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/sword_upgrade.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_content_presentation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_dark_pixel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_idle_remaster.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_melee_remaster.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_p1h_visual.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_record_episode.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_story_game.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_walk_refinement.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/capture_walk_remaster.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/life_authority_game.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/observation_module.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/qa002_character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/qa_02b_character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/qa_walk_002_character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/record_fixture.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/record_network_game.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/story_game_fixture.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/story_network_game.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/story_progress_fixture.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/synthetic_interaction_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/fixtures/test_paths.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/manual_chapter1_qa.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/manual_story_qa.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_armor.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_armor_upgrade.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_chapter1.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_client.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_content_life.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_crafting.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_evidence.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_expedition.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_foraging.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_interior.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_investigation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_legacy.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_market.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_mastery.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_module_restart.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_npc_life.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_plan.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_professions.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_quality.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_queue.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_record_episode.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_remains.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_requests.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_save_status.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_storage.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_story_game.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_story_progress.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_supply.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_trade_repair.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_travel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/network_upgrade.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/p1h_visual_collision_overlay.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_animation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_armor.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_armor_upgrades.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapel_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_board_integration.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_dialogue_integration.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_input_integration.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_interaction_adapter.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_keyboard_modals.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_navigation_regression.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_placeholder_character_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_port_contract.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_reconstruct_replay.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_reconstruct_rules.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_save_compatibility.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_chapter1_save_failure.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_character_motion_refinement.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_content_adapter.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_content_feedback.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_content_presentation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_content_registry.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_core_runtime.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_craft_plan.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_craft_queue.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_craft_supply.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_crafting.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_customization.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_dark_pixel_animation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_dialogue_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_evidence.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_expedition.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_first_journey.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_foraging.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_gear_records.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_idle_remaster_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_inference_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_inspection_life_authority.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_inspection_targets.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_interior.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_inventory.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_investigation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_market.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_mastery.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_melee_remaster_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_module_store.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_npc_life.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_professions.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_quality.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_record_episode.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_record_episode_ui.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_record_preservation.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_record_world_store.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_remaining_content.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_remains.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_requests.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_save_recovery.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_save_status.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_storage.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_admission.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_catalog.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_completion.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_game_actions.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_game_ui.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_privacy.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_progress.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_story_world_store.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_trade_repair.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_travel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_upgrades.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_walk_remaster_art.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_witness.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_world.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/test_world_module_bundle.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/visual_character.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/tests/visual_expedition.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/travel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/travel_panel.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/village_market.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/village_requests.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/witness.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/world.gd",
+    "status": "PASS",
+    "code": 0
+  },
+  {
+    "file": "desktop/world_store.gd",
+    "status": "PASS",
+    "code": 0
+  }
+]

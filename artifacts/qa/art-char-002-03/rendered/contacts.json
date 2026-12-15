@@ -1,0 +1,2270 @@
+[
+	{
+		"attack": 0.5,
+		"direction": "down",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-00.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "down",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-01.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.375,
+		"direction": "down",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-02.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "down",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-03.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.25,
+		"direction": "down",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-04.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "down",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-05.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.125,
+		"direction": "down",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-06.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "down",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-07.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0,
+		"direction": "down",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-down-08.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.5,
+		"direction": "left",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-00.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "left",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-01.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.375,
+		"direction": "left",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-02.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "left",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-03.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.25,
+		"direction": "left",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-04.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "left",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-05.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.125,
+		"direction": "left",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-06.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "left",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-07.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0,
+		"direction": "left",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-left-08.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.5,
+		"direction": "up",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-00.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "up",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-01.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.375,
+		"direction": "up",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-02.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "up",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-03.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.25,
+		"direction": "up",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-04.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "up",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-05.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.125,
+		"direction": "up",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-06.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "up",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-07.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0,
+		"direction": "up",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-up-08.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.5,
+		"direction": "right",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-00.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "right",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-01.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.375,
+		"direction": "right",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-02.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "right",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-03.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.25,
+		"direction": "right",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-04.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "right",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-05.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.125,
+		"direction": "right",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-06.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "right",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-07.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.0,
+		"direction": "right",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 28,
+		"hp_before": 50,
+		"image": "motion/iron_sword-right-08.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "iron_sword"
+	},
+	{
+		"attack": 0.5,
+		"direction": "down",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-00.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "down",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-01.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.375,
+		"direction": "down",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-02.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "down",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-03.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.25,
+		"direction": "down",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-04.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "down",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-05.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.125,
+		"direction": "down",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-06.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "down",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-07.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0,
+		"direction": "down",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-down-08.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.5,
+		"direction": "left",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-00.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "left",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-01.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.375,
+		"direction": "left",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-02.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "left",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-03.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.25,
+		"direction": "left",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-04.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "left",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-05.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.125,
+		"direction": "left",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-06.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "left",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-07.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0,
+		"direction": "left",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-left-08.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.5,
+		"direction": "up",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-00.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "up",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-01.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.375,
+		"direction": "up",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-02.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "up",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-03.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.25,
+		"direction": "up",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-04.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "up",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-05.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.125,
+		"direction": "up",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-06.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "up",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-07.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0,
+		"direction": "up",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-up-08.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.5,
+		"direction": "right",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 2,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-00.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.4375,
+		"direction": "right",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 3,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-01.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.375,
+		"direction": "right",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 4,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-02.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.3125,
+		"direction": "right",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-03.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.25,
+		"direction": "right",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-04.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.1875,
+		"direction": "right",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-05.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.125,
+		"direction": "right",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-06.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0625,
+		"direction": "right",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-07.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "melee",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.0,
+		"direction": "right",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 1,
+		"hp": 41,
+		"hp_before": 50,
+		"image": "motion/none-right-08.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "idle",
+		"weapon": "none"
+	},
+	{
+		"attack": 0.7,
+		"direction": "down",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-00.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 0,
+		"shot_time": 0.2,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.6375,
+		"direction": "down",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-01.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 1,
+		"shot_time": 0.1375,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.575,
+		"direction": "down",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-02.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 2,
+		"shot_time": 0.075,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.5125,
+		"direction": "down",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-03.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 3,
+		"shot_time": 0.0125,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.45,
+		"direction": "down",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-04.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.3875,
+		"direction": "down",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-05.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.325,
+		"direction": "down",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-06.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2625,
+		"direction": "down",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-07.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2,
+		"direction": "down",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-down-08.png",
+		"origin": [
+			25.0,
+			9.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.7,
+		"direction": "left",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-00.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.2,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.6375,
+		"direction": "left",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-01.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.1375,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.575,
+		"direction": "left",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-02.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.075,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.5125,
+		"direction": "left",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-03.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0125,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.45,
+		"direction": "left",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-04.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.3875,
+		"direction": "left",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-05.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.325,
+		"direction": "left",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-06.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2625,
+		"direction": "left",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-07.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2,
+		"direction": "left",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-left-08.png",
+		"origin": [
+			26.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.7,
+		"direction": "up",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-00.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 0,
+		"shot_time": 0.2,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.6375,
+		"direction": "up",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-01.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 1,
+		"shot_time": 0.1375,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.575,
+		"direction": "up",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-02.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 2,
+		"shot_time": 0.075,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.5125,
+		"direction": "up",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-03.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 3,
+		"shot_time": 0.0125,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.45,
+		"direction": "up",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-04.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.3875,
+		"direction": "up",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-05.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.325,
+		"direction": "up",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-06.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2625,
+		"direction": "up",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-07.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2,
+		"direction": "up",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-up-08.png",
+		"origin": [
+			25.0,
+			11.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.7,
+		"direction": "right",
+		"elapsed_ms": 0.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-00.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 0,
+		"shot_time": 0.2,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.6375,
+		"direction": "right",
+		"elapsed_ms": 62.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 5,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-01.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 1,
+		"shot_time": 0.1375,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.575,
+		"direction": "right",
+		"elapsed_ms": 125.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 6,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-02.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 2,
+		"shot_time": 0.075,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.5125,
+		"direction": "right",
+		"elapsed_ms": 187.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-03.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 3,
+		"shot_time": 0.0125,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.45,
+		"direction": "right",
+		"elapsed_ms": 250.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-04.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 4,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.3875,
+		"direction": "right",
+		"elapsed_ms": 312.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-05.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 5,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.325,
+		"direction": "right",
+		"elapsed_ms": 375.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-06.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 6,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2625,
+		"direction": "right",
+		"elapsed_ms": 437.5,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-07.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 7,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	},
+	{
+		"attack": 0.2,
+		"direction": "right",
+		"elapsed_ms": 500.0,
+		"enemy": [
+			25.0,
+			10.0
+		],
+		"frame": 7,
+		"hp": 34,
+		"hp_before": 50,
+		"image": "motion/shortbow-right-08.png",
+		"origin": [
+			24.0,
+			10.0
+		],
+		"sample": 8,
+		"shot_time": 0.0,
+		"state": "ranged",
+		"weapon": "shortbow"
+	}
+]

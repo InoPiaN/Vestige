@@ -1,0 +1,19 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: gameplay spawn does not have Chapter I fields by default
+PASS: bridge creates empty Chapter I state
+PASS: gameplay save version stays 23
+PASS: remote E01 inspection rejected
+PASS: wrong region cannot collect E01
+PASS: village E01 discovery recorded
+PASS: legacy physical clue maps to E01
+PASS: other life does not gain evidence
+PASS: repeat inspection is idempotent
+PASS: missing evidence cannot prove an inference
+PASS: chapter ending remains locked
+PASS: identity is not invented
+PASS: v23 safe-save accepts isolated Chapter I fields
+PASS: load retains gameplay save format
+PASS: evidence survives save/reload
+PASS: logical E01 survives save/reload
+CHAPTER1_PORT: PASS failures=0

@@ -1,0 +1,690 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M2
+
+RENDERER: Apple M2 / macOS
+PASS: main scene synthetic single world
+PASS: capture village
+PASS: capture collision
+PASS: uninterrupted village step 0
+PASS: capture motion/world-walk-00
+PASS: uninterrupted village step 1
+PASS: capture motion/world-walk-01
+PASS: uninterrupted village step 2
+PASS: capture motion/world-walk-02
+PASS: uninterrupted village step 3
+PASS: capture motion/world-walk-03
+PASS: uninterrupted village step 4
+PASS: capture motion/world-walk-04
+PASS: uninterrupted village step 5
+PASS: capture motion/world-walk-05
+PASS: uninterrupted village step 6
+PASS: capture motion/world-walk-06
+PASS: uninterrupted village step 7
+PASS: capture motion/world-walk-07
+PASS: uninterrupted village step 8
+PASS: capture motion/world-walk-08
+PASS: uninterrupted village step 9
+PASS: capture motion/world-walk-09
+PASS: uninterrupted village step 10
+PASS: capture motion/world-walk-10
+PASS: uninterrupted village step 11
+PASS: capture motion/world-walk-11
+PASS: uninterrupted village step 12
+PASS: capture motion/world-walk-12
+PASS: uninterrupted village step 13
+PASS: capture motion/world-walk-13
+PASS: uninterrupted village step 14
+PASS: capture motion/world-walk-14
+PASS: uninterrupted village step 15
+PASS: capture motion/world-walk-15
+PASS: uninterrupted village step 16
+PASS: capture motion/world-walk-16
+PASS: uninterrupted village step 17
+PASS: capture motion/world-walk-17
+PASS: uninterrupted village step 18
+PASS: capture motion/world-walk-18
+PASS: uninterrupted village step 19
+PASS: capture motion/world-walk-19
+PASS: real input keeps 3.2 speed through visual run
+PASS: same speed retains grounded walk
+PASS: real input release returns to idle
+PASS: capture motion/world-dodge-00
+PASS: capture motion/world-dodge-01
+PASS: capture motion/world-dodge-02
+PASS: capture motion/world-dodge-03
+PASS: capture motion/world-dodge-04
+PASS: capture motion/world-dodge-05
+PASS: capture motion/world-dodge-06
+PASS: capture motion/world-dodge-07
+PASS: dodge rule moves 5.8 units per second
+PASS: combat fixture retains real equipped weapon iron_sword
+CONTACT_SAMPLE: iron_sword hp=78 visual={ "state": "melee", "direction": "right", "frame": 2, "visible": true } attack=0.5 shot=0.0 hurt=0.0
+PASS: immediate hit matches visual contact iron_sword
+PASS: capture combat-initial-iron_sword
+PASS: capture motion/world-iron_sword-00
+PASS: capture motion/world-iron_sword-01
+PASS: capture motion/world-iron_sword-02
+PASS: capture motion/world-iron_sword-03
+PASS: capture motion/world-iron_sword-04
+PASS: capture motion/world-iron_sword-05
+PASS: capture motion/world-iron_sword-06
+PASS: capture motion/world-iron_sword-07
+PASS: capture motion/world-iron_sword-08
+PASS: capture motion/world-iron_sword-09
+PASS: capture motion/world-iron_sword-10
+PASS: capture motion/world-iron_sword-11
+PASS: capture motion/world-iron_sword-12
+PASS: capture motion/world-iron_sword-13
+PASS: capture motion/world-iron_sword-14
+PASS: combat fixture retains real equipped weapon shortbow
+CONTACT_SAMPLE: shortbow hp=84 visual={ "state": "ranged", "direction": "right", "frame": 5, "visible": true } attack=0.7 shot=0.2 hurt=0.0
+PASS: immediate hit matches visual contact shortbow
+PASS: capture combat-initial-shortbow
+PASS: capture motion/world-shortbow-00
+PASS: capture motion/world-shortbow-01
+PASS: capture motion/world-shortbow-02
+PASS: capture motion/world-shortbow-03
+PASS: capture motion/world-shortbow-04
+PASS: capture motion/world-shortbow-05
+PASS: capture motion/world-shortbow-06
+PASS: capture motion/world-shortbow-07
+PASS: capture motion/world-shortbow-08
+PASS: capture motion/world-shortbow-09
+PASS: capture motion/world-shortbow-10
+PASS: capture motion/world-shortbow-11
+PASS: capture motion/world-shortbow-12
+PASS: capture motion/world-shortbow-13
+PASS: capture motion/world-shortbow-14
+PASS: capture creation-preview
+PASS: creation preview receives cleaned selected appearance
+PASS: real dialogue bran
+PASS: capture dialogue-bran
+PASS: real dialogue sera
+PASS: capture dialogue-sera
+PASS: real dialogue kael
+PASS: capture dialogue-kael
+PASS: capture frames-idle
+PASS: capture frames-walk
+PASS: capture frames-run
+PASS: capture frames-melee
+PASS: capture frames-ranged
+PASS: capture frames-guard
+PASS: capture frames-dodge
+PASS: capture frames-hit
+PASS: capture frames-death
+PASS: capture equipment-down
+PASS: capture equipment-left
+PASS: capture equipment-up
+PASS: capture equipment-right
+PASS: capture directions-and-feet
+PASS: capture npc-walk-bran
+PASS: capture npc-walk-sera
+PASS: capture npc-walk-kael
+PASS: capture motion/walk-00
+PASS: capture motion/walk-01
+PASS: capture motion/walk-02
+PASS: capture motion/walk-03
+PASS: capture motion/walk-04
+PASS: capture motion/walk-05
+PASS: capture motion/walk-06
+PASS: capture motion/walk-07
+PASS: capture motion/walk-08
+PASS: capture motion/walk-09
+PASS: capture motion/walk-10
+PASS: capture motion/walk-11
+PASS: capture motion/walk-12
+PASS: capture motion/walk-13
+PASS: capture motion/walk-14
+PASS: capture motion/walk-15
+PASS: capture motion/walk-16
+PASS: capture motion/walk-17
+PASS: capture motion/walk-18
+PASS: capture motion/walk-19
+PASS: capture motion/melee-00
+PASS: capture motion/melee-01
+PASS: capture motion/melee-02
+PASS: capture motion/melee-03
+PASS: capture motion/melee-04
+PASS: capture motion/melee-05
+PASS: capture motion/melee-06
+PASS: capture motion/melee-07
+PASS: capture motion/melee-08
+PASS: capture motion/melee-09
+PASS: capture motion/melee-10
+PASS: capture motion/melee-11
+PASS: capture motion/melee-12
+PASS: capture motion/melee-13
+PASS: capture motion/melee-14
+PASS: capture motion/melee-15
+PASS: capture motion/melee-16
+PASS: capture motion/melee-17
+PASS: capture motion/melee-18
+PASS: capture motion/melee-19
+PASS: capture motion/ranged-00
+PASS: capture motion/ranged-01
+PASS: capture motion/ranged-02
+PASS: capture motion/ranged-03
+PASS: capture motion/ranged-04
+PASS: capture motion/ranged-05
+PASS: capture motion/ranged-06
+PASS: capture motion/ranged-07
+PASS: capture motion/ranged-08
+PASS: capture motion/ranged-09
+PASS: capture motion/ranged-10
+PASS: capture motion/ranged-11
+PASS: capture motion/ranged-12
+PASS: capture motion/ranged-13
+PASS: capture motion/ranged-14
+PASS: capture motion/ranged-15
+PASS: capture motion/ranged-16
+PASS: capture motion/ranged-17
+PASS: capture motion/ranged-18
+PASS: capture motion/ranged-19
+PASS: capture motion/dodge-00
+PASS: capture motion/dodge-01
+PASS: capture motion/dodge-02
+PASS: capture motion/dodge-03
+PASS: capture motion/dodge-04
+PASS: capture motion/dodge-05
+PASS: capture motion/dodge-06
+PASS: capture motion/dodge-07
+PASS: capture motion/dodge-08
+PASS: capture motion/dodge-09
+PASS: capture motion/dodge-10
+PASS: capture motion/dodge-11
+PASS: capture motion/dodge-12
+PASS: capture motion/dodge-13
+PASS: capture motion/dodge-14
+PASS: capture motion/dodge-15
+PASS: capture motion/dodge-16
+PASS: capture motion/dodge-17
+PASS: capture motion/dodge-18
+PASS: capture motion/dodge-19
+PASS: capture motion/death-00
+PASS: capture motion/death-01
+PASS: capture motion/death-02
+PASS: capture motion/death-03
+PASS: capture motion/death-04
+PASS: capture motion/death-05
+PASS: capture motion/death-06
+PASS: capture motion/death-07
+PASS: capture motion/death-08
+PASS: capture motion/death-09
+PASS: capture motion/death-10
+PASS: capture motion/death-11
+PASS: capture motion/death-12
+PASS: capture motion/death-13
+PASS: capture motion/death-14
+PASS: capture motion/death-15
+PASS: capture motion/death-16
+PASS: capture motion/death-17
+PASS: capture motion/death-18
+PASS: capture motion/death-19
+PASS: capture melee-comparison
+PASS: capture gear-melee-down
+PASS: capture variants-down
+PASS: capture gear-melee-left
+PASS: capture variants-left
+PASS: capture gear-melee-up
+PASS: capture variants-up
+PASS: capture gear-melee-right
+PASS: capture variants-right
+PASS: non-melee RGB preserved idle 0
+PASS: capture reference-idle-0
+PASS: non-melee RGB preserved walk 0
+PASS: capture reference-walk-0
+PASS: non-melee RGB preserved walk 1
+PASS: capture reference-walk-1
+PASS: non-melee RGB preserved walk 2
+PASS: capture reference-walk-2
+PASS: non-melee RGB preserved walk 3
+PASS: capture reference-walk-3
+PASS: non-melee RGB preserved run 0
+PASS: non-melee RGB preserved ranged 0
+PASS: non-melee RGB preserved guard 0
+PASS: non-melee RGB preserved dodge 0
+PASS: non-melee RGB preserved hit 0
+PASS: non-melee RGB preserved death 0
+PASS: capture motion/idle-melee-00
+PASS: capture motion/idle-melee-01
+PASS: capture motion/idle-melee-02
+PASS: capture motion/idle-melee-03
+PASS: capture motion/idle-melee-04
+PASS: capture motion/idle-melee-05
+PASS: capture motion/idle-melee-06
+PASS: capture motion/idle-melee-07
+PASS: capture motion/idle-melee-08
+PASS: capture motion/idle-melee-09
+PASS: capture motion/idle-melee-10
+PASS: capture motion/idle-melee-11
+PASS: capture motion/idle-melee-12
+PASS: capture motion/idle-melee-13
+PASS: capture motion/idle-melee-14
+PASS: capture motion/idle-melee-15
+PASS: capture motion/idle-melee-16
+PASS: capture motion/idle-melee-17
+PASS: capture motion/idle-melee-18
+PASS: capture motion/idle-melee-19
+PASS: capture motion/idle-melee-20
+PASS: capture motion/idle-melee-21
+PASS: capture motion/idle-melee-22
+PASS: capture motion/idle-melee-23
+PASS: capture motion/idle-melee-24
+PASS: capture motion/idle-melee-25
+PASS: capture motion/idle-melee-26
+PASS: capture motion/idle-melee-27
+PASS: capture motion/idle-melee-28
+PASS: capture motion/idle-melee-29
+PASS: capture motion/walk-melee-00
+PASS: capture motion/walk-melee-01
+PASS: capture motion/walk-melee-02
+PASS: capture motion/walk-melee-03
+PASS: capture motion/walk-melee-04
+PASS: capture motion/walk-melee-05
+PASS: capture motion/walk-melee-06
+PASS: capture motion/walk-melee-07
+PASS: capture motion/walk-melee-08
+PASS: capture motion/walk-melee-09
+PASS: capture motion/walk-melee-10
+PASS: capture motion/walk-melee-11
+PASS: capture motion/walk-melee-12
+PASS: capture motion/walk-melee-13
+PASS: capture motion/walk-melee-14
+PASS: capture motion/walk-melee-15
+PASS: capture motion/walk-melee-16
+PASS: capture motion/walk-melee-17
+PASS: capture motion/walk-melee-18
+PASS: capture motion/walk-melee-19
+PASS: capture motion/walk-melee-20
+PASS: capture motion/walk-melee-21
+PASS: capture motion/walk-melee-22
+PASS: capture motion/walk-melee-23
+PASS: capture motion/walk-melee-24
+PASS: capture motion/walk-melee-25
+PASS: capture motion/walk-melee-26
+PASS: capture motion/walk-melee-27
+PASS: capture motion/walk-melee-28
+PASS: capture motion/walk-melee-29
+PASS: capture motion/resume-melee-00
+PASS: capture motion/resume-melee-01
+PASS: capture motion/resume-melee-02
+PASS: capture motion/resume-melee-03
+PASS: capture motion/resume-melee-04
+PASS: capture motion/resume-melee-05
+PASS: capture motion/resume-melee-06
+PASS: capture motion/resume-melee-07
+PASS: capture motion/resume-melee-08
+PASS: capture motion/resume-melee-09
+PASS: capture motion/resume-melee-10
+PASS: capture motion/resume-melee-11
+PASS: capture motion/resume-melee-12
+PASS: capture motion/resume-melee-13
+PASS: capture motion/resume-melee-14
+PASS: capture motion/resume-melee-15
+PASS: capture motion/resume-melee-16
+PASS: capture motion/resume-melee-17
+PASS: capture motion/resume-melee-18
+PASS: capture motion/resume-melee-19
+PASS: capture motion/resume-melee-20
+PASS: capture motion/resume-melee-21
+PASS: capture motion/resume-melee-22
+PASS: capture motion/resume-melee-23
+PASS: capture motion/resume-melee-24
+PASS: capture motion/resume-melee-25
+PASS: capture motion/resume-melee-26
+PASS: capture motion/resume-melee-27
+PASS: capture motion/resume-melee-28
+PASS: capture motion/resume-melee-29
+PASS: capture motion/iron_sword-down-before
+PASS: instant damage iron_sword-down
+PASS: melee phase iron_sword-down0
+PASS: single damage iron_sword-down0
+PASS: capture motion/iron_sword-down-00
+PASS: melee phase iron_sword-down1
+PASS: single damage iron_sword-down1
+PASS: capture motion/iron_sword-down-01
+PASS: melee phase iron_sword-down2
+PASS: single damage iron_sword-down2
+PASS: capture motion/iron_sword-down-02
+PASS: melee phase iron_sword-down3
+PASS: single damage iron_sword-down3
+PASS: capture motion/iron_sword-down-03
+PASS: melee phase iron_sword-down4
+PASS: single damage iron_sword-down4
+PASS: capture motion/iron_sword-down-04
+PASS: melee phase iron_sword-down5
+PASS: single damage iron_sword-down5
+PASS: capture motion/iron_sword-down-05
+PASS: melee phase iron_sword-down6
+PASS: single damage iron_sword-down6
+PASS: capture motion/iron_sword-down-06
+PASS: melee phase iron_sword-down7
+PASS: single damage iron_sword-down7
+PASS: capture motion/iron_sword-down-07
+PASS: attack end iron_sword-down
+PASS: single damage iron_sword-down8
+PASS: capture motion/iron_sword-down-08
+PASS: capture motion/iron_sword-left-before
+PASS: instant damage iron_sword-left
+PASS: melee phase iron_sword-left0
+PASS: single damage iron_sword-left0
+PASS: capture motion/iron_sword-left-00
+PASS: melee phase iron_sword-left1
+PASS: single damage iron_sword-left1
+PASS: capture motion/iron_sword-left-01
+PASS: melee phase iron_sword-left2
+PASS: single damage iron_sword-left2
+PASS: capture motion/iron_sword-left-02
+PASS: melee phase iron_sword-left3
+PASS: single damage iron_sword-left3
+PASS: capture motion/iron_sword-left-03
+PASS: melee phase iron_sword-left4
+PASS: single damage iron_sword-left4
+PASS: capture motion/iron_sword-left-04
+PASS: melee phase iron_sword-left5
+PASS: single damage iron_sword-left5
+PASS: capture motion/iron_sword-left-05
+PASS: melee phase iron_sword-left6
+PASS: single damage iron_sword-left6
+PASS: capture motion/iron_sword-left-06
+PASS: melee phase iron_sword-left7
+PASS: single damage iron_sword-left7
+PASS: capture motion/iron_sword-left-07
+PASS: attack end iron_sword-left
+PASS: single damage iron_sword-left8
+PASS: capture motion/iron_sword-left-08
+PASS: capture motion/iron_sword-up-before
+PASS: instant damage iron_sword-up
+PASS: melee phase iron_sword-up0
+PASS: single damage iron_sword-up0
+PASS: capture motion/iron_sword-up-00
+PASS: melee phase iron_sword-up1
+PASS: single damage iron_sword-up1
+PASS: capture motion/iron_sword-up-01
+PASS: melee phase iron_sword-up2
+PASS: single damage iron_sword-up2
+PASS: capture motion/iron_sword-up-02
+PASS: melee phase iron_sword-up3
+PASS: single damage iron_sword-up3
+PASS: capture motion/iron_sword-up-03
+PASS: melee phase iron_sword-up4
+PASS: single damage iron_sword-up4
+PASS: capture motion/iron_sword-up-04
+PASS: melee phase iron_sword-up5
+PASS: single damage iron_sword-up5
+PASS: capture motion/iron_sword-up-05
+PASS: melee phase iron_sword-up6
+PASS: single damage iron_sword-up6
+PASS: capture motion/iron_sword-up-06
+PASS: melee phase iron_sword-up7
+PASS: single damage iron_sword-up7
+PASS: capture motion/iron_sword-up-07
+PASS: attack end iron_sword-up
+PASS: single damage iron_sword-up8
+PASS: capture motion/iron_sword-up-08
+PASS: capture motion/iron_sword-right-before
+PASS: instant damage iron_sword-right
+PASS: melee phase iron_sword-right0
+PASS: single damage iron_sword-right0
+PASS: capture motion/iron_sword-right-00
+PASS: melee phase iron_sword-right1
+PASS: single damage iron_sword-right1
+PASS: capture motion/iron_sword-right-01
+PASS: melee phase iron_sword-right2
+PASS: single damage iron_sword-right2
+PASS: capture motion/iron_sword-right-02
+PASS: melee phase iron_sword-right3
+PASS: single damage iron_sword-right3
+PASS: capture motion/iron_sword-right-03
+PASS: melee phase iron_sword-right4
+PASS: single damage iron_sword-right4
+PASS: capture motion/iron_sword-right-04
+PASS: melee phase iron_sword-right5
+PASS: single damage iron_sword-right5
+PASS: capture motion/iron_sword-right-05
+PASS: melee phase iron_sword-right6
+PASS: single damage iron_sword-right6
+PASS: capture motion/iron_sword-right-06
+PASS: melee phase iron_sword-right7
+PASS: single damage iron_sword-right7
+PASS: capture motion/iron_sword-right-07
+PASS: attack end iron_sword-right
+PASS: single damage iron_sword-right8
+PASS: capture motion/iron_sword-right-08
+PASS: capture motion/none-down-before
+PASS: instant damage none-down
+PASS: melee phase none-down0
+PASS: single damage none-down0
+PASS: capture motion/none-down-00
+PASS: melee phase none-down1
+PASS: single damage none-down1
+PASS: capture motion/none-down-01
+PASS: melee phase none-down2
+PASS: single damage none-down2
+PASS: capture motion/none-down-02
+PASS: melee phase none-down3
+PASS: single damage none-down3
+PASS: capture motion/none-down-03
+PASS: melee phase none-down4
+PASS: single damage none-down4
+PASS: capture motion/none-down-04
+PASS: melee phase none-down5
+PASS: single damage none-down5
+PASS: capture motion/none-down-05
+PASS: melee phase none-down6
+PASS: single damage none-down6
+PASS: capture motion/none-down-06
+PASS: melee phase none-down7
+PASS: single damage none-down7
+PASS: capture motion/none-down-07
+PASS: attack end none-down
+PASS: single damage none-down8
+PASS: capture motion/none-down-08
+PASS: capture motion/none-left-before
+PASS: instant damage none-left
+PASS: melee phase none-left0
+PASS: single damage none-left0
+PASS: capture motion/none-left-00
+PASS: melee phase none-left1
+PASS: single damage none-left1
+PASS: capture motion/none-left-01
+PASS: melee phase none-left2
+PASS: single damage none-left2
+PASS: capture motion/none-left-02
+PASS: melee phase none-left3
+PASS: single damage none-left3
+PASS: capture motion/none-left-03
+PASS: melee phase none-left4
+PASS: single damage none-left4
+PASS: capture motion/none-left-04
+PASS: melee phase none-left5
+PASS: single damage none-left5
+PASS: capture motion/none-left-05
+PASS: melee phase none-left6
+PASS: single damage none-left6
+PASS: capture motion/none-left-06
+PASS: melee phase none-left7
+PASS: single damage none-left7
+PASS: capture motion/none-left-07
+PASS: attack end none-left
+PASS: single damage none-left8
+PASS: capture motion/none-left-08
+PASS: capture motion/none-up-before
+PASS: instant damage none-up
+PASS: melee phase none-up0
+PASS: single damage none-up0
+PASS: capture motion/none-up-00
+PASS: melee phase none-up1
+PASS: single damage none-up1
+PASS: capture motion/none-up-01
+PASS: melee phase none-up2
+PASS: single damage none-up2
+PASS: capture motion/none-up-02
+PASS: melee phase none-up3
+PASS: single damage none-up3
+PASS: capture motion/none-up-03
+PASS: melee phase none-up4
+PASS: single damage none-up4
+PASS: capture motion/none-up-04
+PASS: melee phase none-up5
+PASS: single damage none-up5
+PASS: capture motion/none-up-05
+PASS: melee phase none-up6
+PASS: single damage none-up6
+PASS: capture motion/none-up-06
+PASS: melee phase none-up7
+PASS: single damage none-up7
+PASS: capture motion/none-up-07
+PASS: attack end none-up
+PASS: single damage none-up8
+PASS: capture motion/none-up-08
+PASS: capture motion/none-right-before
+PASS: instant damage none-right
+PASS: melee phase none-right0
+PASS: single damage none-right0
+PASS: capture motion/none-right-00
+PASS: melee phase none-right1
+PASS: single damage none-right1
+PASS: capture motion/none-right-01
+PASS: melee phase none-right2
+PASS: single damage none-right2
+PASS: capture motion/none-right-02
+PASS: melee phase none-right3
+PASS: single damage none-right3
+PASS: capture motion/none-right-03
+PASS: melee phase none-right4
+PASS: single damage none-right4
+PASS: capture motion/none-right-04
+PASS: melee phase none-right5
+PASS: single damage none-right5
+PASS: capture motion/none-right-05
+PASS: melee phase none-right6
+PASS: single damage none-right6
+PASS: capture motion/none-right-06
+PASS: melee phase none-right7
+PASS: single damage none-right7
+PASS: capture motion/none-right-07
+PASS: attack end none-right
+PASS: single damage none-right8
+PASS: capture motion/none-right-08
+PASS: capture motion/shortbow-down-before
+PASS: instant damage shortbow-down
+PASS: projectile released shortbow-down
+PASS: ranged phase shortbow-down0
+PASS: single damage shortbow-down0
+PASS: capture motion/shortbow-down-00
+PASS: ranged phase shortbow-down1
+PASS: single damage shortbow-down1
+PASS: capture motion/shortbow-down-01
+PASS: ranged phase shortbow-down2
+PASS: single damage shortbow-down2
+PASS: capture motion/shortbow-down-02
+PASS: ranged phase shortbow-down3
+PASS: single damage shortbow-down3
+PASS: capture motion/shortbow-down-03
+PASS: ranged phase shortbow-down4
+PASS: single damage shortbow-down4
+PASS: capture motion/shortbow-down-04
+PASS: ranged phase shortbow-down5
+PASS: single damage shortbow-down5
+PASS: capture motion/shortbow-down-05
+PASS: ranged phase shortbow-down6
+PASS: single damage shortbow-down6
+PASS: capture motion/shortbow-down-06
+PASS: ranged phase shortbow-down7
+PASS: single damage shortbow-down7
+PASS: capture motion/shortbow-down-07
+PASS: ranged phase shortbow-down8
+PASS: single damage shortbow-down8
+PASS: capture motion/shortbow-down-08
+PASS: capture motion/shortbow-left-before
+PASS: instant damage shortbow-left
+PASS: projectile released shortbow-left
+PASS: ranged phase shortbow-left0
+PASS: single damage shortbow-left0
+PASS: capture motion/shortbow-left-00
+PASS: ranged phase shortbow-left1
+PASS: single damage shortbow-left1
+PASS: capture motion/shortbow-left-01
+PASS: ranged phase shortbow-left2
+PASS: single damage shortbow-left2
+PASS: capture motion/shortbow-left-02
+PASS: ranged phase shortbow-left3
+PASS: single damage shortbow-left3
+PASS: capture motion/shortbow-left-03
+PASS: ranged phase shortbow-left4
+PASS: single damage shortbow-left4
+PASS: capture motion/shortbow-left-04
+PASS: ranged phase shortbow-left5
+PASS: single damage shortbow-left5
+PASS: capture motion/shortbow-left-05
+PASS: ranged phase shortbow-left6
+PASS: single damage shortbow-left6
+PASS: capture motion/shortbow-left-06
+PASS: ranged phase shortbow-left7
+PASS: single damage shortbow-left7
+PASS: capture motion/shortbow-left-07
+PASS: ranged phase shortbow-left8
+PASS: single damage shortbow-left8
+PASS: capture motion/shortbow-left-08
+PASS: capture motion/shortbow-up-before
+PASS: instant damage shortbow-up
+PASS: projectile released shortbow-up
+PASS: ranged phase shortbow-up0
+PASS: single damage shortbow-up0
+PASS: capture motion/shortbow-up-00
+PASS: ranged phase shortbow-up1
+PASS: single damage shortbow-up1
+PASS: capture motion/shortbow-up-01
+PASS: ranged phase shortbow-up2
+PASS: single damage shortbow-up2
+PASS: capture motion/shortbow-up-02
+PASS: ranged phase shortbow-up3
+PASS: single damage shortbow-up3
+PASS: capture motion/shortbow-up-03
+PASS: ranged phase shortbow-up4
+PASS: single damage shortbow-up4
+PASS: capture motion/shortbow-up-04
+PASS: ranged phase shortbow-up5
+PASS: single damage shortbow-up5
+PASS: capture motion/shortbow-up-05
+PASS: ranged phase shortbow-up6
+PASS: single damage shortbow-up6
+PASS: capture motion/shortbow-up-06
+PASS: ranged phase shortbow-up7
+PASS: single damage shortbow-up7
+PASS: capture motion/shortbow-up-07
+PASS: ranged phase shortbow-up8
+PASS: single damage shortbow-up8
+PASS: capture motion/shortbow-up-08
+PASS: capture motion/shortbow-right-before
+PASS: instant damage shortbow-right
+PASS: projectile released shortbow-right
+PASS: ranged phase shortbow-right0
+PASS: single damage shortbow-right0
+PASS: capture motion/shortbow-right-00
+PASS: ranged phase shortbow-right1
+PASS: single damage shortbow-right1
+PASS: capture motion/shortbow-right-01
+PASS: ranged phase shortbow-right2
+PASS: single damage shortbow-right2
+PASS: capture motion/shortbow-right-02
+PASS: ranged phase shortbow-right3
+PASS: single damage shortbow-right3
+PASS: capture motion/shortbow-right-03
+PASS: ranged phase shortbow-right4
+PASS: single damage shortbow-right4
+PASS: capture motion/shortbow-right-04
+PASS: ranged phase shortbow-right5
+PASS: single damage shortbow-right5
+PASS: capture motion/shortbow-right-05
+PASS: ranged phase shortbow-right6
+PASS: single damage shortbow-right6
+PASS: capture motion/shortbow-right-06
+PASS: ranged phase shortbow-right7
+PASS: single damage shortbow-right7
+PASS: capture motion/shortbow-right-07
+PASS: ranged phase shortbow-right8
+PASS: single damage shortbow-right8
+PASS: capture motion/shortbow-right-08
+CAPTURE_FAILURES: 0

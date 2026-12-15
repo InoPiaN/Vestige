@@ -1,0 +1,4604 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: twelve walk replacement textures
+PASS: walk atlas size base
+PASS: reserved idle rows blank base
+PASS: walk atlas size bow
+PASS: reserved idle rows blank bow
+PASS: walk atlas size cloak
+PASS: reserved idle rows blank cloak
+PASS: walk atlas size cloth
+PASS: reserved idle rows blank cloth
+PASS: walk atlas size hair0
+PASS: reserved idle rows blank hair0
+PASS: walk atlas size hair1
+PASS: reserved idle rows blank hair1
+PASS: walk atlas size hair2
+PASS: reserved idle rows blank hair2
+PASS: walk atlas size hood
+PASS: reserved idle rows blank hood
+PASS: walk atlas size iron
+PASS: reserved idle rows blank iron
+PASS: walk atlas size leather
+PASS: reserved idle rows blank leather
+PASS: walk atlas size skin
+PASS: reserved idle rows blank skin
+PASS: walk atlas size sword
+PASS: reserved idle rows blank sword
+PASS: subpose atlas address down0
+PASS: subpose selection without logical phase change down0
+PASS: unique slot down0
+PASS: walk route base down0
+PASS: walk padding base down0
+PASS: walk route cloth down0
+PASS: walk padding cloth down0
+PASS: walk route skin down0
+PASS: walk padding skin down0
+PASS: walk route hair0 down0
+PASS: walk padding hair0 down0
+PASS: walk route hair1 down0
+PASS: walk padding hair1 down0
+PASS: walk route hair2 down0
+PASS: walk padding hair2 down0
+PASS: walk route cloak down0
+PASS: walk padding cloak down0
+PASS: walk route hood down0
+PASS: walk padding hood down0
+PASS: walk route leather down0
+PASS: walk padding leather down0
+PASS: walk route iron down0
+PASS: walk padding iron down0
+PASS: walk route sword down0
+PASS: walk padding sword down0
+PASS: walk route bow down0
+PASS: walk padding bow down0
+PASS: walk route effect down0
+PASS: hand grip alpha down0
+PASS: sword grip down0
+PASS: bow grip down0
+PASS: foot reference alpha down0
+PASS: foot reference alpha down0
+PASS: walk sword sparkle socket down0
+PASS: subpose atlas address left0
+PASS: subpose selection without logical phase change left0
+PASS: unique slot left0
+PASS: walk route base left0
+PASS: walk padding base left0
+PASS: walk route cloth left0
+PASS: walk padding cloth left0
+PASS: walk route skin left0
+PASS: walk padding skin left0
+PASS: walk route hair0 left0
+PASS: walk padding hair0 left0
+PASS: walk route hair1 left0
+PASS: walk padding hair1 left0
+PASS: walk route hair2 left0
+PASS: walk padding hair2 left0
+PASS: walk route cloak left0
+PASS: walk padding cloak left0
+PASS: walk route hood left0
+PASS: walk padding hood left0
+PASS: walk route leather left0
+PASS: walk padding leather left0
+PASS: walk route iron left0
+PASS: walk padding iron left0
+PASS: walk route sword left0
+PASS: walk padding sword left0
+PASS: walk route bow left0
+PASS: walk padding bow left0
+PASS: walk route effect left0
+PASS: hand grip alpha left0
+PASS: sword grip left0
+PASS: bow grip left0
+PASS: foot reference alpha left0
+PASS: foot reference alpha left0
+PASS: walk sword sparkle socket left0
+PASS: subpose atlas address up0
+PASS: subpose selection without logical phase change up0
+PASS: unique slot up0
+PASS: walk route base up0
+PASS: walk padding base up0
+PASS: walk route cloth up0
+PASS: walk padding cloth up0
+PASS: walk route skin up0
+PASS: walk padding skin up0
+PASS: walk route hair0 up0
+PASS: walk padding hair0 up0
+PASS: walk route hair1 up0
+PASS: walk padding hair1 up0
+PASS: walk route hair2 up0
+PASS: walk padding hair2 up0
+PASS: walk route cloak up0
+PASS: walk padding cloak up0
+PASS: walk route hood up0
+PASS: walk padding hood up0
+PASS: walk route leather up0
+PASS: walk padding leather up0
+PASS: walk route iron up0
+PASS: walk padding iron up0
+PASS: walk route sword up0
+PASS: walk padding sword up0
+PASS: walk route bow up0
+PASS: walk padding bow up0
+PASS: walk route effect up0
+PASS: hand grip alpha up0
+PASS: sword grip up0
+PASS: bow grip up0
+PASS: foot reference alpha up0
+PASS: foot reference alpha up0
+PASS: walk sword sparkle socket up0
+PASS: subpose atlas address right0
+PASS: subpose selection without logical phase change right0
+PASS: unique slot right0
+PASS: walk route base right0
+PASS: walk padding base right0
+PASS: walk route cloth right0
+PASS: walk padding cloth right0
+PASS: walk route skin right0
+PASS: walk padding skin right0
+PASS: walk route hair0 right0
+PASS: walk padding hair0 right0
+PASS: walk route hair1 right0
+PASS: walk padding hair1 right0
+PASS: walk route hair2 right0
+PASS: walk padding hair2 right0
+PASS: walk route cloak right0
+PASS: walk padding cloak right0
+PASS: walk route hood right0
+PASS: walk padding hood right0
+PASS: walk route leather right0
+PASS: walk padding leather right0
+PASS: walk route iron right0
+PASS: walk padding iron right0
+PASS: walk route sword right0
+PASS: walk padding sword right0
+PASS: walk route bow right0
+PASS: walk padding bow right0
+PASS: walk route effect right0
+PASS: hand grip alpha right0
+PASS: sword grip right0
+PASS: bow grip right0
+PASS: foot reference alpha right0
+PASS: foot reference alpha right0
+PASS: walk sword sparkle socket right0
+PASS: subpose atlas address down1
+PASS: subpose selection without logical phase change down1
+PASS: unique slot down0
+PASS: walk route base down0
+PASS: walk padding base down0
+PASS: walk route cloth down0
+PASS: walk padding cloth down0
+PASS: walk route skin down0
+PASS: walk padding skin down0
+PASS: walk route hair0 down0
+PASS: walk padding hair0 down0
+PASS: walk route hair1 down0
+PASS: walk padding hair1 down0
+PASS: walk route hair2 down0
+PASS: walk padding hair2 down0
+PASS: walk route cloak down0
+PASS: walk padding cloak down0
+PASS: walk route hood down0
+PASS: walk padding hood down0
+PASS: walk route leather down0
+PASS: walk padding leather down0
+PASS: walk route iron down0
+PASS: walk padding iron down0
+PASS: walk route sword down0
+PASS: walk padding sword down0
+PASS: walk route bow down0
+PASS: walk padding bow down0
+PASS: walk route effect down0
+PASS: hand grip alpha down0
+PASS: sword grip down0
+PASS: bow grip down0
+PASS: foot reference alpha down0
+PASS: foot reference alpha down0
+PASS: walk sword sparkle socket down0
+PASS: subpose atlas address left1
+PASS: subpose selection without logical phase change left1
+PASS: unique slot left0
+PASS: walk route base left0
+PASS: walk padding base left0
+PASS: walk route cloth left0
+PASS: walk padding cloth left0
+PASS: walk route skin left0
+PASS: walk padding skin left0
+PASS: walk route hair0 left0
+PASS: walk padding hair0 left0
+PASS: walk route hair1 left0
+PASS: walk padding hair1 left0
+PASS: walk route hair2 left0
+PASS: walk padding hair2 left0
+PASS: walk route cloak left0
+PASS: walk padding cloak left0
+PASS: walk route hood left0
+PASS: walk padding hood left0
+PASS: walk route leather left0
+PASS: walk padding leather left0
+PASS: walk route iron left0
+PASS: walk padding iron left0
+PASS: walk route sword left0
+PASS: walk padding sword left0
+PASS: walk route bow left0
+PASS: walk padding bow left0
+PASS: walk route effect left0
+PASS: hand grip alpha left0
+PASS: sword grip left0
+PASS: bow grip left0
+PASS: foot reference alpha left0
+PASS: foot reference alpha left0
+PASS: walk sword sparkle socket left0
+PASS: subpose atlas address up1
+PASS: subpose selection without logical phase change up1
+PASS: unique slot up0
+PASS: walk route base up0
+PASS: walk padding base up0
+PASS: walk route cloth up0
+PASS: walk padding cloth up0
+PASS: walk route skin up0
+PASS: walk padding skin up0
+PASS: walk route hair0 up0
+PASS: walk padding hair0 up0
+PASS: walk route hair1 up0
+PASS: walk padding hair1 up0
+PASS: walk route hair2 up0
+PASS: walk padding hair2 up0
+PASS: walk route cloak up0
+PASS: walk padding cloak up0
+PASS: walk route hood up0
+PASS: walk padding hood up0
+PASS: walk route leather up0
+PASS: walk padding leather up0
+PASS: walk route iron up0
+PASS: walk padding iron up0
+PASS: walk route sword up0
+PASS: walk padding sword up0
+PASS: walk route bow up0
+PASS: walk padding bow up0
+PASS: walk route effect up0
+PASS: hand grip alpha up0
+PASS: sword grip up0
+PASS: bow grip up0
+PASS: foot reference alpha up0
+PASS: foot reference alpha up0
+PASS: walk sword sparkle socket up0
+PASS: subpose atlas address right1
+PASS: subpose selection without logical phase change right1
+PASS: unique slot right0
+PASS: walk route base right0
+PASS: walk padding base right0
+PASS: walk route cloth right0
+PASS: walk padding cloth right0
+PASS: walk route skin right0
+PASS: walk padding skin right0
+PASS: walk route hair0 right0
+PASS: walk padding hair0 right0
+PASS: walk route hair1 right0
+PASS: walk padding hair1 right0
+PASS: walk route hair2 right0
+PASS: walk padding hair2 right0
+PASS: walk route cloak right0
+PASS: walk padding cloak right0
+PASS: walk route hood right0
+PASS: walk padding hood right0
+PASS: walk route leather right0
+PASS: walk padding leather right0
+PASS: walk route iron right0
+PASS: walk padding iron right0
+PASS: walk route sword right0
+PASS: walk padding sword right0
+PASS: walk route bow right0
+PASS: walk padding bow right0
+PASS: walk route effect right0
+PASS: hand grip alpha right0
+PASS: sword grip right0
+PASS: bow grip right0
+PASS: foot reference alpha right0
+PASS: foot reference alpha right0
+PASS: walk sword sparkle socket right0
+PASS: subpose atlas address down2
+PASS: subpose selection without logical phase change down2
+PASS: unique slot down0
+PASS: walk route base down0
+PASS: walk padding base down0
+PASS: walk route cloth down0
+PASS: walk padding cloth down0
+PASS: walk route skin down0
+PASS: walk padding skin down0
+PASS: walk route hair0 down0
+PASS: walk padding hair0 down0
+PASS: walk route hair1 down0
+PASS: walk padding hair1 down0
+PASS: walk route hair2 down0
+PASS: walk padding hair2 down0
+PASS: walk route cloak down0
+PASS: walk padding cloak down0
+PASS: walk route hood down0
+PASS: walk padding hood down0
+PASS: walk route leather down0
+PASS: walk padding leather down0
+PASS: walk route iron down0
+PASS: walk padding iron down0
+PASS: walk route sword down0
+PASS: walk padding sword down0
+PASS: walk route bow down0
+PASS: walk padding bow down0
+PASS: walk route effect down0
+PASS: hand grip alpha down0
+PASS: sword grip down0
+PASS: bow grip down0
+PASS: foot reference alpha down0
+PASS: foot reference alpha down0
+PASS: walk sword sparkle socket down0
+PASS: subpose atlas address left2
+PASS: subpose selection without logical phase change left2
+PASS: unique slot left0
+PASS: walk route base left0
+PASS: walk padding base left0
+PASS: walk route cloth left0
+PASS: walk padding cloth left0
+PASS: walk route skin left0
+PASS: walk padding skin left0
+PASS: walk route hair0 left0
+PASS: walk padding hair0 left0
+PASS: walk route hair1 left0
+PASS: walk padding hair1 left0
+PASS: walk route hair2 left0
+PASS: walk padding hair2 left0
+PASS: walk route cloak left0
+PASS: walk padding cloak left0
+PASS: walk route hood left0
+PASS: walk padding hood left0
+PASS: walk route leather left0
+PASS: walk padding leather left0
+PASS: walk route iron left0
+PASS: walk padding iron left0
+PASS: walk route sword left0
+PASS: walk padding sword left0
+PASS: walk route bow left0
+PASS: walk padding bow left0
+PASS: walk route effect left0
+PASS: hand grip alpha left0
+PASS: sword grip left0
+PASS: bow grip left0
+PASS: foot reference alpha left0
+PASS: foot reference alpha left0
+PASS: walk sword sparkle socket left0
+PASS: subpose atlas address up2
+PASS: subpose selection without logical phase change up2
+PASS: unique slot up0
+PASS: walk route base up0
+PASS: walk padding base up0
+PASS: walk route cloth up0
+PASS: walk padding cloth up0
+PASS: walk route skin up0
+PASS: walk padding skin up0
+PASS: walk route hair0 up0
+PASS: walk padding hair0 up0
+PASS: walk route hair1 up0
+PASS: walk padding hair1 up0
+PASS: walk route hair2 up0
+PASS: walk padding hair2 up0
+PASS: walk route cloak up0
+PASS: walk padding cloak up0
+PASS: walk route hood up0
+PASS: walk padding hood up0
+PASS: walk route leather up0
+PASS: walk padding leather up0
+PASS: walk route iron up0
+PASS: walk padding iron up0
+PASS: walk route sword up0
+PASS: walk padding sword up0
+PASS: walk route bow up0
+PASS: walk padding bow up0
+PASS: walk route effect up0
+PASS: hand grip alpha up0
+PASS: sword grip up0
+PASS: bow grip up0
+PASS: foot reference alpha up0
+PASS: foot reference alpha up0
+PASS: walk sword sparkle socket up0
+PASS: subpose atlas address right2
+PASS: subpose selection without logical phase change right2
+PASS: unique slot right0
+PASS: walk route base right0
+PASS: walk padding base right0
+PASS: walk route cloth right0
+PASS: walk padding cloth right0
+PASS: walk route skin right0
+PASS: walk padding skin right0
+PASS: walk route hair0 right0
+PASS: walk padding hair0 right0
+PASS: walk route hair1 right0
+PASS: walk padding hair1 right0
+PASS: walk route hair2 right0
+PASS: walk padding hair2 right0
+PASS: walk route cloak right0
+PASS: walk padding cloak right0
+PASS: walk route hood right0
+PASS: walk padding hood right0
+PASS: walk route leather right0
+PASS: walk padding leather right0
+PASS: walk route iron right0
+PASS: walk padding iron right0
+PASS: walk route sword right0
+PASS: walk padding sword right0
+PASS: walk route bow right0
+PASS: walk padding bow right0
+PASS: walk route effect right0
+PASS: hand grip alpha right0
+PASS: sword grip right0
+PASS: bow grip right0
+PASS: foot reference alpha right0
+PASS: foot reference alpha right0
+PASS: walk sword sparkle socket right0
+PASS: subpose atlas address down3
+PASS: subpose selection without logical phase change down3
+PASS: unique slot down0
+PASS: walk route base down0
+PASS: walk padding base down0
+PASS: walk route cloth down0
+PASS: walk padding cloth down0
+PASS: walk route skin down0
+PASS: walk padding skin down0
+PASS: walk route hair0 down0
+PASS: walk padding hair0 down0
+PASS: walk route hair1 down0
+PASS: walk padding hair1 down0
+PASS: walk route hair2 down0
+PASS: walk padding hair2 down0
+PASS: walk route cloak down0
+PASS: walk padding cloak down0
+PASS: walk route hood down0
+PASS: walk padding hood down0
+PASS: walk route leather down0
+PASS: walk padding leather down0
+PASS: walk route iron down0
+PASS: walk padding iron down0
+PASS: walk route sword down0
+PASS: walk padding sword down0
+PASS: walk route bow down0
+PASS: walk padding bow down0
+PASS: walk route effect down0
+PASS: hand grip alpha down0
+PASS: sword grip down0
+PASS: bow grip down0
+PASS: foot reference alpha down0
+PASS: foot reference alpha down0
+PASS: walk sword sparkle socket down0
+PASS: subpose atlas address left3
+PASS: subpose selection without logical phase change left3
+PASS: unique slot left0
+PASS: walk route base left0
+PASS: walk padding base left0
+PASS: walk route cloth left0
+PASS: walk padding cloth left0
+PASS: walk route skin left0
+PASS: walk padding skin left0
+PASS: walk route hair0 left0
+PASS: walk padding hair0 left0
+PASS: walk route hair1 left0
+PASS: walk padding hair1 left0
+PASS: walk route hair2 left0
+PASS: walk padding hair2 left0
+PASS: walk route cloak left0
+PASS: walk padding cloak left0
+PASS: walk route hood left0
+PASS: walk padding hood left0
+PASS: walk route leather left0
+PASS: walk padding leather left0
+PASS: walk route iron left0
+PASS: walk padding iron left0
+PASS: walk route sword left0
+PASS: walk padding sword left0
+PASS: walk route bow left0
+PASS: walk padding bow left0
+PASS: walk route effect left0
+PASS: hand grip alpha left0
+PASS: sword grip left0
+PASS: bow grip left0
+PASS: foot reference alpha left0
+PASS: foot reference alpha left0
+PASS: walk sword sparkle socket left0
+PASS: subpose atlas address up3
+PASS: subpose selection without logical phase change up3
+PASS: unique slot up0
+PASS: walk route base up0
+PASS: walk padding base up0
+PASS: walk route cloth up0
+PASS: walk padding cloth up0
+PASS: walk route skin up0
+PASS: walk padding skin up0
+PASS: walk route hair0 up0
+PASS: walk padding hair0 up0
+PASS: walk route hair1 up0
+PASS: walk padding hair1 up0
+PASS: walk route hair2 up0
+PASS: walk padding hair2 up0
+PASS: walk route cloak up0
+PASS: walk padding cloak up0
+PASS: walk route hood up0
+PASS: walk padding hood up0
+PASS: walk route leather up0
+PASS: walk padding leather up0
+PASS: walk route iron up0
+PASS: walk padding iron up0
+PASS: walk route sword up0
+PASS: walk padding sword up0
+PASS: walk route bow up0
+PASS: walk padding bow up0
+PASS: walk route effect up0
+PASS: hand grip alpha up0
+PASS: sword grip up0
+PASS: bow grip up0
+PASS: foot reference alpha up0
+PASS: foot reference alpha up0
+PASS: walk sword sparkle socket up0
+PASS: subpose atlas address right3
+PASS: subpose selection without logical phase change right3
+PASS: unique slot right0
+PASS: walk route base right0
+PASS: walk padding base right0
+PASS: walk route cloth right0
+PASS: walk padding cloth right0
+PASS: walk route skin right0
+PASS: walk padding skin right0
+PASS: walk route hair0 right0
+PASS: walk padding hair0 right0
+PASS: walk route hair1 right0
+PASS: walk padding hair1 right0
+PASS: walk route hair2 right0
+PASS: walk padding hair2 right0
+PASS: walk route cloak right0
+PASS: walk padding cloak right0
+PASS: walk route hood right0
+PASS: walk padding hood right0
+PASS: walk route leather right0
+PASS: walk padding leather right0
+PASS: walk route iron right0
+PASS: walk padding iron right0
+PASS: walk route sword right0
+PASS: walk padding sword right0
+PASS: walk route bow right0
+PASS: walk padding bow right0
+PASS: walk route effect right0
+PASS: hand grip alpha right0
+PASS: sword grip right0
+PASS: bow grip right0
+PASS: foot reference alpha right0
+PASS: foot reference alpha right0
+PASS: walk sword sparkle socket right0
+PASS: subpose atlas address down4
+PASS: subpose selection without logical phase change down4
+PASS: unique slot down1
+PASS: walk route base down1
+PASS: walk padding base down1
+PASS: walk route cloth down1
+PASS: walk padding cloth down1
+PASS: walk route skin down1
+PASS: walk padding skin down1
+PASS: walk route hair0 down1
+PASS: walk padding hair0 down1
+PASS: walk route hair1 down1
+PASS: walk padding hair1 down1
+PASS: walk route hair2 down1
+PASS: walk padding hair2 down1
+PASS: walk route cloak down1
+PASS: walk padding cloak down1
+PASS: walk route hood down1
+PASS: walk padding hood down1
+PASS: walk route leather down1
+PASS: walk padding leather down1
+PASS: walk route iron down1
+PASS: walk padding iron down1
+PASS: walk route sword down1
+PASS: walk padding sword down1
+PASS: walk route bow down1
+PASS: walk padding bow down1
+PASS: walk route effect down1
+PASS: hand grip alpha down1
+PASS: sword grip down1
+PASS: bow grip down1
+PASS: foot reference alpha down1
+PASS: foot reference alpha down1
+PASS: walk sword sparkle socket down1
+PASS: subpose atlas address left4
+PASS: subpose selection without logical phase change left4
+PASS: unique slot left1
+PASS: walk route base left1
+PASS: walk padding base left1
+PASS: walk route cloth left1
+PASS: walk padding cloth left1
+PASS: walk route skin left1
+PASS: walk padding skin left1
+PASS: walk route hair0 left1
+PASS: walk padding hair0 left1
+PASS: walk route hair1 left1
+PASS: walk padding hair1 left1
+PASS: walk route hair2 left1
+PASS: walk padding hair2 left1
+PASS: walk route cloak left1
+PASS: walk padding cloak left1
+PASS: walk route hood left1
+PASS: walk padding hood left1
+PASS: walk route leather left1
+PASS: walk padding leather left1
+PASS: walk route iron left1
+PASS: walk padding iron left1
+PASS: walk route sword left1
+PASS: walk padding sword left1
+PASS: walk route bow left1
+PASS: walk padding bow left1
+PASS: walk route effect left1
+PASS: hand grip alpha left1
+PASS: sword grip left1
+PASS: bow grip left1
+PASS: foot reference alpha left1
+PASS: foot reference alpha left1
+PASS: walk sword sparkle socket left1
+PASS: subpose atlas address up4
+PASS: subpose selection without logical phase change up4
+PASS: unique slot up1
+PASS: walk route base up1
+PASS: walk padding base up1
+PASS: walk route cloth up1
+PASS: walk padding cloth up1
+PASS: walk route skin up1
+PASS: walk padding skin up1
+PASS: walk route hair0 up1
+PASS: walk padding hair0 up1
+PASS: walk route hair1 up1
+PASS: walk padding hair1 up1
+PASS: walk route hair2 up1
+PASS: walk padding hair2 up1
+PASS: walk route cloak up1
+PASS: walk padding cloak up1
+PASS: walk route hood up1
+PASS: walk padding hood up1
+PASS: walk route leather up1
+PASS: walk padding leather up1
+PASS: walk route iron up1
+PASS: walk padding iron up1
+PASS: walk route sword up1
+PASS: walk padding sword up1
+PASS: walk route bow up1
+PASS: walk padding bow up1
+PASS: walk route effect up1
+PASS: hand grip alpha up1
+PASS: sword grip up1
+PASS: bow grip up1
+PASS: foot reference alpha up1
+PASS: foot reference alpha up1
+PASS: walk sword sparkle socket up1
+PASS: subpose atlas address right4
+PASS: subpose selection without logical phase change right4
+PASS: unique slot right1
+PASS: walk route base right1
+PASS: walk padding base right1
+PASS: walk route cloth right1
+PASS: walk padding cloth right1
+PASS: walk route skin right1
+PASS: walk padding skin right1
+PASS: walk route hair0 right1
+PASS: walk padding hair0 right1
+PASS: walk route hair1 right1
+PASS: walk padding hair1 right1
+PASS: walk route hair2 right1
+PASS: walk padding hair2 right1
+PASS: walk route cloak right1
+PASS: walk padding cloak right1
+PASS: walk route hood right1
+PASS: walk padding hood right1
+PASS: walk route leather right1
+PASS: walk padding leather right1
+PASS: walk route iron right1
+PASS: walk padding iron right1
+PASS: walk route sword right1
+PASS: walk padding sword right1
+PASS: walk route bow right1
+PASS: walk padding bow right1
+PASS: walk route effect right1
+PASS: hand grip alpha right1
+PASS: sword grip right1
+PASS: bow grip right1
+PASS: foot reference alpha right1
+PASS: foot reference alpha right1
+PASS: walk sword sparkle socket right1
+PASS: subpose atlas address down5
+PASS: subpose selection without logical phase change down5
+PASS: unique slot down1
+PASS: walk route base down1
+PASS: walk padding base down1
+PASS: walk route cloth down1
+PASS: walk padding cloth down1
+PASS: walk route skin down1
+PASS: walk padding skin down1
+PASS: walk route hair0 down1
+PASS: walk padding hair0 down1
+PASS: walk route hair1 down1
+PASS: walk padding hair1 down1
+PASS: walk route hair2 down1
+PASS: walk padding hair2 down1
+PASS: walk route cloak down1
+PASS: walk padding cloak down1
+PASS: walk route hood down1
+PASS: walk padding hood down1
+PASS: walk route leather down1
+PASS: walk padding leather down1
+PASS: walk route iron down1
+PASS: walk padding iron down1
+PASS: walk route sword down1
+PASS: walk padding sword down1
+PASS: walk route bow down1
+PASS: walk padding bow down1
+PASS: walk route effect down1
+PASS: hand grip alpha down1
+PASS: sword grip down1
+PASS: bow grip down1
+PASS: foot reference alpha down1
+PASS: foot reference alpha down1
+PASS: walk sword sparkle socket down1
+PASS: subpose atlas address left5
+PASS: subpose selection without logical phase change left5
+PASS: unique slot left1
+PASS: walk route base left1
+PASS: walk padding base left1
+PASS: walk route cloth left1
+PASS: walk padding cloth left1
+PASS: walk route skin left1
+PASS: walk padding skin left1
+PASS: walk route hair0 left1
+PASS: walk padding hair0 left1
+PASS: walk route hair1 left1
+PASS: walk padding hair1 left1
+PASS: walk route hair2 left1
+PASS: walk padding hair2 left1
+PASS: walk route cloak left1
+PASS: walk padding cloak left1
+PASS: walk route hood left1
+PASS: walk padding hood left1
+PASS: walk route leather left1
+PASS: walk padding leather left1
+PASS: walk route iron left1
+PASS: walk padding iron left1
+PASS: walk route sword left1
+PASS: walk padding sword left1
+PASS: walk route bow left1
+PASS: walk padding bow left1
+PASS: walk route effect left1
+PASS: hand grip alpha left1
+PASS: sword grip left1
+PASS: bow grip left1
+PASS: foot reference alpha left1
+PASS: foot reference alpha left1
+PASS: walk sword sparkle socket left1
+PASS: subpose atlas address up5
+PASS: subpose selection without logical phase change up5
+PASS: unique slot up1
+PASS: walk route base up1
+PASS: walk padding base up1
+PASS: walk route cloth up1
+PASS: walk padding cloth up1
+PASS: walk route skin up1
+PASS: walk padding skin up1
+PASS: walk route hair0 up1
+PASS: walk padding hair0 up1
+PASS: walk route hair1 up1
+PASS: walk padding hair1 up1
+PASS: walk route hair2 up1
+PASS: walk padding hair2 up1
+PASS: walk route cloak up1
+PASS: walk padding cloak up1
+PASS: walk route hood up1
+PASS: walk padding hood up1
+PASS: walk route leather up1
+PASS: walk padding leather up1
+PASS: walk route iron up1
+PASS: walk padding iron up1
+PASS: walk route sword up1
+PASS: walk padding sword up1
+PASS: walk route bow up1
+PASS: walk padding bow up1
+PASS: walk route effect up1
+PASS: hand grip alpha up1
+PASS: sword grip up1
+PASS: bow grip up1
+PASS: foot reference alpha up1
+PASS: foot reference alpha up1
+PASS: walk sword sparkle socket up1
+PASS: subpose atlas address right5
+PASS: subpose selection without logical phase change right5
+PASS: unique slot right1
+PASS: walk route base right1
+PASS: walk padding base right1
+PASS: walk route cloth right1
+PASS: walk padding cloth right1
+PASS: walk route skin right1
+PASS: walk padding skin right1
+PASS: walk route hair0 right1
+PASS: walk padding hair0 right1
+PASS: walk route hair1 right1
+PASS: walk padding hair1 right1
+PASS: walk route hair2 right1
+PASS: walk padding hair2 right1
+PASS: walk route cloak right1
+PASS: walk padding cloak right1
+PASS: walk route hood right1
+PASS: walk padding hood right1
+PASS: walk route leather right1
+PASS: walk padding leather right1
+PASS: walk route iron right1
+PASS: walk padding iron right1
+PASS: walk route sword right1
+PASS: walk padding sword right1
+PASS: walk route bow right1
+PASS: walk padding bow right1
+PASS: walk route effect right1
+PASS: hand grip alpha right1
+PASS: sword grip right1
+PASS: bow grip right1
+PASS: foot reference alpha right1
+PASS: foot reference alpha right1
+PASS: walk sword sparkle socket right1
+PASS: subpose atlas address down6
+PASS: subpose selection without logical phase change down6
+PASS: unique slot down1
+PASS: walk route base down1
+PASS: walk padding base down1
+PASS: walk route cloth down1
+PASS: walk padding cloth down1
+PASS: walk route skin down1
+PASS: walk padding skin down1
+PASS: walk route hair0 down1
+PASS: walk padding hair0 down1
+PASS: walk route hair1 down1
+PASS: walk padding hair1 down1
+PASS: walk route hair2 down1
+PASS: walk padding hair2 down1
+PASS: walk route cloak down1
+PASS: walk padding cloak down1
+PASS: walk route hood down1
+PASS: walk padding hood down1
+PASS: walk route leather down1
+PASS: walk padding leather down1
+PASS: walk route iron down1
+PASS: walk padding iron down1
+PASS: walk route sword down1
+PASS: walk padding sword down1
+PASS: walk route bow down1
+PASS: walk padding bow down1
+PASS: walk route effect down1
+PASS: hand grip alpha down1
+PASS: sword grip down1
+PASS: bow grip down1
+PASS: foot reference alpha down1
+PASS: foot reference alpha down1
+PASS: walk sword sparkle socket down1
+PASS: subpose atlas address left6
+PASS: subpose selection without logical phase change left6
+PASS: unique slot left1
+PASS: walk route base left1
+PASS: walk padding base left1
+PASS: walk route cloth left1
+PASS: walk padding cloth left1
+PASS: walk route skin left1
+PASS: walk padding skin left1
+PASS: walk route hair0 left1
+PASS: walk padding hair0 left1
+PASS: walk route hair1 left1
+PASS: walk padding hair1 left1
+PASS: walk route hair2 left1
+PASS: walk padding hair2 left1
+PASS: walk route cloak left1
+PASS: walk padding cloak left1
+PASS: walk route hood left1
+PASS: walk padding hood left1
+PASS: walk route leather left1
+PASS: walk padding leather left1
+PASS: walk route iron left1
+PASS: walk padding iron left1
+PASS: walk route sword left1
+PASS: walk padding sword left1
+PASS: walk route bow left1
+PASS: walk padding bow left1
+PASS: walk route effect left1
+PASS: hand grip alpha left1
+PASS: sword grip left1
+PASS: bow grip left1
+PASS: foot reference alpha left1
+PASS: foot reference alpha left1
+PASS: walk sword sparkle socket left1
+PASS: subpose atlas address up6
+PASS: subpose selection without logical phase change up6
+PASS: unique slot up1
+PASS: walk route base up1
+PASS: walk padding base up1
+PASS: walk route cloth up1
+PASS: walk padding cloth up1
+PASS: walk route skin up1
+PASS: walk padding skin up1
+PASS: walk route hair0 up1
+PASS: walk padding hair0 up1
+PASS: walk route hair1 up1
+PASS: walk padding hair1 up1
+PASS: walk route hair2 up1
+PASS: walk padding hair2 up1
+PASS: walk route cloak up1
+PASS: walk padding cloak up1
+PASS: walk route hood up1
+PASS: walk padding hood up1
+PASS: walk route leather up1
+PASS: walk padding leather up1
+PASS: walk route iron up1
+PASS: walk padding iron up1
+PASS: walk route sword up1
+PASS: walk padding sword up1
+PASS: walk route bow up1
+PASS: walk padding bow up1
+PASS: walk route effect up1
+PASS: hand grip alpha up1
+PASS: sword grip up1
+PASS: bow grip up1
+PASS: foot reference alpha up1
+PASS: foot reference alpha up1
+PASS: walk sword sparkle socket up1
+PASS: subpose atlas address right6
+PASS: subpose selection without logical phase change right6
+PASS: unique slot right1
+PASS: walk route base right1
+PASS: walk padding base right1
+PASS: walk route cloth right1
+PASS: walk padding cloth right1
+PASS: walk route skin right1
+PASS: walk padding skin right1
+PASS: walk route hair0 right1
+PASS: walk padding hair0 right1
+PASS: walk route hair1 right1
+PASS: walk padding hair1 right1
+PASS: walk route hair2 right1
+PASS: walk padding hair2 right1
+PASS: walk route cloak right1
+PASS: walk padding cloak right1
+PASS: walk route hood right1
+PASS: walk padding hood right1
+PASS: walk route leather right1
+PASS: walk padding leather right1
+PASS: walk route iron right1
+PASS: walk padding iron right1
+PASS: walk route sword right1
+PASS: walk padding sword right1
+PASS: walk route bow right1
+PASS: walk padding bow right1
+PASS: walk route effect right1
+PASS: hand grip alpha right1
+PASS: sword grip right1
+PASS: bow grip right1
+PASS: foot reference alpha right1
+PASS: foot reference alpha right1
+PASS: walk sword sparkle socket right1
+PASS: subpose atlas address down7
+PASS: subpose selection without logical phase change down7
+PASS: unique slot down1
+PASS: walk route base down1
+PASS: walk padding base down1
+PASS: walk route cloth down1
+PASS: walk padding cloth down1
+PASS: walk route skin down1
+PASS: walk padding skin down1
+PASS: walk route hair0 down1
+PASS: walk padding hair0 down1
+PASS: walk route hair1 down1
+PASS: walk padding hair1 down1
+PASS: walk route hair2 down1
+PASS: walk padding hair2 down1
+PASS: walk route cloak down1
+PASS: walk padding cloak down1
+PASS: walk route hood down1
+PASS: walk padding hood down1
+PASS: walk route leather down1
+PASS: walk padding leather down1
+PASS: walk route iron down1
+PASS: walk padding iron down1
+PASS: walk route sword down1
+PASS: walk padding sword down1
+PASS: walk route bow down1
+PASS: walk padding bow down1
+PASS: walk route effect down1
+PASS: hand grip alpha down1
+PASS: sword grip down1
+PASS: bow grip down1
+PASS: foot reference alpha down1
+PASS: foot reference alpha down1
+PASS: walk sword sparkle socket down1
+PASS: subpose atlas address left7
+PASS: subpose selection without logical phase change left7
+PASS: unique slot left1
+PASS: walk route base left1
+PASS: walk padding base left1
+PASS: walk route cloth left1
+PASS: walk padding cloth left1
+PASS: walk route skin left1
+PASS: walk padding skin left1
+PASS: walk route hair0 left1
+PASS: walk padding hair0 left1
+PASS: walk route hair1 left1
+PASS: walk padding hair1 left1
+PASS: walk route hair2 left1
+PASS: walk padding hair2 left1
+PASS: walk route cloak left1
+PASS: walk padding cloak left1
+PASS: walk route hood left1
+PASS: walk padding hood left1
+PASS: walk route leather left1
+PASS: walk padding leather left1
+PASS: walk route iron left1
+PASS: walk padding iron left1
+PASS: walk route sword left1
+PASS: walk padding sword left1
+PASS: walk route bow left1
+PASS: walk padding bow left1
+PASS: walk route effect left1
+PASS: hand grip alpha left1
+PASS: sword grip left1
+PASS: bow grip left1
+PASS: foot reference alpha left1
+PASS: foot reference alpha left1
+PASS: walk sword sparkle socket left1
+PASS: subpose atlas address up7
+PASS: subpose selection without logical phase change up7
+PASS: unique slot up1
+PASS: walk route base up1
+PASS: walk padding base up1
+PASS: walk route cloth up1
+PASS: walk padding cloth up1
+PASS: walk route skin up1
+PASS: walk padding skin up1
+PASS: walk route hair0 up1
+PASS: walk padding hair0 up1
+PASS: walk route hair1 up1
+PASS: walk padding hair1 up1
+PASS: walk route hair2 up1
+PASS: walk padding hair2 up1
+PASS: walk route cloak up1
+PASS: walk padding cloak up1
+PASS: walk route hood up1
+PASS: walk padding hood up1
+PASS: walk route leather up1
+PASS: walk padding leather up1
+PASS: walk route iron up1
+PASS: walk padding iron up1
+PASS: walk route sword up1
+PASS: walk padding sword up1
+PASS: walk route bow up1
+PASS: walk padding bow up1
+PASS: walk route effect up1
+PASS: hand grip alpha up1
+PASS: sword grip up1
+PASS: bow grip up1
+PASS: foot reference alpha up1
+PASS: foot reference alpha up1
+PASS: walk sword sparkle socket up1
+PASS: subpose atlas address right7
+PASS: subpose selection without logical phase change right7
+PASS: unique slot right1
+PASS: walk route base right1
+PASS: walk padding base right1
+PASS: walk route cloth right1
+PASS: walk padding cloth right1
+PASS: walk route skin right1
+PASS: walk padding skin right1
+PASS: walk route hair0 right1
+PASS: walk padding hair0 right1
+PASS: walk route hair1 right1
+PASS: walk padding hair1 right1
+PASS: walk route hair2 right1
+PASS: walk padding hair2 right1
+PASS: walk route cloak right1
+PASS: walk padding cloak right1
+PASS: walk route hood right1
+PASS: walk padding hood right1
+PASS: walk route leather right1
+PASS: walk padding leather right1
+PASS: walk route iron right1
+PASS: walk padding iron right1
+PASS: walk route sword right1
+PASS: walk padding sword right1
+PASS: walk route bow right1
+PASS: walk padding bow right1
+PASS: walk route effect right1
+PASS: hand grip alpha right1
+PASS: sword grip right1
+PASS: bow grip right1
+PASS: foot reference alpha right1
+PASS: foot reference alpha right1
+PASS: walk sword sparkle socket right1
+PASS: subpose atlas address down8
+PASS: subpose selection without logical phase change down8
+PASS: unique slot down2
+PASS: walk route base down2
+PASS: walk padding base down2
+PASS: walk route cloth down2
+PASS: walk padding cloth down2
+PASS: walk route skin down2
+PASS: walk padding skin down2
+PASS: walk route hair0 down2
+PASS: walk padding hair0 down2
+PASS: walk route hair1 down2
+PASS: walk padding hair1 down2
+PASS: walk route hair2 down2
+PASS: walk padding hair2 down2
+PASS: walk route cloak down2
+PASS: walk padding cloak down2
+PASS: walk route hood down2
+PASS: walk padding hood down2
+PASS: walk route leather down2
+PASS: walk padding leather down2
+PASS: walk route iron down2
+PASS: walk padding iron down2
+PASS: walk route sword down2
+PASS: walk padding sword down2
+PASS: walk route bow down2
+PASS: walk padding bow down2
+PASS: walk route effect down2
+PASS: hand grip alpha down2
+PASS: sword grip down2
+PASS: bow grip down2
+PASS: foot reference alpha down2
+PASS: foot reference alpha down2
+PASS: walk sword sparkle socket down2
+PASS: subpose atlas address left8
+PASS: subpose selection without logical phase change left8
+PASS: unique slot left2
+PASS: walk route base left2
+PASS: walk padding base left2
+PASS: walk route cloth left2
+PASS: walk padding cloth left2
+PASS: walk route skin left2
+PASS: walk padding skin left2
+PASS: walk route hair0 left2
+PASS: walk padding hair0 left2
+PASS: walk route hair1 left2
+PASS: walk padding hair1 left2
+PASS: walk route hair2 left2
+PASS: walk padding hair2 left2
+PASS: walk route cloak left2
+PASS: walk padding cloak left2
+PASS: walk route hood left2
+PASS: walk padding hood left2
+PASS: walk route leather left2
+PASS: walk padding leather left2
+PASS: walk route iron left2
+PASS: walk padding iron left2
+PASS: walk route sword left2
+PASS: walk padding sword left2
+PASS: walk route bow left2
+PASS: walk padding bow left2
+PASS: walk route effect left2
+PASS: hand grip alpha left2
+PASS: sword grip left2
+PASS: bow grip left2
+PASS: foot reference alpha left2
+PASS: foot reference alpha left2
+PASS: walk sword sparkle socket left2
+PASS: subpose atlas address up8
+PASS: subpose selection without logical phase change up8
+PASS: unique slot up2
+PASS: walk route base up2
+PASS: walk padding base up2
+PASS: walk route cloth up2
+PASS: walk padding cloth up2
+PASS: walk route skin up2
+PASS: walk padding skin up2
+PASS: walk route hair0 up2
+PASS: walk padding hair0 up2
+PASS: walk route hair1 up2
+PASS: walk padding hair1 up2
+PASS: walk route hair2 up2
+PASS: walk padding hair2 up2
+PASS: walk route cloak up2
+PASS: walk padding cloak up2
+PASS: walk route hood up2
+PASS: walk padding hood up2
+PASS: walk route leather up2
+PASS: walk padding leather up2
+PASS: walk route iron up2
+PASS: walk padding iron up2
+PASS: walk route sword up2
+PASS: walk padding sword up2
+PASS: walk route bow up2
+PASS: walk padding bow up2
+PASS: walk route effect up2
+PASS: hand grip alpha up2
+PASS: sword grip up2
+PASS: bow grip up2
+PASS: foot reference alpha up2
+PASS: foot reference alpha up2
+PASS: walk sword sparkle socket up2
+PASS: subpose atlas address right8
+PASS: subpose selection without logical phase change right8
+PASS: unique slot right2
+PASS: walk route base right2
+PASS: walk padding base right2
+PASS: walk route cloth right2
+PASS: walk padding cloth right2
+PASS: walk route skin right2
+PASS: walk padding skin right2
+PASS: walk route hair0 right2
+PASS: walk padding hair0 right2
+PASS: walk route hair1 right2
+PASS: walk padding hair1 right2
+PASS: walk route hair2 right2
+PASS: walk padding hair2 right2
+PASS: walk route cloak right2
+PASS: walk padding cloak right2
+PASS: walk route hood right2
+PASS: walk padding hood right2
+PASS: walk route leather right2
+PASS: walk padding leather right2
+PASS: walk route iron right2
+PASS: walk padding iron right2
+PASS: walk route sword right2
+PASS: walk padding sword right2
+PASS: walk route bow right2
+PASS: walk padding bow right2
+PASS: walk route effect right2
+PASS: hand grip alpha right2
+PASS: sword grip right2
+PASS: bow grip right2
+PASS: foot reference alpha right2
+PASS: foot reference alpha right2
+PASS: walk sword sparkle socket right2
+PASS: subpose atlas address down9
+PASS: subpose selection without logical phase change down9
+PASS: unique slot down2
+PASS: walk route base down2
+PASS: walk padding base down2
+PASS: walk route cloth down2
+PASS: walk padding cloth down2
+PASS: walk route skin down2
+PASS: walk padding skin down2
+PASS: walk route hair0 down2
+PASS: walk padding hair0 down2
+PASS: walk route hair1 down2
+PASS: walk padding hair1 down2
+PASS: walk route hair2 down2
+PASS: walk padding hair2 down2
+PASS: walk route cloak down2
+PASS: walk padding cloak down2
+PASS: walk route hood down2
+PASS: walk padding hood down2
+PASS: walk route leather down2
+PASS: walk padding leather down2
+PASS: walk route iron down2
+PASS: walk padding iron down2
+PASS: walk route sword down2
+PASS: walk padding sword down2
+PASS: walk route bow down2
+PASS: walk padding bow down2
+PASS: walk route effect down2
+PASS: hand grip alpha down2
+PASS: sword grip down2
+PASS: bow grip down2
+PASS: foot reference alpha down2
+PASS: foot reference alpha down2
+PASS: walk sword sparkle socket down2
+PASS: subpose atlas address left9
+PASS: subpose selection without logical phase change left9
+PASS: unique slot left2
+PASS: walk route base left2
+PASS: walk padding base left2
+PASS: walk route cloth left2
+PASS: walk padding cloth left2
+PASS: walk route skin left2
+PASS: walk padding skin left2
+PASS: walk route hair0 left2
+PASS: walk padding hair0 left2
+PASS: walk route hair1 left2
+PASS: walk padding hair1 left2
+PASS: walk route hair2 left2
+PASS: walk padding hair2 left2
+PASS: walk route cloak left2
+PASS: walk padding cloak left2
+PASS: walk route hood left2
+PASS: walk padding hood left2
+PASS: walk route leather left2
+PASS: walk padding leather left2
+PASS: walk route iron left2
+PASS: walk padding iron left2
+PASS: walk route sword left2
+PASS: walk padding sword left2
+PASS: walk route bow left2
+PASS: walk padding bow left2
+PASS: walk route effect left2
+PASS: hand grip alpha left2
+PASS: sword grip left2
+PASS: bow grip left2
+PASS: foot reference alpha left2
+PASS: foot reference alpha left2
+PASS: walk sword sparkle socket left2
+PASS: subpose atlas address up9
+PASS: subpose selection without logical phase change up9
+PASS: unique slot up2
+PASS: walk route base up2
+PASS: walk padding base up2
+PASS: walk route cloth up2
+PASS: walk padding cloth up2
+PASS: walk route skin up2
+PASS: walk padding skin up2
+PASS: walk route hair0 up2
+PASS: walk padding hair0 up2
+PASS: walk route hair1 up2
+PASS: walk padding hair1 up2
+PASS: walk route hair2 up2
+PASS: walk padding hair2 up2
+PASS: walk route cloak up2
+PASS: walk padding cloak up2
+PASS: walk route hood up2
+PASS: walk padding hood up2
+PASS: walk route leather up2
+PASS: walk padding leather up2
+PASS: walk route iron up2
+PASS: walk padding iron up2
+PASS: walk route sword up2
+PASS: walk padding sword up2
+PASS: walk route bow up2
+PASS: walk padding bow up2
+PASS: walk route effect up2
+PASS: hand grip alpha up2
+PASS: sword grip up2
+PASS: bow grip up2
+PASS: foot reference alpha up2
+PASS: foot reference alpha up2
+PASS: walk sword sparkle socket up2
+PASS: subpose atlas address right9
+PASS: subpose selection without logical phase change right9
+PASS: unique slot right2
+PASS: walk route base right2
+PASS: walk padding base right2
+PASS: walk route cloth right2
+PASS: walk padding cloth right2
+PASS: walk route skin right2
+PASS: walk padding skin right2
+PASS: walk route hair0 right2
+PASS: walk padding hair0 right2
+PASS: walk route hair1 right2
+PASS: walk padding hair1 right2
+PASS: walk route hair2 right2
+PASS: walk padding hair2 right2
+PASS: walk route cloak right2
+PASS: walk padding cloak right2
+PASS: walk route hood right2
+PASS: walk padding hood right2
+PASS: walk route leather right2
+PASS: walk padding leather right2
+PASS: walk route iron right2
+PASS: walk padding iron right2
+PASS: walk route sword right2
+PASS: walk padding sword right2
+PASS: walk route bow right2
+PASS: walk padding bow right2
+PASS: walk route effect right2
+PASS: hand grip alpha right2
+PASS: sword grip right2
+PASS: bow grip right2
+PASS: foot reference alpha right2
+PASS: foot reference alpha right2
+PASS: walk sword sparkle socket right2
+PASS: subpose atlas address down10
+PASS: subpose selection without logical phase change down10
+PASS: unique slot down2
+PASS: walk route base down2
+PASS: walk padding base down2
+PASS: walk route cloth down2
+PASS: walk padding cloth down2
+PASS: walk route skin down2
+PASS: walk padding skin down2
+PASS: walk route hair0 down2
+PASS: walk padding hair0 down2
+PASS: walk route hair1 down2
+PASS: walk padding hair1 down2
+PASS: walk route hair2 down2
+PASS: walk padding hair2 down2
+PASS: walk route cloak down2
+PASS: walk padding cloak down2
+PASS: walk route hood down2
+PASS: walk padding hood down2
+PASS: walk route leather down2
+PASS: walk padding leather down2
+PASS: walk route iron down2
+PASS: walk padding iron down2
+PASS: walk route sword down2
+PASS: walk padding sword down2
+PASS: walk route bow down2
+PASS: walk padding bow down2
+PASS: walk route effect down2
+PASS: hand grip alpha down2
+PASS: sword grip down2
+PASS: bow grip down2
+PASS: foot reference alpha down2
+PASS: foot reference alpha down2
+PASS: walk sword sparkle socket down2
+PASS: subpose atlas address left10
+PASS: subpose selection without logical phase change left10
+PASS: unique slot left2
+PASS: walk route base left2
+PASS: walk padding base left2
+PASS: walk route cloth left2
+PASS: walk padding cloth left2
+PASS: walk route skin left2
+PASS: walk padding skin left2
+PASS: walk route hair0 left2
+PASS: walk padding hair0 left2
+PASS: walk route hair1 left2
+PASS: walk padding hair1 left2
+PASS: walk route hair2 left2
+PASS: walk padding hair2 left2
+PASS: walk route cloak left2
+PASS: walk padding cloak left2
+PASS: walk route hood left2
+PASS: walk padding hood left2
+PASS: walk route leather left2
+PASS: walk padding leather left2
+PASS: walk route iron left2
+PASS: walk padding iron left2
+PASS: walk route sword left2
+PASS: walk padding sword left2
+PASS: walk route bow left2
+PASS: walk padding bow left2
+PASS: walk route effect left2
+PASS: hand grip alpha left2
+PASS: sword grip left2
+PASS: bow grip left2
+PASS: foot reference alpha left2
+PASS: foot reference alpha left2
+PASS: walk sword sparkle socket left2
+PASS: subpose atlas address up10
+PASS: subpose selection without logical phase change up10
+PASS: unique slot up2
+PASS: walk route base up2
+PASS: walk padding base up2
+PASS: walk route cloth up2
+PASS: walk padding cloth up2
+PASS: walk route skin up2
+PASS: walk padding skin up2
+PASS: walk route hair0 up2
+PASS: walk padding hair0 up2
+PASS: walk route hair1 up2
+PASS: walk padding hair1 up2
+PASS: walk route hair2 up2
+PASS: walk padding hair2 up2
+PASS: walk route cloak up2
+PASS: walk padding cloak up2
+PASS: walk route hood up2
+PASS: walk padding hood up2
+PASS: walk route leather up2
+PASS: walk padding leather up2
+PASS: walk route iron up2
+PASS: walk padding iron up2
+PASS: walk route sword up2
+PASS: walk padding sword up2
+PASS: walk route bow up2
+PASS: walk padding bow up2
+PASS: walk route effect up2
+PASS: hand grip alpha up2
+PASS: sword grip up2
+PASS: bow grip up2
+PASS: foot reference alpha up2
+PASS: foot reference alpha up2
+PASS: walk sword sparkle socket up2
+PASS: subpose atlas address right10
+PASS: subpose selection without logical phase change right10
+PASS: unique slot right2
+PASS: walk route base right2
+PASS: walk padding base right2
+PASS: walk route cloth right2
+PASS: walk padding cloth right2
+PASS: walk route skin right2
+PASS: walk padding skin right2
+PASS: walk route hair0 right2
+PASS: walk padding hair0 right2
+PASS: walk route hair1 right2
+PASS: walk padding hair1 right2
+PASS: walk route hair2 right2
+PASS: walk padding hair2 right2
+PASS: walk route cloak right2
+PASS: walk padding cloak right2
+PASS: walk route hood right2
+PASS: walk padding hood right2
+PASS: walk route leather right2
+PASS: walk padding leather right2
+PASS: walk route iron right2
+PASS: walk padding iron right2
+PASS: walk route sword right2
+PASS: walk padding sword right2
+PASS: walk route bow right2
+PASS: walk padding bow right2
+PASS: walk route effect right2
+PASS: hand grip alpha right2
+PASS: sword grip right2
+PASS: bow grip right2
+PASS: foot reference alpha right2
+PASS: foot reference alpha right2
+PASS: walk sword sparkle socket right2
+PASS: subpose atlas address down11
+PASS: subpose selection without logical phase change down11
+PASS: unique slot down2
+PASS: walk route base down2
+PASS: walk padding base down2
+PASS: walk route cloth down2
+PASS: walk padding cloth down2
+PASS: walk route skin down2
+PASS: walk padding skin down2
+PASS: walk route hair0 down2
+PASS: walk padding hair0 down2
+PASS: walk route hair1 down2
+PASS: walk padding hair1 down2
+PASS: walk route hair2 down2
+PASS: walk padding hair2 down2
+PASS: walk route cloak down2
+PASS: walk padding cloak down2
+PASS: walk route hood down2
+PASS: walk padding hood down2
+PASS: walk route leather down2
+PASS: walk padding leather down2
+PASS: walk route iron down2
+PASS: walk padding iron down2
+PASS: walk route sword down2
+PASS: walk padding sword down2
+PASS: walk route bow down2
+PASS: walk padding bow down2
+PASS: walk route effect down2
+PASS: hand grip alpha down2
+PASS: sword grip down2
+PASS: bow grip down2
+PASS: foot reference alpha down2
+PASS: foot reference alpha down2
+PASS: walk sword sparkle socket down2
+PASS: subpose atlas address left11
+PASS: subpose selection without logical phase change left11
+PASS: unique slot left2
+PASS: walk route base left2
+PASS: walk padding base left2
+PASS: walk route cloth left2
+PASS: walk padding cloth left2
+PASS: walk route skin left2
+PASS: walk padding skin left2
+PASS: walk route hair0 left2
+PASS: walk padding hair0 left2
+PASS: walk route hair1 left2
+PASS: walk padding hair1 left2
+PASS: walk route hair2 left2
+PASS: walk padding hair2 left2
+PASS: walk route cloak left2
+PASS: walk padding cloak left2
+PASS: walk route hood left2
+PASS: walk padding hood left2
+PASS: walk route leather left2
+PASS: walk padding leather left2
+PASS: walk route iron left2
+PASS: walk padding iron left2
+PASS: walk route sword left2
+PASS: walk padding sword left2
+PASS: walk route bow left2
+PASS: walk padding bow left2
+PASS: walk route effect left2
+PASS: hand grip alpha left2
+PASS: sword grip left2
+PASS: bow grip left2
+PASS: foot reference alpha left2
+PASS: foot reference alpha left2
+PASS: walk sword sparkle socket left2
+PASS: subpose atlas address up11
+PASS: subpose selection without logical phase change up11
+PASS: unique slot up2
+PASS: walk route base up2
+PASS: walk padding base up2
+PASS: walk route cloth up2
+PASS: walk padding cloth up2
+PASS: walk route skin up2
+PASS: walk padding skin up2
+PASS: walk route hair0 up2
+PASS: walk padding hair0 up2
+PASS: walk route hair1 up2
+PASS: walk padding hair1 up2
+PASS: walk route hair2 up2
+PASS: walk padding hair2 up2
+PASS: walk route cloak up2
+PASS: walk padding cloak up2
+PASS: walk route hood up2
+PASS: walk padding hood up2
+PASS: walk route leather up2
+PASS: walk padding leather up2
+PASS: walk route iron up2
+PASS: walk padding iron up2
+PASS: walk route sword up2
+PASS: walk padding sword up2
+PASS: walk route bow up2
+PASS: walk padding bow up2
+PASS: walk route effect up2
+PASS: hand grip alpha up2
+PASS: sword grip up2
+PASS: bow grip up2
+PASS: foot reference alpha up2
+PASS: foot reference alpha up2
+PASS: walk sword sparkle socket up2
+PASS: subpose atlas address right11
+PASS: subpose selection without logical phase change right11
+PASS: unique slot right2
+PASS: walk route base right2
+PASS: walk padding base right2
+PASS: walk route cloth right2
+PASS: walk padding cloth right2
+PASS: walk route skin right2
+PASS: walk padding skin right2
+PASS: walk route hair0 right2
+PASS: walk padding hair0 right2
+PASS: walk route hair1 right2
+PASS: walk padding hair1 right2
+PASS: walk route hair2 right2
+PASS: walk padding hair2 right2
+PASS: walk route cloak right2
+PASS: walk padding cloak right2
+PASS: walk route hood right2
+PASS: walk padding hood right2
+PASS: walk route leather right2
+PASS: walk padding leather right2
+PASS: walk route iron right2
+PASS: walk padding iron right2
+PASS: walk route sword right2
+PASS: walk padding sword right2
+PASS: walk route bow right2
+PASS: walk padding bow right2
+PASS: walk route effect right2
+PASS: hand grip alpha right2
+PASS: sword grip right2
+PASS: bow grip right2
+PASS: foot reference alpha right2
+PASS: foot reference alpha right2
+PASS: walk sword sparkle socket right2
+PASS: subpose atlas address down12
+PASS: subpose selection without logical phase change down12
+PASS: unique slot down3
+PASS: walk route base down3
+PASS: walk padding base down3
+PASS: walk route cloth down3
+PASS: walk padding cloth down3
+PASS: walk route skin down3
+PASS: walk padding skin down3
+PASS: walk route hair0 down3
+PASS: walk padding hair0 down3
+PASS: walk route hair1 down3
+PASS: walk padding hair1 down3
+PASS: walk route hair2 down3
+PASS: walk padding hair2 down3
+PASS: walk route cloak down3
+PASS: walk padding cloak down3
+PASS: walk route hood down3
+PASS: walk padding hood down3
+PASS: walk route leather down3
+PASS: walk padding leather down3
+PASS: walk route iron down3
+PASS: walk padding iron down3
+PASS: walk route sword down3
+PASS: walk padding sword down3
+PASS: walk route bow down3
+PASS: walk padding bow down3
+PASS: walk route effect down3
+PASS: hand grip alpha down3
+PASS: sword grip down3
+PASS: bow grip down3
+PASS: foot reference alpha down3
+PASS: foot reference alpha down3
+PASS: walk sword sparkle socket down3
+PASS: subpose atlas address left12
+PASS: subpose selection without logical phase change left12
+PASS: unique slot left3
+PASS: walk route base left3
+PASS: walk padding base left3
+PASS: walk route cloth left3
+PASS: walk padding cloth left3
+PASS: walk route skin left3
+PASS: walk padding skin left3
+PASS: walk route hair0 left3
+PASS: walk padding hair0 left3
+PASS: walk route hair1 left3
+PASS: walk padding hair1 left3
+PASS: walk route hair2 left3
+PASS: walk padding hair2 left3
+PASS: walk route cloak left3
+PASS: walk padding cloak left3
+PASS: walk route hood left3
+PASS: walk padding hood left3
+PASS: walk route leather left3
+PASS: walk padding leather left3
+PASS: walk route iron left3
+PASS: walk padding iron left3
+PASS: walk route sword left3
+PASS: walk padding sword left3
+PASS: walk route bow left3
+PASS: walk padding bow left3
+PASS: walk route effect left3
+PASS: hand grip alpha left3
+PASS: sword grip left3
+PASS: bow grip left3
+PASS: foot reference alpha left3
+PASS: foot reference alpha left3
+PASS: walk sword sparkle socket left3
+PASS: subpose atlas address up12
+PASS: subpose selection without logical phase change up12
+PASS: unique slot up3
+PASS: walk route base up3
+PASS: walk padding base up3
+PASS: walk route cloth up3
+PASS: walk padding cloth up3
+PASS: walk route skin up3
+PASS: walk padding skin up3
+PASS: walk route hair0 up3
+PASS: walk padding hair0 up3
+PASS: walk route hair1 up3
+PASS: walk padding hair1 up3
+PASS: walk route hair2 up3
+PASS: walk padding hair2 up3
+PASS: walk route cloak up3
+PASS: walk padding cloak up3
+PASS: walk route hood up3
+PASS: walk padding hood up3
+PASS: walk route leather up3
+PASS: walk padding leather up3
+PASS: walk route iron up3
+PASS: walk padding iron up3
+PASS: walk route sword up3
+PASS: walk padding sword up3
+PASS: walk route bow up3
+PASS: walk padding bow up3
+PASS: walk route effect up3
+PASS: hand grip alpha up3
+PASS: sword grip up3
+PASS: bow grip up3
+PASS: foot reference alpha up3
+PASS: foot reference alpha up3
+PASS: walk sword sparkle socket up3
+PASS: subpose atlas address right12
+PASS: subpose selection without logical phase change right12
+PASS: unique slot right3
+PASS: walk route base right3
+PASS: walk padding base right3
+PASS: walk route cloth right3
+PASS: walk padding cloth right3
+PASS: walk route skin right3
+PASS: walk padding skin right3
+PASS: walk route hair0 right3
+PASS: walk padding hair0 right3
+PASS: walk route hair1 right3
+PASS: walk padding hair1 right3
+PASS: walk route hair2 right3
+PASS: walk padding hair2 right3
+PASS: walk route cloak right3
+PASS: walk padding cloak right3
+PASS: walk route hood right3
+PASS: walk padding hood right3
+PASS: walk route leather right3
+PASS: walk padding leather right3
+PASS: walk route iron right3
+PASS: walk padding iron right3
+PASS: walk route sword right3
+PASS: walk padding sword right3
+PASS: walk route bow right3
+PASS: walk padding bow right3
+PASS: walk route effect right3
+PASS: hand grip alpha right3
+PASS: sword grip right3
+PASS: bow grip right3
+PASS: foot reference alpha right3
+PASS: foot reference alpha right3
+PASS: walk sword sparkle socket right3
+PASS: subpose atlas address down13
+PASS: subpose selection without logical phase change down13
+PASS: unique slot down3
+PASS: walk route base down3
+PASS: walk padding base down3
+PASS: walk route cloth down3
+PASS: walk padding cloth down3
+PASS: walk route skin down3
+PASS: walk padding skin down3
+PASS: walk route hair0 down3
+PASS: walk padding hair0 down3
+PASS: walk route hair1 down3
+PASS: walk padding hair1 down3
+PASS: walk route hair2 down3
+PASS: walk padding hair2 down3
+PASS: walk route cloak down3
+PASS: walk padding cloak down3
+PASS: walk route hood down3
+PASS: walk padding hood down3
+PASS: walk route leather down3
+PASS: walk padding leather down3
+PASS: walk route iron down3
+PASS: walk padding iron down3
+PASS: walk route sword down3
+PASS: walk padding sword down3
+PASS: walk route bow down3
+PASS: walk padding bow down3
+PASS: walk route effect down3
+PASS: hand grip alpha down3
+PASS: sword grip down3
+PASS: bow grip down3
+PASS: foot reference alpha down3
+PASS: foot reference alpha down3
+PASS: walk sword sparkle socket down3
+PASS: subpose atlas address left13
+PASS: subpose selection without logical phase change left13
+PASS: unique slot left3
+PASS: walk route base left3
+PASS: walk padding base left3
+PASS: walk route cloth left3
+PASS: walk padding cloth left3
+PASS: walk route skin left3
+PASS: walk padding skin left3
+PASS: walk route hair0 left3
+PASS: walk padding hair0 left3
+PASS: walk route hair1 left3
+PASS: walk padding hair1 left3
+PASS: walk route hair2 left3
+PASS: walk padding hair2 left3
+PASS: walk route cloak left3
+PASS: walk padding cloak left3
+PASS: walk route hood left3
+PASS: walk padding hood left3
+PASS: walk route leather left3
+PASS: walk padding leather left3
+PASS: walk route iron left3
+PASS: walk padding iron left3
+PASS: walk route sword left3
+PASS: walk padding sword left3
+PASS: walk route bow left3
+PASS: walk padding bow left3
+PASS: walk route effect left3
+PASS: hand grip alpha left3
+PASS: sword grip left3
+PASS: bow grip left3
+PASS: foot reference alpha left3
+PASS: foot reference alpha left3
+PASS: walk sword sparkle socket left3
+PASS: subpose atlas address up13
+PASS: subpose selection without logical phase change up13
+PASS: unique slot up3
+PASS: walk route base up3
+PASS: walk padding base up3
+PASS: walk route cloth up3
+PASS: walk padding cloth up3
+PASS: walk route skin up3
+PASS: walk padding skin up3
+PASS: walk route hair0 up3
+PASS: walk padding hair0 up3
+PASS: walk route hair1 up3
+PASS: walk padding hair1 up3
+PASS: walk route hair2 up3
+PASS: walk padding hair2 up3
+PASS: walk route cloak up3
+PASS: walk padding cloak up3
+PASS: walk route hood up3
+PASS: walk padding hood up3
+PASS: walk route leather up3
+PASS: walk padding leather up3
+PASS: walk route iron up3
+PASS: walk padding iron up3
+PASS: walk route sword up3
+PASS: walk padding sword up3
+PASS: walk route bow up3
+PASS: walk padding bow up3
+PASS: walk route effect up3
+PASS: hand grip alpha up3
+PASS: sword grip up3
+PASS: bow grip up3
+PASS: foot reference alpha up3
+PASS: foot reference alpha up3
+PASS: walk sword sparkle socket up3
+PASS: subpose atlas address right13
+PASS: subpose selection without logical phase change right13
+PASS: unique slot right3
+PASS: walk route base right3
+PASS: walk padding base right3
+PASS: walk route cloth right3
+PASS: walk padding cloth right3
+PASS: walk route skin right3
+PASS: walk padding skin right3
+PASS: walk route hair0 right3
+PASS: walk padding hair0 right3
+PASS: walk route hair1 right3
+PASS: walk padding hair1 right3
+PASS: walk route hair2 right3
+PASS: walk padding hair2 right3
+PASS: walk route cloak right3
+PASS: walk padding cloak right3
+PASS: walk route hood right3
+PASS: walk padding hood right3
+PASS: walk route leather right3
+PASS: walk padding leather right3
+PASS: walk route iron right3
+PASS: walk padding iron right3
+PASS: walk route sword right3
+PASS: walk padding sword right3
+PASS: walk route bow right3
+PASS: walk padding bow right3
+PASS: walk route effect right3
+PASS: hand grip alpha right3
+PASS: sword grip right3
+PASS: bow grip right3
+PASS: foot reference alpha right3
+PASS: foot reference alpha right3
+PASS: walk sword sparkle socket right3
+PASS: subpose atlas address down14
+PASS: subpose selection without logical phase change down14
+PASS: unique slot down3
+PASS: walk route base down3
+PASS: walk padding base down3
+PASS: walk route cloth down3
+PASS: walk padding cloth down3
+PASS: walk route skin down3
+PASS: walk padding skin down3
+PASS: walk route hair0 down3
+PASS: walk padding hair0 down3
+PASS: walk route hair1 down3
+PASS: walk padding hair1 down3
+PASS: walk route hair2 down3
+PASS: walk padding hair2 down3
+PASS: walk route cloak down3
+PASS: walk padding cloak down3
+PASS: walk route hood down3
+PASS: walk padding hood down3
+PASS: walk route leather down3
+PASS: walk padding leather down3
+PASS: walk route iron down3
+PASS: walk padding iron down3
+PASS: walk route sword down3
+PASS: walk padding sword down3
+PASS: walk route bow down3
+PASS: walk padding bow down3
+PASS: walk route effect down3
+PASS: hand grip alpha down3
+PASS: sword grip down3
+PASS: bow grip down3
+PASS: foot reference alpha down3
+PASS: foot reference alpha down3
+PASS: walk sword sparkle socket down3
+PASS: subpose atlas address left14
+PASS: subpose selection without logical phase change left14
+PASS: unique slot left3
+PASS: walk route base left3
+PASS: walk padding base left3
+PASS: walk route cloth left3
+PASS: walk padding cloth left3
+PASS: walk route skin left3
+PASS: walk padding skin left3
+PASS: walk route hair0 left3
+PASS: walk padding hair0 left3
+PASS: walk route hair1 left3
+PASS: walk padding hair1 left3
+PASS: walk route hair2 left3
+PASS: walk padding hair2 left3
+PASS: walk route cloak left3
+PASS: walk padding cloak left3
+PASS: walk route hood left3
+PASS: walk padding hood left3
+PASS: walk route leather left3
+PASS: walk padding leather left3
+PASS: walk route iron left3
+PASS: walk padding iron left3
+PASS: walk route sword left3
+PASS: walk padding sword left3
+PASS: walk route bow left3
+PASS: walk padding bow left3
+PASS: walk route effect left3
+PASS: hand grip alpha left3
+PASS: sword grip left3
+PASS: bow grip left3
+PASS: foot reference alpha left3
+PASS: foot reference alpha left3
+PASS: walk sword sparkle socket left3
+PASS: subpose atlas address up14
+PASS: subpose selection without logical phase change up14
+PASS: unique slot up3
+PASS: walk route base up3
+PASS: walk padding base up3
+PASS: walk route cloth up3
+PASS: walk padding cloth up3
+PASS: walk route skin up3
+PASS: walk padding skin up3
+PASS: walk route hair0 up3
+PASS: walk padding hair0 up3
+PASS: walk route hair1 up3
+PASS: walk padding hair1 up3
+PASS: walk route hair2 up3
+PASS: walk padding hair2 up3
+PASS: walk route cloak up3
+PASS: walk padding cloak up3
+PASS: walk route hood up3
+PASS: walk padding hood up3
+PASS: walk route leather up3
+PASS: walk padding leather up3
+PASS: walk route iron up3
+PASS: walk padding iron up3
+PASS: walk route sword up3
+PASS: walk padding sword up3
+PASS: walk route bow up3
+PASS: walk padding bow up3
+PASS: walk route effect up3
+PASS: hand grip alpha up3
+PASS: sword grip up3
+PASS: bow grip up3
+PASS: foot reference alpha up3
+PASS: foot reference alpha up3
+PASS: walk sword sparkle socket up3
+PASS: subpose atlas address right14
+PASS: subpose selection without logical phase change right14
+PASS: unique slot right3
+PASS: walk route base right3
+PASS: walk padding base right3
+PASS: walk route cloth right3
+PASS: walk padding cloth right3
+PASS: walk route skin right3
+PASS: walk padding skin right3
+PASS: walk route hair0 right3
+PASS: walk padding hair0 right3
+PASS: walk route hair1 right3
+PASS: walk padding hair1 right3
+PASS: walk route hair2 right3
+PASS: walk padding hair2 right3
+PASS: walk route cloak right3
+PASS: walk padding cloak right3
+PASS: walk route hood right3
+PASS: walk padding hood right3
+PASS: walk route leather right3
+PASS: walk padding leather right3
+PASS: walk route iron right3
+PASS: walk padding iron right3
+PASS: walk route sword right3
+PASS: walk padding sword right3
+PASS: walk route bow right3
+PASS: walk padding bow right3
+PASS: walk route effect right3
+PASS: hand grip alpha right3
+PASS: sword grip right3
+PASS: bow grip right3
+PASS: foot reference alpha right3
+PASS: foot reference alpha right3
+PASS: walk sword sparkle socket right3
+PASS: subpose atlas address down15
+PASS: subpose selection without logical phase change down15
+PASS: unique slot down3
+PASS: walk route base down3
+PASS: walk padding base down3
+PASS: walk route cloth down3
+PASS: walk padding cloth down3
+PASS: walk route skin down3
+PASS: walk padding skin down3
+PASS: walk route hair0 down3
+PASS: walk padding hair0 down3
+PASS: walk route hair1 down3
+PASS: walk padding hair1 down3
+PASS: walk route hair2 down3
+PASS: walk padding hair2 down3
+PASS: walk route cloak down3
+PASS: walk padding cloak down3
+PASS: walk route hood down3
+PASS: walk padding hood down3
+PASS: walk route leather down3
+PASS: walk padding leather down3
+PASS: walk route iron down3
+PASS: walk padding iron down3
+PASS: walk route sword down3
+PASS: walk padding sword down3
+PASS: walk route bow down3
+PASS: walk padding bow down3
+PASS: walk route effect down3
+PASS: hand grip alpha down3
+PASS: sword grip down3
+PASS: bow grip down3
+PASS: foot reference alpha down3
+PASS: foot reference alpha down3
+PASS: walk sword sparkle socket down3
+PASS: subpose atlas address left15
+PASS: subpose selection without logical phase change left15
+PASS: unique slot left3
+PASS: walk route base left3
+PASS: walk padding base left3
+PASS: walk route cloth left3
+PASS: walk padding cloth left3
+PASS: walk route skin left3
+PASS: walk padding skin left3
+PASS: walk route hair0 left3
+PASS: walk padding hair0 left3
+PASS: walk route hair1 left3
+PASS: walk padding hair1 left3
+PASS: walk route hair2 left3
+PASS: walk padding hair2 left3
+PASS: walk route cloak left3
+PASS: walk padding cloak left3
+PASS: walk route hood left3
+PASS: walk padding hood left3
+PASS: walk route leather left3
+PASS: walk padding leather left3
+PASS: walk route iron left3
+PASS: walk padding iron left3
+PASS: walk route sword left3
+PASS: walk padding sword left3
+PASS: walk route bow left3
+PASS: walk padding bow left3
+PASS: walk route effect left3
+PASS: hand grip alpha left3
+PASS: sword grip left3
+PASS: bow grip left3
+PASS: foot reference alpha left3
+PASS: foot reference alpha left3
+PASS: walk sword sparkle socket left3
+PASS: subpose atlas address up15
+PASS: subpose selection without logical phase change up15
+PASS: unique slot up3
+PASS: walk route base up3
+PASS: walk padding base up3
+PASS: walk route cloth up3
+PASS: walk padding cloth up3
+PASS: walk route skin up3
+PASS: walk padding skin up3
+PASS: walk route hair0 up3
+PASS: walk padding hair0 up3
+PASS: walk route hair1 up3
+PASS: walk padding hair1 up3
+PASS: walk route hair2 up3
+PASS: walk padding hair2 up3
+PASS: walk route cloak up3
+PASS: walk padding cloak up3
+PASS: walk route hood up3
+PASS: walk padding hood up3
+PASS: walk route leather up3
+PASS: walk padding leather up3
+PASS: walk route iron up3
+PASS: walk padding iron up3
+PASS: walk route sword up3
+PASS: walk padding sword up3
+PASS: walk route bow up3
+PASS: walk padding bow up3
+PASS: walk route effect up3
+PASS: hand grip alpha up3
+PASS: sword grip up3
+PASS: bow grip up3
+PASS: foot reference alpha up3
+PASS: foot reference alpha up3
+PASS: walk sword sparkle socket up3
+PASS: subpose atlas address right15
+PASS: subpose selection without logical phase change right15
+PASS: unique slot right3
+PASS: walk route base right3
+PASS: walk padding base right3
+PASS: walk route cloth right3
+PASS: walk padding cloth right3
+PASS: walk route skin right3
+PASS: walk padding skin right3
+PASS: walk route hair0 right3
+PASS: walk padding hair0 right3
+PASS: walk route hair1 right3
+PASS: walk padding hair1 right3
+PASS: walk route hair2 right3
+PASS: walk padding hair2 right3
+PASS: walk route cloak right3
+PASS: walk padding cloak right3
+PASS: walk route hood right3
+PASS: walk padding hood right3
+PASS: walk route leather right3
+PASS: walk padding leather right3
+PASS: walk route iron right3
+PASS: walk padding iron right3
+PASS: walk route sword right3
+PASS: walk padding sword right3
+PASS: walk route bow right3
+PASS: walk padding bow right3
+PASS: walk route effect right3
+PASS: hand grip alpha right3
+PASS: sword grip right3
+PASS: bow grip right3
+PASS: foot reference alpha right3
+PASS: foot reference alpha right3
+PASS: walk sword sparkle socket right3
+PASS: subpose atlas address down16
+PASS: subpose selection without logical phase change down16
+PASS: unique slot down4
+PASS: walk route base down4
+PASS: walk padding base down4
+PASS: walk route cloth down4
+PASS: walk padding cloth down4
+PASS: walk route skin down4
+PASS: walk padding skin down4
+PASS: walk route hair0 down4
+PASS: walk padding hair0 down4
+PASS: walk route hair1 down4
+PASS: walk padding hair1 down4
+PASS: walk route hair2 down4
+PASS: walk padding hair2 down4
+PASS: walk route cloak down4
+PASS: walk padding cloak down4
+PASS: walk route hood down4
+PASS: walk padding hood down4
+PASS: walk route leather down4
+PASS: walk padding leather down4
+PASS: walk route iron down4
+PASS: walk padding iron down4
+PASS: walk route sword down4
+PASS: walk padding sword down4
+PASS: walk route bow down4
+PASS: walk padding bow down4
+PASS: walk route effect down4
+PASS: hand grip alpha down4
+PASS: sword grip down4
+PASS: bow grip down4
+PASS: foot reference alpha down4
+PASS: foot reference alpha down4
+PASS: walk sword sparkle socket down4
+PASS: subpose atlas address left16
+PASS: subpose selection without logical phase change left16
+PASS: unique slot left4
+PASS: walk route base left4
+PASS: walk padding base left4
+PASS: walk route cloth left4
+PASS: walk padding cloth left4
+PASS: walk route skin left4
+PASS: walk padding skin left4
+PASS: walk route hair0 left4
+PASS: walk padding hair0 left4
+PASS: walk route hair1 left4
+PASS: walk padding hair1 left4
+PASS: walk route hair2 left4
+PASS: walk padding hair2 left4
+PASS: walk route cloak left4
+PASS: walk padding cloak left4
+PASS: walk route hood left4
+PASS: walk padding hood left4
+PASS: walk route leather left4
+PASS: walk padding leather left4
+PASS: walk route iron left4
+PASS: walk padding iron left4
+PASS: walk route sword left4
+PASS: walk padding sword left4
+PASS: walk route bow left4
+PASS: walk padding bow left4
+PASS: walk route effect left4
+PASS: hand grip alpha left4
+PASS: sword grip left4
+PASS: bow grip left4
+PASS: foot reference alpha left4
+PASS: foot reference alpha left4
+PASS: walk sword sparkle socket left4
+PASS: subpose atlas address up16
+PASS: subpose selection without logical phase change up16
+PASS: unique slot up4
+PASS: walk route base up4
+PASS: walk padding base up4
+PASS: walk route cloth up4
+PASS: walk padding cloth up4
+PASS: walk route skin up4
+PASS: walk padding skin up4
+PASS: walk route hair0 up4
+PASS: walk padding hair0 up4
+PASS: walk route hair1 up4
+PASS: walk padding hair1 up4
+PASS: walk route hair2 up4
+PASS: walk padding hair2 up4
+PASS: walk route cloak up4
+PASS: walk padding cloak up4
+PASS: walk route hood up4
+PASS: walk padding hood up4
+PASS: walk route leather up4
+PASS: walk padding leather up4
+PASS: walk route iron up4
+PASS: walk padding iron up4
+PASS: walk route sword up4
+PASS: walk padding sword up4
+PASS: walk route bow up4
+PASS: walk padding bow up4
+PASS: walk route effect up4
+PASS: hand grip alpha up4
+PASS: sword grip up4
+PASS: bow grip up4
+PASS: foot reference alpha up4
+PASS: foot reference alpha up4
+PASS: walk sword sparkle socket up4
+PASS: subpose atlas address right16
+PASS: subpose selection without logical phase change right16
+PASS: unique slot right4
+PASS: walk route base right4
+PASS: walk padding base right4
+PASS: walk route cloth right4
+PASS: walk padding cloth right4
+PASS: walk route skin right4
+PASS: walk padding skin right4
+PASS: walk route hair0 right4
+PASS: walk padding hair0 right4
+PASS: walk route hair1 right4
+PASS: walk padding hair1 right4
+PASS: walk route hair2 right4
+PASS: walk padding hair2 right4
+PASS: walk route cloak right4
+PASS: walk padding cloak right4
+PASS: walk route hood right4
+PASS: walk padding hood right4
+PASS: walk route leather right4
+PASS: walk padding leather right4
+PASS: walk route iron right4
+PASS: walk padding iron right4
+PASS: walk route sword right4
+PASS: walk padding sword right4
+PASS: walk route bow right4
+PASS: walk padding bow right4
+PASS: walk route effect right4
+PASS: hand grip alpha right4
+PASS: sword grip right4
+PASS: bow grip right4
+PASS: foot reference alpha right4
+PASS: foot reference alpha right4
+PASS: walk sword sparkle socket right4
+PASS: subpose atlas address down17
+PASS: subpose selection without logical phase change down17
+PASS: unique slot down4
+PASS: walk route base down4
+PASS: walk padding base down4
+PASS: walk route cloth down4
+PASS: walk padding cloth down4
+PASS: walk route skin down4
+PASS: walk padding skin down4
+PASS: walk route hair0 down4
+PASS: walk padding hair0 down4
+PASS: walk route hair1 down4
+PASS: walk padding hair1 down4
+PASS: walk route hair2 down4
+PASS: walk padding hair2 down4
+PASS: walk route cloak down4
+PASS: walk padding cloak down4
+PASS: walk route hood down4
+PASS: walk padding hood down4
+PASS: walk route leather down4
+PASS: walk padding leather down4
+PASS: walk route iron down4
+PASS: walk padding iron down4
+PASS: walk route sword down4
+PASS: walk padding sword down4
+PASS: walk route bow down4
+PASS: walk padding bow down4
+PASS: walk route effect down4
+PASS: hand grip alpha down4
+PASS: sword grip down4
+PASS: bow grip down4
+PASS: foot reference alpha down4
+PASS: foot reference alpha down4
+PASS: walk sword sparkle socket down4
+PASS: subpose atlas address left17
+PASS: subpose selection without logical phase change left17
+PASS: unique slot left4
+PASS: walk route base left4
+PASS: walk padding base left4
+PASS: walk route cloth left4
+PASS: walk padding cloth left4
+PASS: walk route skin left4
+PASS: walk padding skin left4
+PASS: walk route hair0 left4
+PASS: walk padding hair0 left4
+PASS: walk route hair1 left4
+PASS: walk padding hair1 left4
+PASS: walk route hair2 left4
+PASS: walk padding hair2 left4
+PASS: walk route cloak left4
+PASS: walk padding cloak left4
+PASS: walk route hood left4
+PASS: walk padding hood left4
+PASS: walk route leather left4
+PASS: walk padding leather left4
+PASS: walk route iron left4
+PASS: walk padding iron left4
+PASS: walk route sword left4
+PASS: walk padding sword left4
+PASS: walk route bow left4
+PASS: walk padding bow left4
+PASS: walk route effect left4
+PASS: hand grip alpha left4
+PASS: sword grip left4
+PASS: bow grip left4
+PASS: foot reference alpha left4
+PASS: foot reference alpha left4
+PASS: walk sword sparkle socket left4
+PASS: subpose atlas address up17
+PASS: subpose selection without logical phase change up17
+PASS: unique slot up4
+PASS: walk route base up4
+PASS: walk padding base up4
+PASS: walk route cloth up4
+PASS: walk padding cloth up4
+PASS: walk route skin up4
+PASS: walk padding skin up4
+PASS: walk route hair0 up4
+PASS: walk padding hair0 up4
+PASS: walk route hair1 up4
+PASS: walk padding hair1 up4
+PASS: walk route hair2 up4
+PASS: walk padding hair2 up4
+PASS: walk route cloak up4
+PASS: walk padding cloak up4
+PASS: walk route hood up4
+PASS: walk padding hood up4
+PASS: walk route leather up4
+PASS: walk padding leather up4
+PASS: walk route iron up4
+PASS: walk padding iron up4
+PASS: walk route sword up4
+PASS: walk padding sword up4
+PASS: walk route bow up4
+PASS: walk padding bow up4
+PASS: walk route effect up4
+PASS: hand grip alpha up4
+PASS: sword grip up4
+PASS: bow grip up4
+PASS: foot reference alpha up4
+PASS: foot reference alpha up4
+PASS: walk sword sparkle socket up4
+PASS: subpose atlas address right17
+PASS: subpose selection without logical phase change right17
+PASS: unique slot right4
+PASS: walk route base right4
+PASS: walk padding base right4
+PASS: walk route cloth right4
+PASS: walk padding cloth right4
+PASS: walk route skin right4
+PASS: walk padding skin right4
+PASS: walk route hair0 right4
+PASS: walk padding hair0 right4
+PASS: walk route hair1 right4
+PASS: walk padding hair1 right4
+PASS: walk route hair2 right4
+PASS: walk padding hair2 right4
+PASS: walk route cloak right4
+PASS: walk padding cloak right4
+PASS: walk route hood right4
+PASS: walk padding hood right4
+PASS: walk route leather right4
+PASS: walk padding leather right4
+PASS: walk route iron right4
+PASS: walk padding iron right4
+PASS: walk route sword right4
+PASS: walk padding sword right4
+PASS: walk route bow right4
+PASS: walk padding bow right4
+PASS: walk route effect right4
+PASS: hand grip alpha right4
+PASS: sword grip right4
+PASS: bow grip right4
+PASS: foot reference alpha right4
+PASS: foot reference alpha right4
+PASS: walk sword sparkle socket right4
+PASS: subpose atlas address down18
+PASS: subpose selection without logical phase change down18
+PASS: unique slot down4
+PASS: walk route base down4
+PASS: walk padding base down4
+PASS: walk route cloth down4
+PASS: walk padding cloth down4
+PASS: walk route skin down4
+PASS: walk padding skin down4
+PASS: walk route hair0 down4
+PASS: walk padding hair0 down4
+PASS: walk route hair1 down4
+PASS: walk padding hair1 down4
+PASS: walk route hair2 down4
+PASS: walk padding hair2 down4
+PASS: walk route cloak down4
+PASS: walk padding cloak down4
+PASS: walk route hood down4
+PASS: walk padding hood down4
+PASS: walk route leather down4
+PASS: walk padding leather down4
+PASS: walk route iron down4
+PASS: walk padding iron down4
+PASS: walk route sword down4
+PASS: walk padding sword down4
+PASS: walk route bow down4
+PASS: walk padding bow down4
+PASS: walk route effect down4
+PASS: hand grip alpha down4
+PASS: sword grip down4
+PASS: bow grip down4
+PASS: foot reference alpha down4
+PASS: foot reference alpha down4
+PASS: walk sword sparkle socket down4
+PASS: subpose atlas address left18
+PASS: subpose selection without logical phase change left18
+PASS: unique slot left4
+PASS: walk route base left4
+PASS: walk padding base left4
+PASS: walk route cloth left4
+PASS: walk padding cloth left4
+PASS: walk route skin left4
+PASS: walk padding skin left4
+PASS: walk route hair0 left4
+PASS: walk padding hair0 left4
+PASS: walk route hair1 left4
+PASS: walk padding hair1 left4
+PASS: walk route hair2 left4
+PASS: walk padding hair2 left4
+PASS: walk route cloak left4
+PASS: walk padding cloak left4
+PASS: walk route hood left4
+PASS: walk padding hood left4
+PASS: walk route leather left4
+PASS: walk padding leather left4
+PASS: walk route iron left4
+PASS: walk padding iron left4
+PASS: walk route sword left4
+PASS: walk padding sword left4
+PASS: walk route bow left4
+PASS: walk padding bow left4
+PASS: walk route effect left4
+PASS: hand grip alpha left4
+PASS: sword grip left4
+PASS: bow grip left4
+PASS: foot reference alpha left4
+PASS: foot reference alpha left4
+PASS: walk sword sparkle socket left4
+PASS: subpose atlas address up18
+PASS: subpose selection without logical phase change up18
+PASS: unique slot up4
+PASS: walk route base up4
+PASS: walk padding base up4
+PASS: walk route cloth up4
+PASS: walk padding cloth up4
+PASS: walk route skin up4
+PASS: walk padding skin up4
+PASS: walk route hair0 up4
+PASS: walk padding hair0 up4
+PASS: walk route hair1 up4
+PASS: walk padding hair1 up4
+PASS: walk route hair2 up4
+PASS: walk padding hair2 up4
+PASS: walk route cloak up4
+PASS: walk padding cloak up4
+PASS: walk route hood up4
+PASS: walk padding hood up4
+PASS: walk route leather up4
+PASS: walk padding leather up4
+PASS: walk route iron up4
+PASS: walk padding iron up4
+PASS: walk route sword up4
+PASS: walk padding sword up4
+PASS: walk route bow up4
+PASS: walk padding bow up4
+PASS: walk route effect up4
+PASS: hand grip alpha up4
+PASS: sword grip up4
+PASS: bow grip up4
+PASS: foot reference alpha up4
+PASS: foot reference alpha up4
+PASS: walk sword sparkle socket up4
+PASS: subpose atlas address right18
+PASS: subpose selection without logical phase change right18
+PASS: unique slot right4
+PASS: walk route base right4
+PASS: walk padding base right4
+PASS: walk route cloth right4
+PASS: walk padding cloth right4
+PASS: walk route skin right4
+PASS: walk padding skin right4
+PASS: walk route hair0 right4
+PASS: walk padding hair0 right4
+PASS: walk route hair1 right4
+PASS: walk padding hair1 right4
+PASS: walk route hair2 right4
+PASS: walk padding hair2 right4
+PASS: walk route cloak right4
+PASS: walk padding cloak right4
+PASS: walk route hood right4
+PASS: walk padding hood right4
+PASS: walk route leather right4
+PASS: walk padding leather right4
+PASS: walk route iron right4
+PASS: walk padding iron right4
+PASS: walk route sword right4
+PASS: walk padding sword right4
+PASS: walk route bow right4
+PASS: walk padding bow right4
+PASS: walk route effect right4
+PASS: hand grip alpha right4
+PASS: sword grip right4
+PASS: bow grip right4
+PASS: foot reference alpha right4
+PASS: foot reference alpha right4
+PASS: walk sword sparkle socket right4
+PASS: subpose atlas address down19
+PASS: subpose selection without logical phase change down19
+PASS: unique slot down4
+PASS: walk route base down4
+PASS: walk padding base down4
+PASS: walk route cloth down4
+PASS: walk padding cloth down4
+PASS: walk route skin down4
+PASS: walk padding skin down4
+PASS: walk route hair0 down4
+PASS: walk padding hair0 down4
+PASS: walk route hair1 down4
+PASS: walk padding hair1 down4
+PASS: walk route hair2 down4
+PASS: walk padding hair2 down4
+PASS: walk route cloak down4
+PASS: walk padding cloak down4
+PASS: walk route hood down4
+PASS: walk padding hood down4
+PASS: walk route leather down4
+PASS: walk padding leather down4
+PASS: walk route iron down4
+PASS: walk padding iron down4
+PASS: walk route sword down4
+PASS: walk padding sword down4
+PASS: walk route bow down4
+PASS: walk padding bow down4
+PASS: walk route effect down4
+PASS: hand grip alpha down4
+PASS: sword grip down4
+PASS: bow grip down4
+PASS: foot reference alpha down4
+PASS: foot reference alpha down4
+PASS: walk sword sparkle socket down4
+PASS: subpose atlas address left19
+PASS: subpose selection without logical phase change left19
+PASS: unique slot left4
+PASS: walk route base left4
+PASS: walk padding base left4
+PASS: walk route cloth left4
+PASS: walk padding cloth left4
+PASS: walk route skin left4
+PASS: walk padding skin left4
+PASS: walk route hair0 left4
+PASS: walk padding hair0 left4
+PASS: walk route hair1 left4
+PASS: walk padding hair1 left4
+PASS: walk route hair2 left4
+PASS: walk padding hair2 left4
+PASS: walk route cloak left4
+PASS: walk padding cloak left4
+PASS: walk route hood left4
+PASS: walk padding hood left4
+PASS: walk route leather left4
+PASS: walk padding leather left4
+PASS: walk route iron left4
+PASS: walk padding iron left4
+PASS: walk route sword left4
+PASS: walk padding sword left4
+PASS: walk route bow left4
+PASS: walk padding bow left4
+PASS: walk route effect left4
+PASS: hand grip alpha left4
+PASS: sword grip left4
+PASS: bow grip left4
+PASS: foot reference alpha left4
+PASS: foot reference alpha left4
+PASS: walk sword sparkle socket left4
+PASS: subpose atlas address up19
+PASS: subpose selection without logical phase change up19
+PASS: unique slot up4
+PASS: walk route base up4
+PASS: walk padding base up4
+PASS: walk route cloth up4
+PASS: walk padding cloth up4
+PASS: walk route skin up4
+PASS: walk padding skin up4
+PASS: walk route hair0 up4
+PASS: walk padding hair0 up4
+PASS: walk route hair1 up4
+PASS: walk padding hair1 up4
+PASS: walk route hair2 up4
+PASS: walk padding hair2 up4
+PASS: walk route cloak up4
+PASS: walk padding cloak up4
+PASS: walk route hood up4
+PASS: walk padding hood up4
+PASS: walk route leather up4
+PASS: walk padding leather up4
+PASS: walk route iron up4
+PASS: walk padding iron up4
+PASS: walk route sword up4
+PASS: walk padding sword up4
+PASS: walk route bow up4
+PASS: walk padding bow up4
+PASS: walk route effect up4
+PASS: hand grip alpha up4
+PASS: sword grip up4
+PASS: bow grip up4
+PASS: foot reference alpha up4
+PASS: foot reference alpha up4
+PASS: walk sword sparkle socket up4
+PASS: subpose atlas address right19
+PASS: subpose selection without logical phase change right19
+PASS: unique slot right4
+PASS: walk route base right4
+PASS: walk padding base right4
+PASS: walk route cloth right4
+PASS: walk padding cloth right4
+PASS: walk route skin right4
+PASS: walk padding skin right4
+PASS: walk route hair0 right4
+PASS: walk padding hair0 right4
+PASS: walk route hair1 right4
+PASS: walk padding hair1 right4
+PASS: walk route hair2 right4
+PASS: walk padding hair2 right4
+PASS: walk route cloak right4
+PASS: walk padding cloak right4
+PASS: walk route hood right4
+PASS: walk padding hood right4
+PASS: walk route leather right4
+PASS: walk padding leather right4
+PASS: walk route iron right4
+PASS: walk padding iron right4
+PASS: walk route sword right4
+PASS: walk padding sword right4
+PASS: walk route bow right4
+PASS: walk padding bow right4
+PASS: walk route effect right4
+PASS: hand grip alpha right4
+PASS: sword grip right4
+PASS: bow grip right4
+PASS: foot reference alpha right4
+PASS: foot reference alpha right4
+PASS: walk sword sparkle socket right4
+PASS: subpose atlas address down20
+PASS: subpose selection without logical phase change down20
+PASS: unique slot down5
+PASS: walk route base down5
+PASS: walk padding base down5
+PASS: walk route cloth down5
+PASS: walk padding cloth down5
+PASS: walk route skin down5
+PASS: walk padding skin down5
+PASS: walk route hair0 down5
+PASS: walk padding hair0 down5
+PASS: walk route hair1 down5
+PASS: walk padding hair1 down5
+PASS: walk route hair2 down5
+PASS: walk padding hair2 down5
+PASS: walk route cloak down5
+PASS: walk padding cloak down5
+PASS: walk route hood down5
+PASS: walk padding hood down5
+PASS: walk route leather down5
+PASS: walk padding leather down5
+PASS: walk route iron down5
+PASS: walk padding iron down5
+PASS: walk route sword down5
+PASS: walk padding sword down5
+PASS: walk route bow down5
+PASS: walk padding bow down5
+PASS: walk route effect down5
+PASS: hand grip alpha down5
+PASS: sword grip down5
+PASS: bow grip down5
+PASS: foot reference alpha down5
+PASS: foot reference alpha down5
+PASS: walk sword sparkle socket down5
+PASS: subpose atlas address left20
+PASS: subpose selection without logical phase change left20
+PASS: unique slot left5
+PASS: walk route base left5
+PASS: walk padding base left5
+PASS: walk route cloth left5
+PASS: walk padding cloth left5
+PASS: walk route skin left5
+PASS: walk padding skin left5
+PASS: walk route hair0 left5
+PASS: walk padding hair0 left5
+PASS: walk route hair1 left5
+PASS: walk padding hair1 left5
+PASS: walk route hair2 left5
+PASS: walk padding hair2 left5
+PASS: walk route cloak left5
+PASS: walk padding cloak left5
+PASS: walk route hood left5
+PASS: walk padding hood left5
+PASS: walk route leather left5
+PASS: walk padding leather left5
+PASS: walk route iron left5
+PASS: walk padding iron left5
+PASS: walk route sword left5
+PASS: walk padding sword left5
+PASS: walk route bow left5
+PASS: walk padding bow left5
+PASS: walk route effect left5
+PASS: hand grip alpha left5
+PASS: sword grip left5
+PASS: bow grip left5
+PASS: foot reference alpha left5
+PASS: foot reference alpha left5
+PASS: walk sword sparkle socket left5
+PASS: subpose atlas address up20
+PASS: subpose selection without logical phase change up20
+PASS: unique slot up5
+PASS: walk route base up5
+PASS: walk padding base up5
+PASS: walk route cloth up5
+PASS: walk padding cloth up5
+PASS: walk route skin up5
+PASS: walk padding skin up5
+PASS: walk route hair0 up5
+PASS: walk padding hair0 up5
+PASS: walk route hair1 up5
+PASS: walk padding hair1 up5
+PASS: walk route hair2 up5
+PASS: walk padding hair2 up5
+PASS: walk route cloak up5
+PASS: walk padding cloak up5
+PASS: walk route hood up5
+PASS: walk padding hood up5
+PASS: walk route leather up5
+PASS: walk padding leather up5
+PASS: walk route iron up5
+PASS: walk padding iron up5
+PASS: walk route sword up5
+PASS: walk padding sword up5
+PASS: walk route bow up5
+PASS: walk padding bow up5
+PASS: walk route effect up5
+PASS: hand grip alpha up5
+PASS: sword grip up5
+PASS: bow grip up5
+PASS: foot reference alpha up5
+PASS: foot reference alpha up5
+PASS: walk sword sparkle socket up5
+PASS: subpose atlas address right20
+PASS: subpose selection without logical phase change right20
+PASS: unique slot right5
+PASS: walk route base right5
+PASS: walk padding base right5
+PASS: walk route cloth right5
+PASS: walk padding cloth right5
+PASS: walk route skin right5
+PASS: walk padding skin right5
+PASS: walk route hair0 right5
+PASS: walk padding hair0 right5
+PASS: walk route hair1 right5
+PASS: walk padding hair1 right5
+PASS: walk route hair2 right5
+PASS: walk padding hair2 right5
+PASS: walk route cloak right5
+PASS: walk padding cloak right5
+PASS: walk route hood right5
+PASS: walk padding hood right5
+PASS: walk route leather right5
+PASS: walk padding leather right5
+PASS: walk route iron right5
+PASS: walk padding iron right5
+PASS: walk route sword right5
+PASS: walk padding sword right5
+PASS: walk route bow right5
+PASS: walk padding bow right5
+PASS: walk route effect right5
+PASS: hand grip alpha right5
+PASS: sword grip right5
+PASS: bow grip right5
+PASS: foot reference alpha right5
+PASS: foot reference alpha right5
+PASS: walk sword sparkle socket right5
+PASS: subpose atlas address down21
+PASS: subpose selection without logical phase change down21
+PASS: unique slot down5
+PASS: walk route base down5
+PASS: walk padding base down5
+PASS: walk route cloth down5
+PASS: walk padding cloth down5
+PASS: walk route skin down5
+PASS: walk padding skin down5
+PASS: walk route hair0 down5
+PASS: walk padding hair0 down5
+PASS: walk route hair1 down5
+PASS: walk padding hair1 down5
+PASS: walk route hair2 down5
+PASS: walk padding hair2 down5
+PASS: walk route cloak down5
+PASS: walk padding cloak down5
+PASS: walk route hood down5
+PASS: walk padding hood down5
+PASS: walk route leather down5
+PASS: walk padding leather down5
+PASS: walk route iron down5
+PASS: walk padding iron down5
+PASS: walk route sword down5
+PASS: walk padding sword down5
+PASS: walk route bow down5
+PASS: walk padding bow down5
+PASS: walk route effect down5
+PASS: hand grip alpha down5
+PASS: sword grip down5
+PASS: bow grip down5
+PASS: foot reference alpha down5
+PASS: foot reference alpha down5
+PASS: walk sword sparkle socket down5
+PASS: subpose atlas address left21
+PASS: subpose selection without logical phase change left21
+PASS: unique slot left5
+PASS: walk route base left5
+PASS: walk padding base left5
+PASS: walk route cloth left5
+PASS: walk padding cloth left5
+PASS: walk route skin left5
+PASS: walk padding skin left5
+PASS: walk route hair0 left5
+PASS: walk padding hair0 left5
+PASS: walk route hair1 left5
+PASS: walk padding hair1 left5
+PASS: walk route hair2 left5
+PASS: walk padding hair2 left5
+PASS: walk route cloak left5
+PASS: walk padding cloak left5
+PASS: walk route hood left5
+PASS: walk padding hood left5
+PASS: walk route leather left5
+PASS: walk padding leather left5
+PASS: walk route iron left5
+PASS: walk padding iron left5
+PASS: walk route sword left5
+PASS: walk padding sword left5
+PASS: walk route bow left5
+PASS: walk padding bow left5
+PASS: walk route effect left5
+PASS: hand grip alpha left5
+PASS: sword grip left5
+PASS: bow grip left5
+PASS: foot reference alpha left5
+PASS: foot reference alpha left5
+PASS: walk sword sparkle socket left5
+PASS: subpose atlas address up21
+PASS: subpose selection without logical phase change up21
+PASS: unique slot up5
+PASS: walk route base up5
+PASS: walk padding base up5
+PASS: walk route cloth up5
+PASS: walk padding cloth up5
+PASS: walk route skin up5
+PASS: walk padding skin up5
+PASS: walk route hair0 up5
+PASS: walk padding hair0 up5
+PASS: walk route hair1 up5
+PASS: walk padding hair1 up5
+PASS: walk route hair2 up5
+PASS: walk padding hair2 up5
+PASS: walk route cloak up5
+PASS: walk padding cloak up5
+PASS: walk route hood up5
+PASS: walk padding hood up5
+PASS: walk route leather up5
+PASS: walk padding leather up5
+PASS: walk route iron up5
+PASS: walk padding iron up5
+PASS: walk route sword up5
+PASS: walk padding sword up5
+PASS: walk route bow up5
+PASS: walk padding bow up5
+PASS: walk route effect up5
+PASS: hand grip alpha up5
+PASS: sword grip up5
+PASS: bow grip up5
+PASS: foot reference alpha up5
+PASS: foot reference alpha up5
+PASS: walk sword sparkle socket up5
+PASS: subpose atlas address right21
+PASS: subpose selection without logical phase change right21
+PASS: unique slot right5
+PASS: walk route base right5
+PASS: walk padding base right5
+PASS: walk route cloth right5
+PASS: walk padding cloth right5
+PASS: walk route skin right5
+PASS: walk padding skin right5
+PASS: walk route hair0 right5
+PASS: walk padding hair0 right5
+PASS: walk route hair1 right5
+PASS: walk padding hair1 right5
+PASS: walk route hair2 right5
+PASS: walk padding hair2 right5
+PASS: walk route cloak right5
+PASS: walk padding cloak right5
+PASS: walk route hood right5
+PASS: walk padding hood right5
+PASS: walk route leather right5
+PASS: walk padding leather right5
+PASS: walk route iron right5
+PASS: walk padding iron right5
+PASS: walk route sword right5
+PASS: walk padding sword right5
+PASS: walk route bow right5
+PASS: walk padding bow right5
+PASS: walk route effect right5
+PASS: hand grip alpha right5
+PASS: sword grip right5
+PASS: bow grip right5
+PASS: foot reference alpha right5
+PASS: foot reference alpha right5
+PASS: walk sword sparkle socket right5
+PASS: subpose atlas address down22
+PASS: subpose selection without logical phase change down22
+PASS: unique slot down5
+PASS: walk route base down5
+PASS: walk padding base down5
+PASS: walk route cloth down5
+PASS: walk padding cloth down5
+PASS: walk route skin down5
+PASS: walk padding skin down5
+PASS: walk route hair0 down5
+PASS: walk padding hair0 down5
+PASS: walk route hair1 down5
+PASS: walk padding hair1 down5
+PASS: walk route hair2 down5
+PASS: walk padding hair2 down5
+PASS: walk route cloak down5
+PASS: walk padding cloak down5
+PASS: walk route hood down5
+PASS: walk padding hood down5
+PASS: walk route leather down5
+PASS: walk padding leather down5
+PASS: walk route iron down5
+PASS: walk padding iron down5
+PASS: walk route sword down5
+PASS: walk padding sword down5
+PASS: walk route bow down5
+PASS: walk padding bow down5
+PASS: walk route effect down5
+PASS: hand grip alpha down5
+PASS: sword grip down5
+PASS: bow grip down5
+PASS: foot reference alpha down5
+PASS: foot reference alpha down5
+PASS: walk sword sparkle socket down5
+PASS: subpose atlas address left22
+PASS: subpose selection without logical phase change left22
+PASS: unique slot left5
+PASS: walk route base left5
+PASS: walk padding base left5
+PASS: walk route cloth left5
+PASS: walk padding cloth left5
+PASS: walk route skin left5
+PASS: walk padding skin left5
+PASS: walk route hair0 left5
+PASS: walk padding hair0 left5
+PASS: walk route hair1 left5
+PASS: walk padding hair1 left5
+PASS: walk route hair2 left5
+PASS: walk padding hair2 left5
+PASS: walk route cloak left5
+PASS: walk padding cloak left5
+PASS: walk route hood left5
+PASS: walk padding hood left5
+PASS: walk route leather left5
+PASS: walk padding leather left5
+PASS: walk route iron left5
+PASS: walk padding iron left5
+PASS: walk route sword left5
+PASS: walk padding sword left5
+PASS: walk route bow left5
+PASS: walk padding bow left5
+PASS: walk route effect left5
+PASS: hand grip alpha left5
+PASS: sword grip left5
+PASS: bow grip left5
+PASS: foot reference alpha left5
+PASS: foot reference alpha left5
+PASS: walk sword sparkle socket left5
+PASS: subpose atlas address up22
+PASS: subpose selection without logical phase change up22
+PASS: unique slot up5
+PASS: walk route base up5
+PASS: walk padding base up5
+PASS: walk route cloth up5
+PASS: walk padding cloth up5
+PASS: walk route skin up5
+PASS: walk padding skin up5
+PASS: walk route hair0 up5
+PASS: walk padding hair0 up5
+PASS: walk route hair1 up5
+PASS: walk padding hair1 up5
+PASS: walk route hair2 up5
+PASS: walk padding hair2 up5
+PASS: walk route cloak up5
+PASS: walk padding cloak up5
+PASS: walk route hood up5
+PASS: walk padding hood up5
+PASS: walk route leather up5
+PASS: walk padding leather up5
+PASS: walk route iron up5
+PASS: walk padding iron up5
+PASS: walk route sword up5
+PASS: walk padding sword up5
+PASS: walk route bow up5
+PASS: walk padding bow up5
+PASS: walk route effect up5
+PASS: hand grip alpha up5
+PASS: sword grip up5
+PASS: bow grip up5
+PASS: foot reference alpha up5
+PASS: foot reference alpha up5
+PASS: walk sword sparkle socket up5
+PASS: subpose atlas address right22
+PASS: subpose selection without logical phase change right22
+PASS: unique slot right5
+PASS: walk route base right5
+PASS: walk padding base right5
+PASS: walk route cloth right5
+PASS: walk padding cloth right5
+PASS: walk route skin right5
+PASS: walk padding skin right5
+PASS: walk route hair0 right5
+PASS: walk padding hair0 right5
+PASS: walk route hair1 right5
+PASS: walk padding hair1 right5
+PASS: walk route hair2 right5
+PASS: walk padding hair2 right5
+PASS: walk route cloak right5
+PASS: walk padding cloak right5
+PASS: walk route hood right5
+PASS: walk padding hood right5
+PASS: walk route leather right5
+PASS: walk padding leather right5
+PASS: walk route iron right5
+PASS: walk padding iron right5
+PASS: walk route sword right5
+PASS: walk padding sword right5
+PASS: walk route bow right5
+PASS: walk padding bow right5
+PASS: walk route effect right5
+PASS: hand grip alpha right5
+PASS: sword grip right5
+PASS: bow grip right5
+PASS: foot reference alpha right5
+PASS: foot reference alpha right5
+PASS: walk sword sparkle socket right5
+PASS: subpose atlas address down23
+PASS: subpose selection without logical phase change down23
+PASS: unique slot down5
+PASS: walk route base down5
+PASS: walk padding base down5
+PASS: walk route cloth down5
+PASS: walk padding cloth down5
+PASS: walk route skin down5
+PASS: walk padding skin down5
+PASS: walk route hair0 down5
+PASS: walk padding hair0 down5
+PASS: walk route hair1 down5
+PASS: walk padding hair1 down5
+PASS: walk route hair2 down5
+PASS: walk padding hair2 down5
+PASS: walk route cloak down5
+PASS: walk padding cloak down5
+PASS: walk route hood down5
+PASS: walk padding hood down5
+PASS: walk route leather down5
+PASS: walk padding leather down5
+PASS: walk route iron down5
+PASS: walk padding iron down5
+PASS: walk route sword down5
+PASS: walk padding sword down5
+PASS: walk route bow down5
+PASS: walk padding bow down5
+PASS: walk route effect down5
+PASS: hand grip alpha down5
+PASS: sword grip down5
+PASS: bow grip down5
+PASS: foot reference alpha down5
+PASS: foot reference alpha down5
+PASS: walk sword sparkle socket down5
+PASS: subpose atlas address left23
+PASS: subpose selection without logical phase change left23
+PASS: unique slot left5
+PASS: walk route base left5
+PASS: walk padding base left5
+PASS: walk route cloth left5
+PASS: walk padding cloth left5
+PASS: walk route skin left5
+PASS: walk padding skin left5
+PASS: walk route hair0 left5
+PASS: walk padding hair0 left5
+PASS: walk route hair1 left5
+PASS: walk padding hair1 left5
+PASS: walk route hair2 left5
+PASS: walk padding hair2 left5
+PASS: walk route cloak left5
+PASS: walk padding cloak left5
+PASS: walk route hood left5
+PASS: walk padding hood left5
+PASS: walk route leather left5
+PASS: walk padding leather left5
+PASS: walk route iron left5
+PASS: walk padding iron left5
+PASS: walk route sword left5
+PASS: walk padding sword left5
+PASS: walk route bow left5
+PASS: walk padding bow left5
+PASS: walk route effect left5
+PASS: hand grip alpha left5
+PASS: sword grip left5
+PASS: bow grip left5
+PASS: foot reference alpha left5
+PASS: foot reference alpha left5
+PASS: walk sword sparkle socket left5
+PASS: subpose atlas address up23
+PASS: subpose selection without logical phase change up23
+PASS: unique slot up5
+PASS: walk route base up5
+PASS: walk padding base up5
+PASS: walk route cloth up5
+PASS: walk padding cloth up5
+PASS: walk route skin up5
+PASS: walk padding skin up5
+PASS: walk route hair0 up5
+PASS: walk padding hair0 up5
+PASS: walk route hair1 up5
+PASS: walk padding hair1 up5
+PASS: walk route hair2 up5
+PASS: walk padding hair2 up5
+PASS: walk route cloak up5
+PASS: walk padding cloak up5
+PASS: walk route hood up5
+PASS: walk padding hood up5
+PASS: walk route leather up5
+PASS: walk padding leather up5
+PASS: walk route iron up5
+PASS: walk padding iron up5
+PASS: walk route sword up5
+PASS: walk padding sword up5
+PASS: walk route bow up5
+PASS: walk padding bow up5
+PASS: walk route effect up5
+PASS: hand grip alpha up5
+PASS: sword grip up5
+PASS: bow grip up5
+PASS: foot reference alpha up5
+PASS: foot reference alpha up5
+PASS: walk sword sparkle socket up5
+PASS: subpose atlas address right23
+PASS: subpose selection without logical phase change right23
+PASS: unique slot right5
+PASS: walk route base right5
+PASS: walk padding base right5
+PASS: walk route cloth right5
+PASS: walk padding cloth right5
+PASS: walk route skin right5
+PASS: walk padding skin right5
+PASS: walk route hair0 right5
+PASS: walk padding hair0 right5
+PASS: walk route hair1 right5
+PASS: walk padding hair1 right5
+PASS: walk route hair2 right5
+PASS: walk padding hair2 right5
+PASS: walk route cloak right5
+PASS: walk padding cloak right5
+PASS: walk route hood right5
+PASS: walk padding hood right5
+PASS: walk route leather right5
+PASS: walk padding leather right5
+PASS: walk route iron right5
+PASS: walk padding iron right5
+PASS: walk route sword right5
+PASS: walk padding sword right5
+PASS: walk route bow right5
+PASS: walk padding bow right5
+PASS: walk route effect right5
+PASS: hand grip alpha right5
+PASS: sword grip right5
+PASS: bow grip right5
+PASS: foot reference alpha right5
+PASS: foot reference alpha right5
+PASS: walk sword sparkle socket right5
+PASS: subpose atlas address down24
+PASS: subpose selection without logical phase change down24
+PASS: unique slot down6
+PASS: walk route base down6
+PASS: walk padding base down6
+PASS: walk route cloth down6
+PASS: walk padding cloth down6
+PASS: walk route skin down6
+PASS: walk padding skin down6
+PASS: walk route hair0 down6
+PASS: walk padding hair0 down6
+PASS: walk route hair1 down6
+PASS: walk padding hair1 down6
+PASS: walk route hair2 down6
+PASS: walk padding hair2 down6
+PASS: walk route cloak down6
+PASS: walk padding cloak down6
+PASS: walk route hood down6
+PASS: walk padding hood down6
+PASS: walk route leather down6
+PASS: walk padding leather down6
+PASS: walk route iron down6
+PASS: walk padding iron down6
+PASS: walk route sword down6
+PASS: walk padding sword down6
+PASS: walk route bow down6
+PASS: walk padding bow down6
+PASS: walk route effect down6
+PASS: hand grip alpha down6
+PASS: sword grip down6
+PASS: bow grip down6
+PASS: foot reference alpha down6
+PASS: foot reference alpha down6
+PASS: walk sword sparkle socket down6
+PASS: subpose atlas address left24
+PASS: subpose selection without logical phase change left24
+PASS: unique slot left6
+PASS: walk route base left6
+PASS: walk padding base left6
+PASS: walk route cloth left6
+PASS: walk padding cloth left6
+PASS: walk route skin left6
+PASS: walk padding skin left6
+PASS: walk route hair0 left6
+PASS: walk padding hair0 left6
+PASS: walk route hair1 left6
+PASS: walk padding hair1 left6
+PASS: walk route hair2 left6
+PASS: walk padding hair2 left6
+PASS: walk route cloak left6
+PASS: walk padding cloak left6
+PASS: walk route hood left6
+PASS: walk padding hood left6
+PASS: walk route leather left6
+PASS: walk padding leather left6
+PASS: walk route iron left6
+PASS: walk padding iron left6
+PASS: walk route sword left6
+PASS: walk padding sword left6
+PASS: walk route bow left6
+PASS: walk padding bow left6
+PASS: walk route effect left6
+PASS: hand grip alpha left6
+PASS: sword grip left6
+PASS: bow grip left6
+PASS: foot reference alpha left6
+PASS: foot reference alpha left6
+PASS: walk sword sparkle socket left6
+PASS: subpose atlas address up24
+PASS: subpose selection without logical phase change up24
+PASS: unique slot up6
+PASS: walk route base up6
+PASS: walk padding base up6
+PASS: walk route cloth up6
+PASS: walk padding cloth up6
+PASS: walk route skin up6
+PASS: walk padding skin up6
+PASS: walk route hair0 up6
+PASS: walk padding hair0 up6
+PASS: walk route hair1 up6
+PASS: walk padding hair1 up6
+PASS: walk route hair2 up6
+PASS: walk padding hair2 up6
+PASS: walk route cloak up6
+PASS: walk padding cloak up6
+PASS: walk route hood up6
+PASS: walk padding hood up6
+PASS: walk route leather up6
+PASS: walk padding leather up6
+PASS: walk route iron up6
+PASS: walk padding iron up6
+PASS: walk route sword up6
+PASS: walk padding sword up6
+PASS: walk route bow up6
+PASS: walk padding bow up6
+PASS: walk route effect up6
+PASS: hand grip alpha up6
+PASS: sword grip up6
+PASS: bow grip up6
+PASS: foot reference alpha up6
+PASS: foot reference alpha up6
+PASS: walk sword sparkle socket up6
+PASS: subpose atlas address right24
+PASS: subpose selection without logical phase change right24
+PASS: unique slot right6
+PASS: walk route base right6
+PASS: walk padding base right6
+PASS: walk route cloth right6
+PASS: walk padding cloth right6
+PASS: walk route skin right6
+PASS: walk padding skin right6
+PASS: walk route hair0 right6
+PASS: walk padding hair0 right6
+PASS: walk route hair1 right6
+PASS: walk padding hair1 right6
+PASS: walk route hair2 right6
+PASS: walk padding hair2 right6
+PASS: walk route cloak right6
+PASS: walk padding cloak right6
+PASS: walk route hood right6
+PASS: walk padding hood right6
+PASS: walk route leather right6
+PASS: walk padding leather right6
+PASS: walk route iron right6
+PASS: walk padding iron right6
+PASS: walk route sword right6
+PASS: walk padding sword right6
+PASS: walk route bow right6
+PASS: walk padding bow right6
+PASS: walk route effect right6
+PASS: hand grip alpha right6
+PASS: sword grip right6
+PASS: bow grip right6
+PASS: foot reference alpha right6
+PASS: foot reference alpha right6
+PASS: walk sword sparkle socket right6
+PASS: subpose atlas address down25
+PASS: subpose selection without logical phase change down25
+PASS: unique slot down6
+PASS: walk route base down6
+PASS: walk padding base down6
+PASS: walk route cloth down6
+PASS: walk padding cloth down6
+PASS: walk route skin down6
+PASS: walk padding skin down6
+PASS: walk route hair0 down6
+PASS: walk padding hair0 down6
+PASS: walk route hair1 down6
+PASS: walk padding hair1 down6
+PASS: walk route hair2 down6
+PASS: walk padding hair2 down6
+PASS: walk route cloak down6
+PASS: walk padding cloak down6
+PASS: walk route hood down6
+PASS: walk padding hood down6
+PASS: walk route leather down6
+PASS: walk padding leather down6
+PASS: walk route iron down6
+PASS: walk padding iron down6
+PASS: walk route sword down6
+PASS: walk padding sword down6
+PASS: walk route bow down6
+PASS: walk padding bow down6
+PASS: walk route effect down6
+PASS: hand grip alpha down6
+PASS: sword grip down6
+PASS: bow grip down6
+PASS: foot reference alpha down6
+PASS: foot reference alpha down6
+PASS: walk sword sparkle socket down6
+PASS: subpose atlas address left25
+PASS: subpose selection without logical phase change left25
+PASS: unique slot left6
+PASS: walk route base left6
+PASS: walk padding base left6
+PASS: walk route cloth left6
+PASS: walk padding cloth left6
+PASS: walk route skin left6
+PASS: walk padding skin left6
+PASS: walk route hair0 left6
+PASS: walk padding hair0 left6
+PASS: walk route hair1 left6
+PASS: walk padding hair1 left6
+PASS: walk route hair2 left6
+PASS: walk padding hair2 left6
+PASS: walk route cloak left6
+PASS: walk padding cloak left6
+PASS: walk route hood left6
+PASS: walk padding hood left6
+PASS: walk route leather left6
+PASS: walk padding leather left6
+PASS: walk route iron left6
+PASS: walk padding iron left6
+PASS: walk route sword left6
+PASS: walk padding sword left6
+PASS: walk route bow left6
+PASS: walk padding bow left6
+PASS: walk route effect left6
+PASS: hand grip alpha left6
+PASS: sword grip left6
+PASS: bow grip left6
+PASS: foot reference alpha left6
+PASS: foot reference alpha left6
+PASS: walk sword sparkle socket left6
+PASS: subpose atlas address up25
+PASS: subpose selection without logical phase change up25
+PASS: unique slot up6
+PASS: walk route base up6
+PASS: walk padding base up6
+PASS: walk route cloth up6
+PASS: walk padding cloth up6
+PASS: walk route skin up6
+PASS: walk padding skin up6
+PASS: walk route hair0 up6
+PASS: walk padding hair0 up6
+PASS: walk route hair1 up6
+PASS: walk padding hair1 up6
+PASS: walk route hair2 up6
+PASS: walk padding hair2 up6
+PASS: walk route cloak up6
+PASS: walk padding cloak up6
+PASS: walk route hood up6
+PASS: walk padding hood up6
+PASS: walk route leather up6
+PASS: walk padding leather up6
+PASS: walk route iron up6
+PASS: walk padding iron up6
+PASS: walk route sword up6
+PASS: walk padding sword up6
+PASS: walk route bow up6
+PASS: walk padding bow up6
+PASS: walk route effect up6
+PASS: hand grip alpha up6
+PASS: sword grip up6
+PASS: bow grip up6
+PASS: foot reference alpha up6
+PASS: foot reference alpha up6
+PASS: walk sword sparkle socket up6
+PASS: subpose atlas address right25
+PASS: subpose selection without logical phase change right25
+PASS: unique slot right6
+PASS: walk route base right6
+PASS: walk padding base right6
+PASS: walk route cloth right6
+PASS: walk padding cloth right6
+PASS: walk route skin right6
+PASS: walk padding skin right6
+PASS: walk route hair0 right6
+PASS: walk padding hair0 right6
+PASS: walk route hair1 right6
+PASS: walk padding hair1 right6
+PASS: walk route hair2 right6
+PASS: walk padding hair2 right6
+PASS: walk route cloak right6
+PASS: walk padding cloak right6
+PASS: walk route hood right6
+PASS: walk padding hood right6
+PASS: walk route leather right6
+PASS: walk padding leather right6
+PASS: walk route iron right6
+PASS: walk padding iron right6
+PASS: walk route sword right6
+PASS: walk padding sword right6
+PASS: walk route bow right6
+PASS: walk padding bow right6
+PASS: walk route effect right6
+PASS: hand grip alpha right6
+PASS: sword grip right6
+PASS: bow grip right6
+PASS: foot reference alpha right6
+PASS: foot reference alpha right6
+PASS: walk sword sparkle socket right6
+PASS: subpose atlas address down26
+PASS: subpose selection without logical phase change down26
+PASS: unique slot down6
+PASS: walk route base down6
+PASS: walk padding base down6
+PASS: walk route cloth down6
+PASS: walk padding cloth down6
+PASS: walk route skin down6
+PASS: walk padding skin down6
+PASS: walk route hair0 down6
+PASS: walk padding hair0 down6
+PASS: walk route hair1 down6
+PASS: walk padding hair1 down6
+PASS: walk route hair2 down6
+PASS: walk padding hair2 down6
+PASS: walk route cloak down6
+PASS: walk padding cloak down6
+PASS: walk route hood down6
+PASS: walk padding hood down6
+PASS: walk route leather down6
+PASS: walk padding leather down6
+PASS: walk route iron down6
+PASS: walk padding iron down6
+PASS: walk route sword down6
+PASS: walk padding sword down6
+PASS: walk route bow down6
+PASS: walk padding bow down6
+PASS: walk route effect down6
+PASS: hand grip alpha down6
+PASS: sword grip down6
+PASS: bow grip down6
+PASS: foot reference alpha down6
+PASS: foot reference alpha down6
+PASS: walk sword sparkle socket down6
+PASS: subpose atlas address left26
+PASS: subpose selection without logical phase change left26
+PASS: unique slot left6
+PASS: walk route base left6
+PASS: walk padding base left6
+PASS: walk route cloth left6
+PASS: walk padding cloth left6
+PASS: walk route skin left6
+PASS: walk padding skin left6
+PASS: walk route hair0 left6
+PASS: walk padding hair0 left6
+PASS: walk route hair1 left6
+PASS: walk padding hair1 left6
+PASS: walk route hair2 left6
+PASS: walk padding hair2 left6
+PASS: walk route cloak left6
+PASS: walk padding cloak left6
+PASS: walk route hood left6
+PASS: walk padding hood left6
+PASS: walk route leather left6
+PASS: walk padding leather left6
+PASS: walk route iron left6
+PASS: walk padding iron left6
+PASS: walk route sword left6
+PASS: walk padding sword left6
+PASS: walk route bow left6
+PASS: walk padding bow left6
+PASS: walk route effect left6
+PASS: hand grip alpha left6
+PASS: sword grip left6
+PASS: bow grip left6
+PASS: foot reference alpha left6
+PASS: foot reference alpha left6
+PASS: walk sword sparkle socket left6
+PASS: subpose atlas address up26
+PASS: subpose selection without logical phase change up26
+PASS: unique slot up6
+PASS: walk route base up6
+PASS: walk padding base up6
+PASS: walk route cloth up6
+PASS: walk padding cloth up6
+PASS: walk route skin up6
+PASS: walk padding skin up6
+PASS: walk route hair0 up6
+PASS: walk padding hair0 up6
+PASS: walk route hair1 up6
+PASS: walk padding hair1 up6
+PASS: walk route hair2 up6
+PASS: walk padding hair2 up6
+PASS: walk route cloak up6
+PASS: walk padding cloak up6
+PASS: walk route hood up6
+PASS: walk padding hood up6
+PASS: walk route leather up6
+PASS: walk padding leather up6
+PASS: walk route iron up6
+PASS: walk padding iron up6
+PASS: walk route sword up6
+PASS: walk padding sword up6
+PASS: walk route bow up6
+PASS: walk padding bow up6
+PASS: walk route effect up6
+PASS: hand grip alpha up6
+PASS: sword grip up6
+PASS: bow grip up6
+PASS: foot reference alpha up6
+PASS: foot reference alpha up6
+PASS: walk sword sparkle socket up6
+PASS: subpose atlas address right26
+PASS: subpose selection without logical phase change right26
+PASS: unique slot right6
+PASS: walk route base right6
+PASS: walk padding base right6
+PASS: walk route cloth right6
+PASS: walk padding cloth right6
+PASS: walk route skin right6
+PASS: walk padding skin right6
+PASS: walk route hair0 right6
+PASS: walk padding hair0 right6
+PASS: walk route hair1 right6
+PASS: walk padding hair1 right6
+PASS: walk route hair2 right6
+PASS: walk padding hair2 right6
+PASS: walk route cloak right6
+PASS: walk padding cloak right6
+PASS: walk route hood right6
+PASS: walk padding hood right6
+PASS: walk route leather right6
+PASS: walk padding leather right6
+PASS: walk route iron right6
+PASS: walk padding iron right6
+PASS: walk route sword right6
+PASS: walk padding sword right6
+PASS: walk route bow right6
+PASS: walk padding bow right6
+PASS: walk route effect right6
+PASS: hand grip alpha right6
+PASS: sword grip right6
+PASS: bow grip right6
+PASS: foot reference alpha right6
+PASS: foot reference alpha right6
+PASS: walk sword sparkle socket right6
+PASS: subpose atlas address down27
+PASS: subpose selection without logical phase change down27
+PASS: unique slot down6
+PASS: walk route base down6
+PASS: walk padding base down6
+PASS: walk route cloth down6
+PASS: walk padding cloth down6
+PASS: walk route skin down6
+PASS: walk padding skin down6
+PASS: walk route hair0 down6
+PASS: walk padding hair0 down6
+PASS: walk route hair1 down6
+PASS: walk padding hair1 down6
+PASS: walk route hair2 down6
+PASS: walk padding hair2 down6
+PASS: walk route cloak down6
+PASS: walk padding cloak down6
+PASS: walk route hood down6
+PASS: walk padding hood down6
+PASS: walk route leather down6
+PASS: walk padding leather down6
+PASS: walk route iron down6
+PASS: walk padding iron down6
+PASS: walk route sword down6
+PASS: walk padding sword down6
+PASS: walk route bow down6
+PASS: walk padding bow down6
+PASS: walk route effect down6
+PASS: hand grip alpha down6
+PASS: sword grip down6
+PASS: bow grip down6
+PASS: foot reference alpha down6
+PASS: foot reference alpha down6
+PASS: walk sword sparkle socket down6
+PASS: subpose atlas address left27
+PASS: subpose selection without logical phase change left27
+PASS: unique slot left6
+PASS: walk route base left6
+PASS: walk padding base left6
+PASS: walk route cloth left6
+PASS: walk padding cloth left6
+PASS: walk route skin left6
+PASS: walk padding skin left6
+PASS: walk route hair0 left6
+PASS: walk padding hair0 left6
+PASS: walk route hair1 left6
+PASS: walk padding hair1 left6
+PASS: walk route hair2 left6
+PASS: walk padding hair2 left6
+PASS: walk route cloak left6
+PASS: walk padding cloak left6
+PASS: walk route hood left6
+PASS: walk padding hood left6
+PASS: walk route leather left6
+PASS: walk padding leather left6
+PASS: walk route iron left6
+PASS: walk padding iron left6
+PASS: walk route sword left6
+PASS: walk padding sword left6
+PASS: walk route bow left6
+PASS: walk padding bow left6
+PASS: walk route effect left6
+PASS: hand grip alpha left6
+PASS: sword grip left6
+PASS: bow grip left6
+PASS: foot reference alpha left6
+PASS: foot reference alpha left6
+PASS: walk sword sparkle socket left6
+PASS: subpose atlas address up27
+PASS: subpose selection without logical phase change up27
+PASS: unique slot up6
+PASS: walk route base up6
+PASS: walk padding base up6
+PASS: walk route cloth up6
+PASS: walk padding cloth up6
+PASS: walk route skin up6
+PASS: walk padding skin up6
+PASS: walk route hair0 up6
+PASS: walk padding hair0 up6
+PASS: walk route hair1 up6
+PASS: walk padding hair1 up6
+PASS: walk route hair2 up6
+PASS: walk padding hair2 up6
+PASS: walk route cloak up6
+PASS: walk padding cloak up6
+PASS: walk route hood up6
+PASS: walk padding hood up6
+PASS: walk route leather up6
+PASS: walk padding leather up6
+PASS: walk route iron up6
+PASS: walk padding iron up6
+PASS: walk route sword up6
+PASS: walk padding sword up6
+PASS: walk route bow up6
+PASS: walk padding bow up6
+PASS: walk route effect up6
+PASS: hand grip alpha up6
+PASS: sword grip up6
+PASS: bow grip up6
+PASS: foot reference alpha up6
+PASS: foot reference alpha up6
+PASS: walk sword sparkle socket up6
+PASS: subpose atlas address right27
+PASS: subpose selection without logical phase change right27
+PASS: unique slot right6
+PASS: walk route base right6
+PASS: walk padding base right6
+PASS: walk route cloth right6
+PASS: walk padding cloth right6
+PASS: walk route skin right6
+PASS: walk padding skin right6
+PASS: walk route hair0 right6
+PASS: walk padding hair0 right6
+PASS: walk route hair1 right6
+PASS: walk padding hair1 right6
+PASS: walk route hair2 right6
+PASS: walk padding hair2 right6
+PASS: walk route cloak right6
+PASS: walk padding cloak right6
+PASS: walk route hood right6
+PASS: walk padding hood right6
+PASS: walk route leather right6
+PASS: walk padding leather right6
+PASS: walk route iron right6
+PASS: walk padding iron right6
+PASS: walk route sword right6
+PASS: walk padding sword right6
+PASS: walk route bow right6
+PASS: walk padding bow right6
+PASS: walk route effect right6
+PASS: hand grip alpha right6
+PASS: sword grip right6
+PASS: bow grip right6
+PASS: foot reference alpha right6
+PASS: foot reference alpha right6
+PASS: walk sword sparkle socket right6
+PASS: subpose atlas address down28
+PASS: subpose selection without logical phase change down28
+PASS: unique slot down7
+PASS: walk route base down7
+PASS: walk padding base down7
+PASS: walk route cloth down7
+PASS: walk padding cloth down7
+PASS: walk route skin down7
+PASS: walk padding skin down7
+PASS: walk route hair0 down7
+PASS: walk padding hair0 down7
+PASS: walk route hair1 down7
+PASS: walk padding hair1 down7
+PASS: walk route hair2 down7
+PASS: walk padding hair2 down7
+PASS: walk route cloak down7
+PASS: walk padding cloak down7
+PASS: walk route hood down7
+PASS: walk padding hood down7
+PASS: walk route leather down7
+PASS: walk padding leather down7
+PASS: walk route iron down7
+PASS: walk padding iron down7
+PASS: walk route sword down7
+PASS: walk padding sword down7
+PASS: walk route bow down7
+PASS: walk padding bow down7
+PASS: walk route effect down7
+PASS: hand grip alpha down7
+PASS: sword grip down7
+PASS: bow grip down7
+PASS: foot reference alpha down7
+PASS: foot reference alpha down7
+PASS: walk sword sparkle socket down7
+PASS: subpose atlas address left28
+PASS: subpose selection without logical phase change left28
+PASS: unique slot left7
+PASS: walk route base left7
+PASS: walk padding base left7
+PASS: walk route cloth left7
+PASS: walk padding cloth left7
+PASS: walk route skin left7
+PASS: walk padding skin left7
+PASS: walk route hair0 left7
+PASS: walk padding hair0 left7
+PASS: walk route hair1 left7
+PASS: walk padding hair1 left7
+PASS: walk route hair2 left7
+PASS: walk padding hair2 left7
+PASS: walk route cloak left7
+PASS: walk padding cloak left7
+PASS: walk route hood left7
+PASS: walk padding hood left7
+PASS: walk route leather left7
+PASS: walk padding leather left7
+PASS: walk route iron left7
+PASS: walk padding iron left7
+PASS: walk route sword left7
+PASS: walk padding sword left7
+PASS: walk route bow left7
+PASS: walk padding bow left7
+PASS: walk route effect left7
+PASS: hand grip alpha left7
+PASS: sword grip left7
+PASS: bow grip left7
+PASS: foot reference alpha left7
+PASS: foot reference alpha left7
+PASS: walk sword sparkle socket left7
+PASS: subpose atlas address up28
+PASS: subpose selection without logical phase change up28
+PASS: unique slot up7
+PASS: walk route base up7
+PASS: walk padding base up7
+PASS: walk route cloth up7
+PASS: walk padding cloth up7
+PASS: walk route skin up7
+PASS: walk padding skin up7
+PASS: walk route hair0 up7
+PASS: walk padding hair0 up7
+PASS: walk route hair1 up7
+PASS: walk padding hair1 up7
+PASS: walk route hair2 up7
+PASS: walk padding hair2 up7
+PASS: walk route cloak up7
+PASS: walk padding cloak up7
+PASS: walk route hood up7
+PASS: walk padding hood up7
+PASS: walk route leather up7
+PASS: walk padding leather up7
+PASS: walk route iron up7
+PASS: walk padding iron up7
+PASS: walk route sword up7
+PASS: walk padding sword up7
+PASS: walk route bow up7
+PASS: walk padding bow up7
+PASS: walk route effect up7
+PASS: hand grip alpha up7
+PASS: sword grip up7
+PASS: bow grip up7
+PASS: foot reference alpha up7
+PASS: foot reference alpha up7
+PASS: walk sword sparkle socket up7
+PASS: subpose atlas address right28
+PASS: subpose selection without logical phase change right28
+PASS: unique slot right7
+PASS: walk route base right7
+PASS: walk padding base right7
+PASS: walk route cloth right7
+PASS: walk padding cloth right7
+PASS: walk route skin right7
+PASS: walk padding skin right7
+PASS: walk route hair0 right7
+PASS: walk padding hair0 right7
+PASS: walk route hair1 right7
+PASS: walk padding hair1 right7
+PASS: walk route hair2 right7
+PASS: walk padding hair2 right7
+PASS: walk route cloak right7
+PASS: walk padding cloak right7
+PASS: walk route hood right7
+PASS: walk padding hood right7
+PASS: walk route leather right7
+PASS: walk padding leather right7
+PASS: walk route iron right7
+PASS: walk padding iron right7
+PASS: walk route sword right7
+PASS: walk padding sword right7
+PASS: walk route bow right7
+PASS: walk padding bow right7
+PASS: walk route effect right7
+PASS: hand grip alpha right7
+PASS: sword grip right7
+PASS: bow grip right7
+PASS: foot reference alpha right7
+PASS: foot reference alpha right7
+PASS: walk sword sparkle socket right7
+PASS: subpose atlas address down29
+PASS: subpose selection without logical phase change down29
+PASS: unique slot down7
+PASS: walk route base down7
+PASS: walk padding base down7
+PASS: walk route cloth down7
+PASS: walk padding cloth down7
+PASS: walk route skin down7
+PASS: walk padding skin down7
+PASS: walk route hair0 down7
+PASS: walk padding hair0 down7
+PASS: walk route hair1 down7
+PASS: walk padding hair1 down7
+PASS: walk route hair2 down7
+PASS: walk padding hair2 down7
+PASS: walk route cloak down7
+PASS: walk padding cloak down7
+PASS: walk route hood down7
+PASS: walk padding hood down7
+PASS: walk route leather down7
+PASS: walk padding leather down7
+PASS: walk route iron down7
+PASS: walk padding iron down7
+PASS: walk route sword down7
+PASS: walk padding sword down7
+PASS: walk route bow down7
+PASS: walk padding bow down7
+PASS: walk route effect down7
+PASS: hand grip alpha down7
+PASS: sword grip down7
+PASS: bow grip down7
+PASS: foot reference alpha down7
+PASS: foot reference alpha down7
+PASS: walk sword sparkle socket down7
+PASS: subpose atlas address left29
+PASS: subpose selection without logical phase change left29
+PASS: unique slot left7
+PASS: walk route base left7
+PASS: walk padding base left7
+PASS: walk route cloth left7
+PASS: walk padding cloth left7
+PASS: walk route skin left7
+PASS: walk padding skin left7
+PASS: walk route hair0 left7
+PASS: walk padding hair0 left7
+PASS: walk route hair1 left7
+PASS: walk padding hair1 left7
+PASS: walk route hair2 left7
+PASS: walk padding hair2 left7
+PASS: walk route cloak left7
+PASS: walk padding cloak left7
+PASS: walk route hood left7
+PASS: walk padding hood left7
+PASS: walk route leather left7
+PASS: walk padding leather left7
+PASS: walk route iron left7
+PASS: walk padding iron left7
+PASS: walk route sword left7
+PASS: walk padding sword left7
+PASS: walk route bow left7
+PASS: walk padding bow left7
+PASS: walk route effect left7
+PASS: hand grip alpha left7
+PASS: sword grip left7
+PASS: bow grip left7
+PASS: foot reference alpha left7
+PASS: foot reference alpha left7
+PASS: walk sword sparkle socket left7
+PASS: subpose atlas address up29
+PASS: subpose selection without logical phase change up29
+PASS: unique slot up7
+PASS: walk route base up7
+PASS: walk padding base up7
+PASS: walk route cloth up7
+PASS: walk padding cloth up7
+PASS: walk route skin up7
+PASS: walk padding skin up7
+PASS: walk route hair0 up7
+PASS: walk padding hair0 up7
+PASS: walk route hair1 up7
+PASS: walk padding hair1 up7
+PASS: walk route hair2 up7
+PASS: walk padding hair2 up7
+PASS: walk route cloak up7
+PASS: walk padding cloak up7
+PASS: walk route hood up7
+PASS: walk padding hood up7
+PASS: walk route leather up7
+PASS: walk padding leather up7
+PASS: walk route iron up7
+PASS: walk padding iron up7
+PASS: walk route sword up7
+PASS: walk padding sword up7
+PASS: walk route bow up7
+PASS: walk padding bow up7
+PASS: walk route effect up7
+PASS: hand grip alpha up7
+PASS: sword grip up7
+PASS: bow grip up7
+PASS: foot reference alpha up7
+PASS: foot reference alpha up7
+PASS: walk sword sparkle socket up7
+PASS: subpose atlas address right29
+PASS: subpose selection without logical phase change right29
+PASS: unique slot right7
+PASS: walk route base right7
+PASS: walk padding base right7
+PASS: walk route cloth right7
+PASS: walk padding cloth right7
+PASS: walk route skin right7
+PASS: walk padding skin right7
+PASS: walk route hair0 right7
+PASS: walk padding hair0 right7
+PASS: walk route hair1 right7
+PASS: walk padding hair1 right7
+PASS: walk route hair2 right7
+PASS: walk padding hair2 right7
+PASS: walk route cloak right7
+PASS: walk padding cloak right7
+PASS: walk route hood right7
+PASS: walk padding hood right7
+PASS: walk route leather right7
+PASS: walk padding leather right7
+PASS: walk route iron right7
+PASS: walk padding iron right7
+PASS: walk route sword right7
+PASS: walk padding sword right7
+PASS: walk route bow right7
+PASS: walk padding bow right7
+PASS: walk route effect right7
+PASS: hand grip alpha right7
+PASS: sword grip right7
+PASS: bow grip right7
+PASS: foot reference alpha right7
+PASS: foot reference alpha right7
+PASS: walk sword sparkle socket right7
+PASS: subpose atlas address down30
+PASS: subpose selection without logical phase change down30
+PASS: unique slot down7
+PASS: walk route base down7
+PASS: walk padding base down7
+PASS: walk route cloth down7
+PASS: walk padding cloth down7
+PASS: walk route skin down7
+PASS: walk padding skin down7
+PASS: walk route hair0 down7
+PASS: walk padding hair0 down7
+PASS: walk route hair1 down7
+PASS: walk padding hair1 down7
+PASS: walk route hair2 down7
+PASS: walk padding hair2 down7
+PASS: walk route cloak down7
+PASS: walk padding cloak down7
+PASS: walk route hood down7
+PASS: walk padding hood down7
+PASS: walk route leather down7
+PASS: walk padding leather down7
+PASS: walk route iron down7
+PASS: walk padding iron down7
+PASS: walk route sword down7
+PASS: walk padding sword down7
+PASS: walk route bow down7
+PASS: walk padding bow down7
+PASS: walk route effect down7
+PASS: hand grip alpha down7
+PASS: sword grip down7
+PASS: bow grip down7
+PASS: foot reference alpha down7
+PASS: foot reference alpha down7
+PASS: walk sword sparkle socket down7
+PASS: subpose atlas address left30
+PASS: subpose selection without logical phase change left30
+PASS: unique slot left7
+PASS: walk route base left7
+PASS: walk padding base left7
+PASS: walk route cloth left7
+PASS: walk padding cloth left7
+PASS: walk route skin left7
+PASS: walk padding skin left7
+PASS: walk route hair0 left7
+PASS: walk padding hair0 left7
+PASS: walk route hair1 left7
+PASS: walk padding hair1 left7
+PASS: walk route hair2 left7
+PASS: walk padding hair2 left7
+PASS: walk route cloak left7
+PASS: walk padding cloak left7
+PASS: walk route hood left7
+PASS: walk padding hood left7
+PASS: walk route leather left7
+PASS: walk padding leather left7
+PASS: walk route iron left7
+PASS: walk padding iron left7
+PASS: walk route sword left7
+PASS: walk padding sword left7
+PASS: walk route bow left7
+PASS: walk padding bow left7
+PASS: walk route effect left7
+PASS: hand grip alpha left7
+PASS: sword grip left7
+PASS: bow grip left7
+PASS: foot reference alpha left7
+PASS: foot reference alpha left7
+PASS: walk sword sparkle socket left7
+PASS: subpose atlas address up30
+PASS: subpose selection without logical phase change up30
+PASS: unique slot up7
+PASS: walk route base up7
+PASS: walk padding base up7
+PASS: walk route cloth up7
+PASS: walk padding cloth up7
+PASS: walk route skin up7
+PASS: walk padding skin up7
+PASS: walk route hair0 up7
+PASS: walk padding hair0 up7
+PASS: walk route hair1 up7
+PASS: walk padding hair1 up7
+PASS: walk route hair2 up7
+PASS: walk padding hair2 up7
+PASS: walk route cloak up7
+PASS: walk padding cloak up7
+PASS: walk route hood up7
+PASS: walk padding hood up7
+PASS: walk route leather up7
+PASS: walk padding leather up7
+PASS: walk route iron up7
+PASS: walk padding iron up7
+PASS: walk route sword up7
+PASS: walk padding sword up7
+PASS: walk route bow up7
+PASS: walk padding bow up7
+PASS: walk route effect up7
+PASS: hand grip alpha up7
+PASS: sword grip up7
+PASS: bow grip up7
+PASS: foot reference alpha up7
+PASS: foot reference alpha up7
+PASS: walk sword sparkle socket up7
+PASS: subpose atlas address right30
+PASS: subpose selection without logical phase change right30
+PASS: unique slot right7
+PASS: walk route base right7
+PASS: walk padding base right7
+PASS: walk route cloth right7
+PASS: walk padding cloth right7
+PASS: walk route skin right7
+PASS: walk padding skin right7
+PASS: walk route hair0 right7
+PASS: walk padding hair0 right7
+PASS: walk route hair1 right7
+PASS: walk padding hair1 right7
+PASS: walk route hair2 right7
+PASS: walk padding hair2 right7
+PASS: walk route cloak right7
+PASS: walk padding cloak right7
+PASS: walk route hood right7
+PASS: walk padding hood right7
+PASS: walk route leather right7
+PASS: walk padding leather right7
+PASS: walk route iron right7
+PASS: walk padding iron right7
+PASS: walk route sword right7
+PASS: walk padding sword right7
+PASS: walk route bow right7
+PASS: walk padding bow right7
+PASS: walk route effect right7
+PASS: hand grip alpha right7
+PASS: sword grip right7
+PASS: bow grip right7
+PASS: foot reference alpha right7
+PASS: foot reference alpha right7
+PASS: walk sword sparkle socket right7
+PASS: subpose atlas address down31
+PASS: subpose selection without logical phase change down31
+PASS: unique slot down7
+PASS: walk route base down7
+PASS: walk padding base down7
+PASS: walk route cloth down7
+PASS: walk padding cloth down7
+PASS: walk route skin down7
+PASS: walk padding skin down7
+PASS: walk route hair0 down7
+PASS: walk padding hair0 down7
+PASS: walk route hair1 down7
+PASS: walk padding hair1 down7
+PASS: walk route hair2 down7
+PASS: walk padding hair2 down7
+PASS: walk route cloak down7
+PASS: walk padding cloak down7
+PASS: walk route hood down7
+PASS: walk padding hood down7
+PASS: walk route leather down7
+PASS: walk padding leather down7
+PASS: walk route iron down7
+PASS: walk padding iron down7
+PASS: walk route sword down7
+PASS: walk padding sword down7
+PASS: walk route bow down7
+PASS: walk padding bow down7
+PASS: walk route effect down7
+PASS: hand grip alpha down7
+PASS: sword grip down7
+PASS: bow grip down7
+PASS: foot reference alpha down7
+PASS: foot reference alpha down7
+PASS: walk sword sparkle socket down7
+PASS: subpose atlas address left31
+PASS: subpose selection without logical phase change left31
+PASS: unique slot left7
+PASS: walk route base left7
+PASS: walk padding base left7
+PASS: walk route cloth left7
+PASS: walk padding cloth left7
+PASS: walk route skin left7
+PASS: walk padding skin left7
+PASS: walk route hair0 left7
+PASS: walk padding hair0 left7
+PASS: walk route hair1 left7
+PASS: walk padding hair1 left7
+PASS: walk route hair2 left7
+PASS: walk padding hair2 left7
+PASS: walk route cloak left7
+PASS: walk padding cloak left7
+PASS: walk route hood left7
+PASS: walk padding hood left7
+PASS: walk route leather left7
+PASS: walk padding leather left7
+PASS: walk route iron left7
+PASS: walk padding iron left7
+PASS: walk route sword left7
+PASS: walk padding sword left7
+PASS: walk route bow left7
+PASS: walk padding bow left7
+PASS: walk route effect left7
+PASS: hand grip alpha left7
+PASS: sword grip left7
+PASS: bow grip left7
+PASS: foot reference alpha left7
+PASS: foot reference alpha left7
+PASS: walk sword sparkle socket left7
+PASS: subpose atlas address up31
+PASS: subpose selection without logical phase change up31
+PASS: unique slot up7
+PASS: walk route base up7
+PASS: walk padding base up7
+PASS: walk route cloth up7
+PASS: walk padding cloth up7
+PASS: walk route skin up7
+PASS: walk padding skin up7
+PASS: walk route hair0 up7
+PASS: walk padding hair0 up7
+PASS: walk route hair1 up7
+PASS: walk padding hair1 up7
+PASS: walk route hair2 up7
+PASS: walk padding hair2 up7
+PASS: walk route cloak up7
+PASS: walk padding cloak up7
+PASS: walk route hood up7
+PASS: walk padding hood up7
+PASS: walk route leather up7
+PASS: walk padding leather up7
+PASS: walk route iron up7
+PASS: walk padding iron up7
+PASS: walk route sword up7
+PASS: walk padding sword up7
+PASS: walk route bow up7
+PASS: walk padding bow up7
+PASS: walk route effect up7
+PASS: hand grip alpha up7
+PASS: sword grip up7
+PASS: bow grip up7
+PASS: foot reference alpha up7
+PASS: foot reference alpha up7
+PASS: walk sword sparkle socket up7
+PASS: subpose atlas address right31
+PASS: subpose selection without logical phase change right31
+PASS: unique slot right7
+PASS: walk route base right7
+PASS: walk padding base right7
+PASS: walk route cloth right7
+PASS: walk padding cloth right7
+PASS: walk route skin right7
+PASS: walk padding skin right7
+PASS: walk route hair0 right7
+PASS: walk padding hair0 right7
+PASS: walk route hair1 right7
+PASS: walk padding hair1 right7
+PASS: walk route hair2 right7
+PASS: walk padding hair2 right7
+PASS: walk route cloak right7
+PASS: walk padding cloak right7
+PASS: walk route hood right7
+PASS: walk padding hood right7
+PASS: walk route leather right7
+PASS: walk padding leather right7
+PASS: walk route iron right7
+PASS: walk padding iron right7
+PASS: walk route sword right7
+PASS: walk padding sword right7
+PASS: walk route bow right7
+PASS: walk padding bow right7
+PASS: walk route effect right7
+PASS: hand grip alpha right7
+PASS: sword grip right7
+PASS: bow grip right7
+PASS: foot reference alpha right7
+PASS: foot reference alpha right7
+PASS: walk sword sparkle socket right7
+PASS: 128 addressable walk subposes
+PASS: legacy explicit key pose down0
+PASS: legacy explicit key pose down1
+PASS: legacy explicit key pose down2
+PASS: legacy explicit key pose down3
+PASS: legacy explicit key pose down4
+PASS: legacy explicit key pose down5
+PASS: legacy explicit key pose down6
+PASS: legacy explicit key pose down7
+PASS: legacy explicit key pose left0
+PASS: legacy explicit key pose left1
+PASS: legacy explicit key pose left2
+PASS: legacy explicit key pose left3
+PASS: legacy explicit key pose left4
+PASS: legacy explicit key pose left5
+PASS: legacy explicit key pose left6
+PASS: legacy explicit key pose left7
+PASS: legacy explicit key pose up0
+PASS: legacy explicit key pose up1
+PASS: legacy explicit key pose up2
+PASS: legacy explicit key pose up3
+PASS: legacy explicit key pose up4
+PASS: legacy explicit key pose up5
+PASS: legacy explicit key pose up6
+PASS: legacy explicit key pose up7
+PASS: legacy explicit key pose right0
+PASS: legacy explicit key pose right1
+PASS: legacy explicit key pose right2
+PASS: legacy explicit key pose right3
+PASS: legacy explicit key pose right4
+PASS: legacy explicit key pose right5
+PASS: legacy explicit key pose right6
+PASS: legacy explicit key pose right7
+PASS: non-walk socket contract idledown0
+PASS: non-walk socket contract idledown1
+PASS: non-walk socket contract idledown2
+PASS: non-walk socket contract idledown3
+PASS: non-walk socket contract idleleft0
+PASS: non-walk socket contract idleleft1
+PASS: non-walk socket contract idleleft2
+PASS: non-walk socket contract idleleft3
+PASS: non-walk socket contract idleup0
+PASS: non-walk socket contract idleup1
+PASS: non-walk socket contract idleup2
+PASS: non-walk socket contract idleup3
+PASS: non-walk socket contract idleright0
+PASS: non-walk socket contract idleright1
+PASS: non-walk socket contract idleright2
+PASS: non-walk socket contract idleright3
+PASS: non-walk socket contract rundown0
+PASS: non-walk socket contract rundown1
+PASS: non-walk socket contract rundown2
+PASS: non-walk socket contract rundown3
+PASS: non-walk socket contract rundown4
+PASS: non-walk socket contract rundown5
+PASS: non-walk socket contract rundown6
+PASS: non-walk socket contract rundown7
+PASS: non-walk socket contract runleft0
+PASS: non-walk socket contract runleft1
+PASS: non-walk socket contract runleft2
+PASS: non-walk socket contract runleft3
+PASS: non-walk socket contract runleft4
+PASS: non-walk socket contract runleft5
+PASS: non-walk socket contract runleft6
+PASS: non-walk socket contract runleft7
+PASS: non-walk socket contract runup0
+PASS: non-walk socket contract runup1
+PASS: non-walk socket contract runup2
+PASS: non-walk socket contract runup3
+PASS: non-walk socket contract runup4
+PASS: non-walk socket contract runup5
+PASS: non-walk socket contract runup6
+PASS: non-walk socket contract runup7
+PASS: non-walk socket contract runright0
+PASS: non-walk socket contract runright1
+PASS: non-walk socket contract runright2
+PASS: non-walk socket contract runright3
+PASS: non-walk socket contract runright4
+PASS: non-walk socket contract runright5
+PASS: non-walk socket contract runright6
+PASS: non-walk socket contract runright7
+PASS: non-walk socket contract meleedown0
+PASS: non-walk socket contract meleedown1
+PASS: non-walk socket contract meleedown2
+PASS: non-walk socket contract meleedown3
+PASS: non-walk socket contract meleedown4
+PASS: non-walk socket contract meleedown5
+PASS: non-walk socket contract meleedown6
+PASS: non-walk socket contract meleedown7
+PASS: non-walk socket contract meleeleft0
+PASS: non-walk socket contract meleeleft1
+PASS: non-walk socket contract meleeleft2
+PASS: non-walk socket contract meleeleft3
+PASS: non-walk socket contract meleeleft4
+PASS: non-walk socket contract meleeleft5
+PASS: non-walk socket contract meleeleft6
+PASS: non-walk socket contract meleeleft7
+PASS: non-walk socket contract meleeup0
+PASS: non-walk socket contract meleeup1
+PASS: non-walk socket contract meleeup2
+PASS: non-walk socket contract meleeup3
+PASS: non-walk socket contract meleeup4
+PASS: non-walk socket contract meleeup5
+PASS: non-walk socket contract meleeup6
+PASS: non-walk socket contract meleeup7
+PASS: non-walk socket contract meleeright0
+PASS: non-walk socket contract meleeright1
+PASS: non-walk socket contract meleeright2
+PASS: non-walk socket contract meleeright3
+PASS: non-walk socket contract meleeright4
+PASS: non-walk socket contract meleeright5
+PASS: non-walk socket contract meleeright6
+PASS: non-walk socket contract meleeright7
+PASS: non-walk socket contract rangeddown0
+PASS: non-walk socket contract rangeddown1
+PASS: non-walk socket contract rangeddown2
+PASS: non-walk socket contract rangeddown3
+PASS: non-walk socket contract rangeddown4
+PASS: non-walk socket contract rangeddown5
+PASS: non-walk socket contract rangeddown6
+PASS: non-walk socket contract rangeddown7
+PASS: non-walk socket contract rangedleft0
+PASS: non-walk socket contract rangedleft1
+PASS: non-walk socket contract rangedleft2
+PASS: non-walk socket contract rangedleft3
+PASS: non-walk socket contract rangedleft4
+PASS: non-walk socket contract rangedleft5
+PASS: non-walk socket contract rangedleft6
+PASS: non-walk socket contract rangedleft7
+PASS: non-walk socket contract rangedup0
+PASS: non-walk socket contract rangedup1
+PASS: non-walk socket contract rangedup2
+PASS: non-walk socket contract rangedup3
+PASS: non-walk socket contract rangedup4
+PASS: non-walk socket contract rangedup5
+PASS: non-walk socket contract rangedup6
+PASS: non-walk socket contract rangedup7
+PASS: non-walk socket contract rangedright0
+PASS: non-walk socket contract rangedright1
+PASS: non-walk socket contract rangedright2
+PASS: non-walk socket contract rangedright3
+PASS: non-walk socket contract rangedright4
+PASS: non-walk socket contract rangedright5
+PASS: non-walk socket contract rangedright6
+PASS: non-walk socket contract rangedright7
+PASS: non-walk socket contract guarddown0
+PASS: non-walk socket contract guarddown1
+PASS: non-walk socket contract guarddown2
+PASS: non-walk socket contract guarddown3
+PASS: non-walk socket contract guardleft0
+PASS: non-walk socket contract guardleft1
+PASS: non-walk socket contract guardleft2
+PASS: non-walk socket contract guardleft3
+PASS: non-walk socket contract guardup0
+PASS: non-walk socket contract guardup1
+PASS: non-walk socket contract guardup2
+PASS: non-walk socket contract guardup3
+PASS: non-walk socket contract guardright0
+PASS: non-walk socket contract guardright1
+PASS: non-walk socket contract guardright2
+PASS: non-walk socket contract guardright3
+PASS: non-walk socket contract dodgedown0
+PASS: non-walk socket contract dodgedown1
+PASS: non-walk socket contract dodgedown2
+PASS: non-walk socket contract dodgedown3
+PASS: non-walk socket contract dodgedown4
+PASS: non-walk socket contract dodgedown5
+PASS: non-walk socket contract dodgeleft0
+PASS: non-walk socket contract dodgeleft1
+PASS: non-walk socket contract dodgeleft2
+PASS: non-walk socket contract dodgeleft3
+PASS: non-walk socket contract dodgeleft4
+PASS: non-walk socket contract dodgeleft5
+PASS: non-walk socket contract dodgeup0
+PASS: non-walk socket contract dodgeup1
+PASS: non-walk socket contract dodgeup2
+PASS: non-walk socket contract dodgeup3
+PASS: non-walk socket contract dodgeup4
+PASS: non-walk socket contract dodgeup5
+PASS: non-walk socket contract dodgeright0
+PASS: non-walk socket contract dodgeright1
+PASS: non-walk socket contract dodgeright2
+PASS: non-walk socket contract dodgeright3
+PASS: non-walk socket contract dodgeright4
+PASS: non-walk socket contract dodgeright5
+PASS: non-walk socket contract hitdown0
+PASS: non-walk socket contract hitdown1
+PASS: non-walk socket contract hitdown2
+PASS: non-walk socket contract hitdown3
+PASS: non-walk socket contract hitleft0
+PASS: non-walk socket contract hitleft1
+PASS: non-walk socket contract hitleft2
+PASS: non-walk socket contract hitleft3
+PASS: non-walk socket contract hitup0
+PASS: non-walk socket contract hitup1
+PASS: non-walk socket contract hitup2
+PASS: non-walk socket contract hitup3
+PASS: non-walk socket contract hitright0
+PASS: non-walk socket contract hitright1
+PASS: non-walk socket contract hitright2
+PASS: non-walk socket contract hitright3
+PASS: non-walk socket contract deathdown0
+PASS: non-walk socket contract deathdown1
+PASS: non-walk socket contract deathdown2
+PASS: non-walk socket contract deathdown3
+PASS: non-walk socket contract deathdown4
+PASS: non-walk socket contract deathdown5
+PASS: non-walk socket contract deathleft0
+PASS: non-walk socket contract deathleft1
+PASS: non-walk socket contract deathleft2
+PASS: non-walk socket contract deathleft3
+PASS: non-walk socket contract deathleft4
+PASS: non-walk socket contract deathleft5
+PASS: non-walk socket contract deathup0
+PASS: non-walk socket contract deathup1
+PASS: non-walk socket contract deathup2
+PASS: non-walk socket contract deathup3
+PASS: non-walk socket contract deathup4
+PASS: non-walk socket contract deathup5
+PASS: non-walk socket contract deathright0
+PASS: non-walk socket contract deathright1
+PASS: non-walk socket contract deathright2
+PASS: non-walk socket contract deathright3
+PASS: non-walk socket contract deathright4
+PASS: non-walk socket contract deathright5

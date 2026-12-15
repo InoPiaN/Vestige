@@ -1,0 +1,54 @@
+{
+  "mean_changed_pixels": {
+    "down_idle": {
+      "old_enter": 1031.5,
+      "new_enter": 984.25,
+      "old_return": 945.5,
+      "new_return": 198.75
+    },
+    "down_walk": {
+      "old_enter": 1050.03,
+      "new_enter": 980.81,
+      "old_return": 975.25,
+      "new_return": 552.38
+    },
+    "left_idle": {
+      "old_enter": 892,
+      "new_enter": 1087.5,
+      "old_return": 809.5,
+      "new_return": 153
+    },
+    "left_walk": {
+      "old_enter": 948.5,
+      "new_enter": 1030.59,
+      "old_return": 872,
+      "new_return": 538.78
+    },
+    "up_idle": {
+      "old_enter": 1005,
+      "new_enter": 1006.5,
+      "old_return": 945.5,
+      "new_return": 178.5
+    },
+    "up_walk": {
+      "old_enter": 1022.94,
+      "new_enter": 998.03,
+      "old_return": 972.56,
+      "new_return": 542.28
+    },
+    "right_idle": {
+      "old_enter": 885.5,
+      "new_enter": 1088.5,
+      "old_return": 800.5,
+      "new_return": 144.5
+    },
+    "right_walk": {
+      "old_enter": 946.41,
+      "new_enter": 1028.81,
+      "old_return": 865.28,
+      "new_return": 535.25
+    }
+  },
+  "max_spark_offset_px": 6.325,
+  "village_attacks": 12
+}

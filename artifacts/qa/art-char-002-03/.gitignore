@@ -1,0 +1,5 @@
+# Generated intermediates. Keep each first post-command image referenced by the CSV.
+/rendered/motion/*.png
+!/rendered/motion/iron_sword-*-00.png
+!/rendered/motion/none-*-00.png
+!/rendered/motion/shortbow-*-00.png

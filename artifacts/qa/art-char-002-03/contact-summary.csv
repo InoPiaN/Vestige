@@ -1,0 +1,13 @@
+direction,weapon,before,after,first_frame,arc_pixels,projectile_pixels,simulation_delay_ms,image
+down,iron_sword,50,28,2,69,0,0.0,motion/iron_sword-down-00.png
+down,none,50,41,2,0,0,0.0,motion/none-down-00.png
+down,shortbow,50,34,5,0,28,0.0,motion/shortbow-down-00.png
+left,iron_sword,50,28,2,70,0,0.0,motion/iron_sword-left-00.png
+left,none,50,41,2,0,0,0.0,motion/none-left-00.png
+left,shortbow,50,34,5,0,28,0.0,motion/shortbow-left-00.png
+up,iron_sword,50,28,2,69,0,0.0,motion/iron_sword-up-00.png
+up,none,50,41,2,0,0,0.0,motion/none-up-00.png
+up,shortbow,50,34,5,0,28,0.0,motion/shortbow-up-00.png
+right,iron_sword,50,28,2,70,0,0.0,motion/iron_sword-right-00.png
+right,none,50,41,2,0,0,0.0,motion/none-right-00.png
+right,shortbow,50,34,5,0,28,0.0,motion/shortbow-right-00.png

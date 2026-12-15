@@ -32,17 +32,25 @@ def changed(a, b):
 
 def transitions():
     frames = [rgb(MOTION / f"transition-{i:02}.png") for i in range(60)]
+    archived = [rgb(PREVIOUS / f"transition-{i:02}.png") for i in (19, 20, 39, 40)]
     measurements = {}
     for d, name in enumerate(DIRS):
         x = 170 + d*290
         before = [cell(frames[i], x, 280) for i in (19, 20, 39, 40)]
         after = [cell(frames[i], x, 500) for i in (19, 20, 39, 40)]
+        for i, image in enumerate(archived):
+            assert changed(before[i], cell(image, x, 500)) == 0, (name, i, "002-02 reference drift")
         assert not changed(before[0], after[0]) and not changed(before[3], after[3])
         baseline = changed(*before[:2])
         assert baseline == (366, 510, 371, 510)[d], (name, baseline)
         assert changed(*before[2:]) == (304,468,332,472)[d]
         measurements[name] = dict(previous=baseline, candidate=changed(*after[:2]),
                                   stop_previous=changed(*before[2:]), stop_candidate=changed(*after[2:]))
+        for label, pair in (("stop_bands_previous", before[2:]), ("stop_bands_candidate", after[2:])):
+            measurements[name][label] = [
+                changed(*(im.crop((0, y0, 72, y1)) for im in pair))
+                for y0, y1 in ((0, 17), (17, 41), (41, 72))
+            ]
     gif("idle-walk-idle", [im.crop((50, 174, 1160, 560)) for im in frames], 20)
     return measurements
 
@@ -56,6 +64,12 @@ def gif(name, frames, fps):
 def equipment():
     bare = {}
     comparison = rgb(RENDER / "walk-comparison.png")
+    overlays = [(0, 1, "sword"), (0, 2, "bow"), (1, 4, "leather"),
+                (1, 5, "iron"), (5, 7, "cloak"), (7, 6, "hood")]
+    masks = {}
+    for _, _, key in overlays:
+        with Image.open(AUDIT.parent / (key + ".png")) as layer:
+            masks[key] = layer.getchannel("A")
     for d, name in enumerate(DIRS):
         for subframe in range(4):
             sheet = rgb(RENDER / f"gear-walk-{name}-{subframe}.png")
@@ -68,7 +82,15 @@ def equipment():
                 assert rows[1].getpixel(grip) == (118, 87, 61), (name, f, "sword")
                 assert rows[2].getpixel(grip) == (100, 80, 59), (name, f, "bow")
                 if subframe==0: assert changed(rows[1], cell(comparison, x, 96+116*(2*d+1))) == 0
-                assert all(changed(rows[i], rows[j]) for i, j in [(0,1),(0,2),(1,4),(4,5),(5,7),(6,7)])
+                assert changed(rows[4], rows[5]), (name, f, subframe, "armor")
+                # An equipment toggle must be visible and stay inside its own
+                # source silhouette, even when other gear occludes part of it.
+                cx, cy = (72*n for n in slot["cell"])
+                for a, b, key in overlays:
+                    diff = ImageChops.difference(rows[a], rows[b])
+                    assert diff.getbbox(), (name, f, subframe, key, "invisible")
+                    diff.paste((0, 0, 0), mask=masks[key].crop((cx, cy, cx+72, cy+72)))
+                    assert diff.getbbox() is None, (name, f, subframe, key, "outside mask")
                 sx, sy = slot["effect_socket"]
                 t = f//2
                 # Godot snaps the sparkle top left to the nearest whole world pixel.
@@ -77,6 +99,7 @@ def equipment():
                 assert all(rows[3].getpixel((u+i,v+j)) == (180,228,235)
                            for i in range(2) for j in range(2)), (name, f, "spark", u, v)
             assert len({bare[name, f, subframe].tobytes() for f in range(8)}) == 8
+        assert len({bare[name, i//4, i%4].tobytes() for i in range(32)}) == 32, name
     return bare
 
 
@@ -99,7 +122,10 @@ def locate(screen, template, point, actor):
 
 def contacts(bare):
     trace = json.loads((RENDER / "ground.json").read_text())
-    assert len(trace) == 260
+    reference = json.loads((PREVIOUS.parent / "ground.json").read_text())
+    assert len(trace) == len(reference) == 260
+    for actual, old in zip(trace, reference):
+        assert all(actual[k] == old[k] for k in old), (actual, old)
     samples = {(r["direction"], r["tick"]): r for r in trace}
     results = {}
     with (OUT / "contacts.csv").open("w", newline="") as stream:
@@ -126,7 +152,10 @@ def contacts(bare):
                     actor = (round(r["x"]*32), round(r["y"]*32))
                     screen = rgb(MOTION / f"ground-{name}-{tick:03}.png")
                     assert screen.size == (960, 640)
-                    pos = locate(screen, bare[name, f, subframe], slot["feet"][foot]["point"], actor)
+                    try:
+                        pos = locate(screen, bare[name, f, subframe], slot["feet"][foot]["point"], actor)
+                    except AssertionError as error:
+                        raise AssertionError((name, tick, f, subframe, foot, error.args)) from error
                     if not offset:
                         start = prev = pos
                         cx, cy = actor
@@ -145,11 +174,44 @@ def contacts(bare):
     return results
 
 
+def preserved_sheets():
+    states = ("idle", "run", "melee", "ranged", "guard", "dodge", "hit", "death")
+    for state in states:
+        filename = f"frames-{state}.png"
+        old, new = rgb(PREVIOUS.parent / filename), rgb(RENDER / filename)
+        assert old.size == new.size and ImageChops.difference(old, new).getbbox() is None, state
+    return states
+
+
+def slow_cycle():
+    # All 32 successive 1/64 s poses. Keep the village background stationary.
+    samples = json.loads((RENDER / "ground.json").read_text())
+    frames = []
+    for tick in range(32):
+        frame = Image.new("RGB", (288, 288))
+        for index, name in enumerate(DIRS):
+            mid = samples[index*65 + 16]
+            assert mid["direction"] == name and mid["tick"] == 16
+            x, y = round(mid["x"]*32), round(mid["y"]*32)-8
+            screen = rgb(MOTION / f"ground-{name}-{tick:03}.png")
+            frame.paste(screen.crop((x-72, y-72, x+72, y+72)), (index%2*144, index//2*144))
+        frames.append(frame.resize((864, 864), Image.Resampling.NEAREST))
+    gif("ground-cycle-4x-slow", frames, 16)
+
+
 if __name__ == "__main__":
-    stats = {"idle2_walk0": transitions(), "support": contacts(equipment())}
+    stats = {"idle2_walk0": transitions(), "support": contacts(equipment()),
+             "unchanged_rgb": preserved_sheets()}
+    stats["targets"] = {}
+    for name, intervals in stats["support"].items():
+        net, path = (3, 10) if name in ("left", "right") else (5, 8)
+        stats["targets"][name] = all(s["net"] <= net and s["path"] <= path for s in intervals)
     (OUT / "measurements.json").write_text(json.dumps(stats, indent=2)+"\n")
     print(stats)
     gif("walk-comparison", [rgb(MOTION / f"transition-{i:02}.png").crop((50,174,1160,560))
                             for i in range(20, 40)], 20)
     gif("village", [rgb(MOTION / f"world-walk-{i:02}.png") for i in range(20)], 20)
     gif("turn", [rgb(MOTION / f"turn-{i:02}.png").crop((325,225,575,445)) for i in range(80)], 32)
+    slow_cycle()
+    if not all(stats["targets"].values()):
+        raise SystemExit("Support motion exceeds the 002-02B limits")

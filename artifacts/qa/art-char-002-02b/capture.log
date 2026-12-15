@@ -1,0 +1,1302 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+OpenGL API 4.1 Metal - 90.5 - Compatibility - Using Device: Apple - Apple M2
+
+RENDERER: Apple M2 / macOS
+PASS: main scene synthetic single world
+PASS: capture village
+PASS: capture collision
+PASS: uninterrupted village step 0
+PASS: capture motion/world-walk-00
+PASS: uninterrupted village step 1
+PASS: capture motion/world-walk-01
+PASS: uninterrupted village step 2
+PASS: capture motion/world-walk-02
+PASS: uninterrupted village step 3
+PASS: capture motion/world-walk-03
+PASS: uninterrupted village step 4
+PASS: capture motion/world-walk-04
+PASS: uninterrupted village step 5
+PASS: capture motion/world-walk-05
+PASS: uninterrupted village step 6
+PASS: capture motion/world-walk-06
+PASS: uninterrupted village step 7
+PASS: capture motion/world-walk-07
+PASS: uninterrupted village step 8
+PASS: capture motion/world-walk-08
+PASS: uninterrupted village step 9
+PASS: capture motion/world-walk-09
+PASS: uninterrupted village step 10
+PASS: capture motion/world-walk-10
+PASS: uninterrupted village step 11
+PASS: capture motion/world-walk-11
+PASS: uninterrupted village step 12
+PASS: capture motion/world-walk-12
+PASS: uninterrupted village step 13
+PASS: capture motion/world-walk-13
+PASS: uninterrupted village step 14
+PASS: capture motion/world-walk-14
+PASS: uninterrupted village step 15
+PASS: capture motion/world-walk-15
+PASS: uninterrupted village step 16
+PASS: capture motion/world-walk-16
+PASS: uninterrupted village step 17
+PASS: capture motion/world-walk-17
+PASS: uninterrupted village step 18
+PASS: capture motion/world-walk-18
+PASS: uninterrupted village step 19
+PASS: capture motion/world-walk-19
+PASS: real input keeps 3.2 speed through visual run
+PASS: same speed retains grounded walk
+PASS: real input release returns to idle
+PASS: capture motion/world-dodge-00
+PASS: capture motion/world-dodge-01
+PASS: capture motion/world-dodge-02
+PASS: capture motion/world-dodge-03
+PASS: capture motion/world-dodge-04
+PASS: capture motion/world-dodge-05
+PASS: capture motion/world-dodge-06
+PASS: capture motion/world-dodge-07
+PASS: dodge rule moves 5.8 units per second
+PASS: combat fixture retains real equipped weapon iron_sword
+CONTACT_SAMPLE: iron_sword hp=78 visual={ "state": "melee", "direction": "right", "frame": 2, "visible": true } attack=0.5 shot=0.0 hurt=0.0
+PASS: immediate hit matches visual contact iron_sword
+PASS: capture combat-initial-iron_sword
+PASS: capture motion/world-iron_sword-00
+PASS: capture motion/world-iron_sword-01
+PASS: capture motion/world-iron_sword-02
+PASS: capture motion/world-iron_sword-03
+PASS: capture motion/world-iron_sword-04
+PASS: capture motion/world-iron_sword-05
+PASS: capture motion/world-iron_sword-06
+PASS: capture motion/world-iron_sword-07
+PASS: capture motion/world-iron_sword-08
+PASS: capture motion/world-iron_sword-09
+PASS: capture motion/world-iron_sword-10
+PASS: capture motion/world-iron_sword-11
+PASS: capture motion/world-iron_sword-12
+PASS: capture motion/world-iron_sword-13
+PASS: capture motion/world-iron_sword-14
+PASS: combat fixture retains real equipped weapon shortbow
+CONTACT_SAMPLE: shortbow hp=84 visual={ "state": "ranged", "direction": "right", "frame": 5, "visible": true } attack=0.7 shot=0.2 hurt=0.0
+PASS: immediate hit matches visual contact shortbow
+PASS: capture combat-initial-shortbow
+PASS: capture motion/world-shortbow-00
+PASS: capture motion/world-shortbow-01
+PASS: capture motion/world-shortbow-02
+PASS: capture motion/world-shortbow-03
+PASS: capture motion/world-shortbow-04
+PASS: capture motion/world-shortbow-05
+PASS: capture motion/world-shortbow-06
+PASS: capture motion/world-shortbow-07
+PASS: capture motion/world-shortbow-08
+PASS: capture motion/world-shortbow-09
+PASS: capture motion/world-shortbow-10
+PASS: capture motion/world-shortbow-11
+PASS: capture motion/world-shortbow-12
+PASS: capture motion/world-shortbow-13
+PASS: capture motion/world-shortbow-14
+PASS: capture creation-preview
+PASS: creation preview receives cleaned selected appearance
+PASS: real dialogue bran
+PASS: capture dialogue-bran
+PASS: real dialogue sera
+PASS: capture dialogue-sera
+PASS: real dialogue kael
+PASS: capture dialogue-kael
+PASS: capture frames-idle
+PASS: capture frames-walk
+PASS: capture frames-run
+PASS: capture frames-melee
+PASS: capture frames-ranged
+PASS: capture frames-guard
+PASS: capture frames-dodge
+PASS: capture frames-hit
+PASS: capture frames-death
+PASS: capture equipment-down
+PASS: capture equipment-left
+PASS: capture equipment-up
+PASS: capture equipment-right
+PASS: capture directions-and-feet
+PASS: capture npc-walk-bran
+PASS: capture npc-walk-sera
+PASS: capture npc-walk-kael
+PASS: capture motion/walk-00
+PASS: capture motion/walk-01
+PASS: capture motion/walk-02
+PASS: capture motion/walk-03
+PASS: capture motion/walk-04
+PASS: capture motion/walk-05
+PASS: capture motion/walk-06
+PASS: capture motion/walk-07
+PASS: capture motion/walk-08
+PASS: capture motion/walk-09
+PASS: capture motion/walk-10
+PASS: capture motion/walk-11
+PASS: capture motion/walk-12
+PASS: capture motion/walk-13
+PASS: capture motion/walk-14
+PASS: capture motion/walk-15
+PASS: capture motion/walk-16
+PASS: capture motion/walk-17
+PASS: capture motion/walk-18
+PASS: capture motion/walk-19
+PASS: capture motion/melee-00
+PASS: capture motion/melee-01
+PASS: capture motion/melee-02
+PASS: capture motion/melee-03
+PASS: capture motion/melee-04
+PASS: capture motion/melee-05
+PASS: capture motion/melee-06
+PASS: capture motion/melee-07
+PASS: capture motion/melee-08
+PASS: capture motion/melee-09
+PASS: capture motion/melee-10
+PASS: capture motion/melee-11
+PASS: capture motion/melee-12
+PASS: capture motion/melee-13
+PASS: capture motion/melee-14
+PASS: capture motion/melee-15
+PASS: capture motion/melee-16
+PASS: capture motion/melee-17
+PASS: capture motion/melee-18
+PASS: capture motion/melee-19
+PASS: capture motion/ranged-00
+PASS: capture motion/ranged-01
+PASS: capture motion/ranged-02
+PASS: capture motion/ranged-03
+PASS: capture motion/ranged-04
+PASS: capture motion/ranged-05
+PASS: capture motion/ranged-06
+PASS: capture motion/ranged-07
+PASS: capture motion/ranged-08
+PASS: capture motion/ranged-09
+PASS: capture motion/ranged-10
+PASS: capture motion/ranged-11
+PASS: capture motion/ranged-12
+PASS: capture motion/ranged-13
+PASS: capture motion/ranged-14
+PASS: capture motion/ranged-15
+PASS: capture motion/ranged-16
+PASS: capture motion/ranged-17
+PASS: capture motion/ranged-18
+PASS: capture motion/ranged-19
+PASS: capture motion/dodge-00
+PASS: capture motion/dodge-01
+PASS: capture motion/dodge-02
+PASS: capture motion/dodge-03
+PASS: capture motion/dodge-04
+PASS: capture motion/dodge-05
+PASS: capture motion/dodge-06
+PASS: capture motion/dodge-07
+PASS: capture motion/dodge-08
+PASS: capture motion/dodge-09
+PASS: capture motion/dodge-10
+PASS: capture motion/dodge-11
+PASS: capture motion/dodge-12
+PASS: capture motion/dodge-13
+PASS: capture motion/dodge-14
+PASS: capture motion/dodge-15
+PASS: capture motion/dodge-16
+PASS: capture motion/dodge-17
+PASS: capture motion/dodge-18
+PASS: capture motion/dodge-19
+PASS: capture motion/death-00
+PASS: capture motion/death-01
+PASS: capture motion/death-02
+PASS: capture motion/death-03
+PASS: capture motion/death-04
+PASS: capture motion/death-05
+PASS: capture motion/death-06
+PASS: capture motion/death-07
+PASS: capture motion/death-08
+PASS: capture motion/death-09
+PASS: capture motion/death-10
+PASS: capture motion/death-11
+PASS: capture motion/death-12
+PASS: capture motion/death-13
+PASS: capture motion/death-14
+PASS: capture motion/death-15
+PASS: capture motion/death-16
+PASS: capture motion/death-17
+PASS: capture motion/death-18
+PASS: capture motion/death-19
+PASS: capture walk-comparison
+PASS: capture gear-walk-down-0
+PASS: capture gear-walk-down-1
+PASS: capture gear-walk-down-2
+PASS: capture gear-walk-down-3
+PASS: capture gear-walk-left-0
+PASS: capture gear-walk-left-1
+PASS: capture gear-walk-left-2
+PASS: capture gear-walk-left-3
+PASS: capture gear-walk-up-0
+PASS: capture gear-walk-up-1
+PASS: capture gear-walk-up-2
+PASS: capture gear-walk-up-3
+PASS: capture gear-walk-right-0
+PASS: capture gear-walk-right-1
+PASS: capture gear-walk-right-2
+PASS: capture gear-walk-right-3
+PASS: capture motion/transition-00
+PASS: capture motion/transition-01
+PASS: capture motion/transition-02
+PASS: capture motion/transition-03
+PASS: capture motion/transition-04
+PASS: capture motion/transition-05
+PASS: capture motion/transition-06
+PASS: capture motion/transition-07
+PASS: capture motion/transition-08
+PASS: capture motion/transition-09
+PASS: capture motion/transition-10
+PASS: capture motion/transition-11
+PASS: capture motion/transition-12
+PASS: capture motion/transition-13
+PASS: capture motion/transition-14
+PASS: capture motion/transition-15
+PASS: capture motion/transition-16
+PASS: capture motion/transition-17
+PASS: capture motion/transition-18
+PASS: capture motion/transition-19
+PASS: capture motion/transition-20
+PASS: capture motion/transition-21
+PASS: capture motion/transition-22
+PASS: capture motion/transition-23
+PASS: capture motion/transition-24
+PASS: capture motion/transition-25
+PASS: capture motion/transition-26
+PASS: capture motion/transition-27
+PASS: capture motion/transition-28
+PASS: capture motion/transition-29
+PASS: capture motion/transition-30
+PASS: capture motion/transition-31
+PASS: capture motion/transition-32
+PASS: capture motion/transition-33
+PASS: capture motion/transition-34
+PASS: capture motion/transition-35
+PASS: capture motion/transition-36
+PASS: capture motion/transition-37
+PASS: capture motion/transition-38
+PASS: capture motion/transition-39
+PASS: capture motion/transition-40
+PASS: capture motion/transition-41
+PASS: capture motion/transition-42
+PASS: capture motion/transition-43
+PASS: capture motion/transition-44
+PASS: capture motion/transition-45
+PASS: capture motion/transition-46
+PASS: capture motion/transition-47
+PASS: capture motion/transition-48
+PASS: capture motion/transition-49
+PASS: capture motion/transition-50
+PASS: capture motion/transition-51
+PASS: capture motion/transition-52
+PASS: capture motion/transition-53
+PASS: capture motion/transition-54
+PASS: capture motion/transition-55
+PASS: capture motion/transition-56
+PASS: capture motion/transition-57
+PASS: capture motion/transition-58
+PASS: capture motion/transition-59
+PASS: phase down 0
+PASS: subphase down 0
+PASS: capture motion/ground-down-000
+PASS: phase down 1
+PASS: subphase down 1
+PASS: capture motion/ground-down-001
+PASS: phase down 2
+PASS: subphase down 2
+PASS: capture motion/ground-down-002
+PASS: phase down 3
+PASS: subphase down 3
+PASS: capture motion/ground-down-003
+PASS: phase down 4
+PASS: subphase down 4
+PASS: capture motion/ground-down-004
+PASS: phase down 5
+PASS: subphase down 5
+PASS: capture motion/ground-down-005
+PASS: phase down 6
+PASS: subphase down 6
+PASS: capture motion/ground-down-006
+PASS: phase down 7
+PASS: subphase down 7
+PASS: capture motion/ground-down-007
+PASS: phase down 8
+PASS: subphase down 8
+PASS: capture motion/ground-down-008
+PASS: phase down 9
+PASS: subphase down 9
+PASS: capture motion/ground-down-009
+PASS: phase down 10
+PASS: subphase down 10
+PASS: capture motion/ground-down-010
+PASS: phase down 11
+PASS: subphase down 11
+PASS: capture motion/ground-down-011
+PASS: phase down 12
+PASS: subphase down 12
+PASS: capture motion/ground-down-012
+PASS: phase down 13
+PASS: subphase down 13
+PASS: capture motion/ground-down-013
+PASS: phase down 14
+PASS: subphase down 14
+PASS: capture motion/ground-down-014
+PASS: phase down 15
+PASS: subphase down 15
+PASS: capture motion/ground-down-015
+PASS: phase down 16
+PASS: subphase down 16
+PASS: capture motion/ground-down-016
+PASS: phase down 17
+PASS: subphase down 17
+PASS: capture motion/ground-down-017
+PASS: phase down 18
+PASS: subphase down 18
+PASS: capture motion/ground-down-018
+PASS: phase down 19
+PASS: subphase down 19
+PASS: capture motion/ground-down-019
+PASS: phase down 20
+PASS: subphase down 20
+PASS: capture motion/ground-down-020
+PASS: phase down 21
+PASS: subphase down 21
+PASS: capture motion/ground-down-021
+PASS: phase down 22
+PASS: subphase down 22
+PASS: capture motion/ground-down-022
+PASS: phase down 23
+PASS: subphase down 23
+PASS: capture motion/ground-down-023
+PASS: phase down 24
+PASS: subphase down 24
+PASS: capture motion/ground-down-024
+PASS: phase down 25
+PASS: subphase down 25
+PASS: capture motion/ground-down-025
+PASS: phase down 26
+PASS: subphase down 26
+PASS: capture motion/ground-down-026
+PASS: phase down 27
+PASS: subphase down 27
+PASS: capture motion/ground-down-027
+PASS: phase down 28
+PASS: subphase down 28
+PASS: capture motion/ground-down-028
+PASS: phase down 29
+PASS: subphase down 29
+PASS: capture motion/ground-down-029
+PASS: phase down 30
+PASS: subphase down 30
+PASS: capture motion/ground-down-030
+PASS: phase down 31
+PASS: subphase down 31
+PASS: capture motion/ground-down-031
+PASS: phase down 32
+PASS: subphase down 32
+PASS: capture motion/ground-down-032
+PASS: phase down 33
+PASS: subphase down 33
+PASS: capture motion/ground-down-033
+PASS: phase down 34
+PASS: subphase down 34
+PASS: capture motion/ground-down-034
+PASS: phase down 35
+PASS: subphase down 35
+PASS: capture motion/ground-down-035
+PASS: phase down 36
+PASS: subphase down 36
+PASS: capture motion/ground-down-036
+PASS: phase down 37
+PASS: subphase down 37
+PASS: capture motion/ground-down-037
+PASS: phase down 38
+PASS: subphase down 38
+PASS: capture motion/ground-down-038
+PASS: phase down 39
+PASS: subphase down 39
+PASS: capture motion/ground-down-039
+PASS: phase down 40
+PASS: subphase down 40
+PASS: capture motion/ground-down-040
+PASS: phase down 41
+PASS: subphase down 41
+PASS: capture motion/ground-down-041
+PASS: phase down 42
+PASS: subphase down 42
+PASS: capture motion/ground-down-042
+PASS: phase down 43
+PASS: subphase down 43
+PASS: capture motion/ground-down-043
+PASS: phase down 44
+PASS: subphase down 44
+PASS: capture motion/ground-down-044
+PASS: phase down 45
+PASS: subphase down 45
+PASS: capture motion/ground-down-045
+PASS: phase down 46
+PASS: subphase down 46
+PASS: capture motion/ground-down-046
+PASS: phase down 47
+PASS: subphase down 47
+PASS: capture motion/ground-down-047
+PASS: phase down 48
+PASS: subphase down 48
+PASS: capture motion/ground-down-048
+PASS: phase down 49
+PASS: subphase down 49
+PASS: capture motion/ground-down-049
+PASS: phase down 50
+PASS: subphase down 50
+PASS: capture motion/ground-down-050
+PASS: phase down 51
+PASS: subphase down 51
+PASS: capture motion/ground-down-051
+PASS: phase down 52
+PASS: subphase down 52
+PASS: capture motion/ground-down-052
+PASS: phase down 53
+PASS: subphase down 53
+PASS: capture motion/ground-down-053
+PASS: phase down 54
+PASS: subphase down 54
+PASS: capture motion/ground-down-054
+PASS: phase down 55
+PASS: subphase down 55
+PASS: capture motion/ground-down-055
+PASS: phase down 56
+PASS: subphase down 56
+PASS: capture motion/ground-down-056
+PASS: phase down 57
+PASS: subphase down 57
+PASS: capture motion/ground-down-057
+PASS: phase down 58
+PASS: subphase down 58
+PASS: capture motion/ground-down-058
+PASS: phase down 59
+PASS: subphase down 59
+PASS: capture motion/ground-down-059
+PASS: phase down 60
+PASS: subphase down 60
+PASS: capture motion/ground-down-060
+PASS: phase down 61
+PASS: subphase down 61
+PASS: capture motion/ground-down-061
+PASS: phase down 62
+PASS: subphase down 62
+PASS: capture motion/ground-down-062
+PASS: phase down 63
+PASS: subphase down 63
+PASS: capture motion/ground-down-063
+PASS: phase down 64
+PASS: subphase down 64
+PASS: capture motion/ground-down-064
+PASS: unobstructed down
+PASS: phase left 0
+PASS: subphase left 0
+PASS: capture motion/ground-left-000
+PASS: phase left 1
+PASS: subphase left 1
+PASS: capture motion/ground-left-001
+PASS: phase left 2
+PASS: subphase left 2
+PASS: capture motion/ground-left-002
+PASS: phase left 3
+PASS: subphase left 3
+PASS: capture motion/ground-left-003
+PASS: phase left 4
+PASS: subphase left 4
+PASS: capture motion/ground-left-004
+PASS: phase left 5
+PASS: subphase left 5
+PASS: capture motion/ground-left-005
+PASS: phase left 6
+PASS: subphase left 6
+PASS: capture motion/ground-left-006
+PASS: phase left 7
+PASS: subphase left 7
+PASS: capture motion/ground-left-007
+PASS: phase left 8
+PASS: subphase left 8
+PASS: capture motion/ground-left-008
+PASS: phase left 9
+PASS: subphase left 9
+PASS: capture motion/ground-left-009
+PASS: phase left 10
+PASS: subphase left 10
+PASS: capture motion/ground-left-010
+PASS: phase left 11
+PASS: subphase left 11
+PASS: capture motion/ground-left-011
+PASS: phase left 12
+PASS: subphase left 12
+PASS: capture motion/ground-left-012
+PASS: phase left 13
+PASS: subphase left 13
+PASS: capture motion/ground-left-013
+PASS: phase left 14
+PASS: subphase left 14
+PASS: capture motion/ground-left-014
+PASS: phase left 15
+PASS: subphase left 15
+PASS: capture motion/ground-left-015
+PASS: phase left 16
+PASS: subphase left 16
+PASS: capture motion/ground-left-016
+PASS: phase left 17
+PASS: subphase left 17
+PASS: capture motion/ground-left-017
+PASS: phase left 18
+PASS: subphase left 18
+PASS: capture motion/ground-left-018
+PASS: phase left 19
+PASS: subphase left 19
+PASS: capture motion/ground-left-019
+PASS: phase left 20
+PASS: subphase left 20
+PASS: capture motion/ground-left-020
+PASS: phase left 21
+PASS: subphase left 21
+PASS: capture motion/ground-left-021
+PASS: phase left 22
+PASS: subphase left 22
+PASS: capture motion/ground-left-022
+PASS: phase left 23
+PASS: subphase left 23
+PASS: capture motion/ground-left-023
+PASS: phase left 24
+PASS: subphase left 24
+PASS: capture motion/ground-left-024
+PASS: phase left 25
+PASS: subphase left 25
+PASS: capture motion/ground-left-025
+PASS: phase left 26
+PASS: subphase left 26
+PASS: capture motion/ground-left-026
+PASS: phase left 27
+PASS: subphase left 27
+PASS: capture motion/ground-left-027
+PASS: phase left 28
+PASS: subphase left 28
+PASS: capture motion/ground-left-028
+PASS: phase left 29
+PASS: subphase left 29
+PASS: capture motion/ground-left-029
+PASS: phase left 30
+PASS: subphase left 30
+PASS: capture motion/ground-left-030
+PASS: phase left 31
+PASS: subphase left 31
+PASS: capture motion/ground-left-031
+PASS: phase left 32
+PASS: subphase left 32
+PASS: capture motion/ground-left-032
+PASS: phase left 33
+PASS: subphase left 33
+PASS: capture motion/ground-left-033
+PASS: phase left 34
+PASS: subphase left 34
+PASS: capture motion/ground-left-034
+PASS: phase left 35
+PASS: subphase left 35
+PASS: capture motion/ground-left-035
+PASS: phase left 36
+PASS: subphase left 36
+PASS: capture motion/ground-left-036
+PASS: phase left 37
+PASS: subphase left 37
+PASS: capture motion/ground-left-037
+PASS: phase left 38
+PASS: subphase left 38
+PASS: capture motion/ground-left-038
+PASS: phase left 39
+PASS: subphase left 39
+PASS: capture motion/ground-left-039
+PASS: phase left 40
+PASS: subphase left 40
+PASS: capture motion/ground-left-040
+PASS: phase left 41
+PASS: subphase left 41
+PASS: capture motion/ground-left-041
+PASS: phase left 42
+PASS: subphase left 42
+PASS: capture motion/ground-left-042
+PASS: phase left 43
+PASS: subphase left 43
+PASS: capture motion/ground-left-043
+PASS: phase left 44
+PASS: subphase left 44
+PASS: capture motion/ground-left-044
+PASS: phase left 45
+PASS: subphase left 45
+PASS: capture motion/ground-left-045
+PASS: phase left 46
+PASS: subphase left 46
+PASS: capture motion/ground-left-046
+PASS: phase left 47
+PASS: subphase left 47
+PASS: capture motion/ground-left-047
+PASS: phase left 48
+PASS: subphase left 48
+PASS: capture motion/ground-left-048
+PASS: phase left 49
+PASS: subphase left 49
+PASS: capture motion/ground-left-049
+PASS: phase left 50
+PASS: subphase left 50
+PASS: capture motion/ground-left-050
+PASS: phase left 51
+PASS: subphase left 51
+PASS: capture motion/ground-left-051
+PASS: phase left 52
+PASS: subphase left 52
+PASS: capture motion/ground-left-052
+PASS: phase left 53
+PASS: subphase left 53
+PASS: capture motion/ground-left-053
+PASS: phase left 54
+PASS: subphase left 54
+PASS: capture motion/ground-left-054
+PASS: phase left 55
+PASS: subphase left 55
+PASS: capture motion/ground-left-055
+PASS: phase left 56
+PASS: subphase left 56
+PASS: capture motion/ground-left-056
+PASS: phase left 57
+PASS: subphase left 57
+PASS: capture motion/ground-left-057
+PASS: phase left 58
+PASS: subphase left 58
+PASS: capture motion/ground-left-058
+PASS: phase left 59
+PASS: subphase left 59
+PASS: capture motion/ground-left-059
+PASS: phase left 60
+PASS: subphase left 60
+PASS: capture motion/ground-left-060
+PASS: phase left 61
+PASS: subphase left 61
+PASS: capture motion/ground-left-061
+PASS: phase left 62
+PASS: subphase left 62
+PASS: capture motion/ground-left-062
+PASS: phase left 63
+PASS: subphase left 63
+PASS: capture motion/ground-left-063
+PASS: phase left 64
+PASS: subphase left 64
+PASS: capture motion/ground-left-064
+PASS: unobstructed left
+PASS: phase up 0
+PASS: subphase up 0
+PASS: capture motion/ground-up-000
+PASS: phase up 1
+PASS: subphase up 1
+PASS: capture motion/ground-up-001
+PASS: phase up 2
+PASS: subphase up 2
+PASS: capture motion/ground-up-002
+PASS: phase up 3
+PASS: subphase up 3
+PASS: capture motion/ground-up-003
+PASS: phase up 4
+PASS: subphase up 4
+PASS: capture motion/ground-up-004
+PASS: phase up 5
+PASS: subphase up 5
+PASS: capture motion/ground-up-005
+PASS: phase up 6
+PASS: subphase up 6
+PASS: capture motion/ground-up-006
+PASS: phase up 7
+PASS: subphase up 7
+PASS: capture motion/ground-up-007
+PASS: phase up 8
+PASS: subphase up 8
+PASS: capture motion/ground-up-008
+PASS: phase up 9
+PASS: subphase up 9
+PASS: capture motion/ground-up-009
+PASS: phase up 10
+PASS: subphase up 10
+PASS: capture motion/ground-up-010
+PASS: phase up 11
+PASS: subphase up 11
+PASS: capture motion/ground-up-011
+PASS: phase up 12
+PASS: subphase up 12
+PASS: capture motion/ground-up-012
+PASS: phase up 13
+PASS: subphase up 13
+PASS: capture motion/ground-up-013
+PASS: phase up 14
+PASS: subphase up 14
+PASS: capture motion/ground-up-014
+PASS: phase up 15
+PASS: subphase up 15
+PASS: capture motion/ground-up-015
+PASS: phase up 16
+PASS: subphase up 16
+PASS: capture motion/ground-up-016
+PASS: phase up 17
+PASS: subphase up 17
+PASS: capture motion/ground-up-017
+PASS: phase up 18
+PASS: subphase up 18
+PASS: capture motion/ground-up-018
+PASS: phase up 19
+PASS: subphase up 19
+PASS: capture motion/ground-up-019
+PASS: phase up 20
+PASS: subphase up 20
+PASS: capture motion/ground-up-020
+PASS: phase up 21
+PASS: subphase up 21
+PASS: capture motion/ground-up-021
+PASS: phase up 22
+PASS: subphase up 22
+PASS: capture motion/ground-up-022
+PASS: phase up 23
+PASS: subphase up 23
+PASS: capture motion/ground-up-023
+PASS: phase up 24
+PASS: subphase up 24
+PASS: capture motion/ground-up-024
+PASS: phase up 25
+PASS: subphase up 25
+PASS: capture motion/ground-up-025
+PASS: phase up 26
+PASS: subphase up 26
+PASS: capture motion/ground-up-026
+PASS: phase up 27
+PASS: subphase up 27
+PASS: capture motion/ground-up-027
+PASS: phase up 28
+PASS: subphase up 28
+PASS: capture motion/ground-up-028
+PASS: phase up 29
+PASS: subphase up 29
+PASS: capture motion/ground-up-029
+PASS: phase up 30
+PASS: subphase up 30
+PASS: capture motion/ground-up-030
+PASS: phase up 31
+PASS: subphase up 31
+PASS: capture motion/ground-up-031
+PASS: phase up 32
+PASS: subphase up 32
+PASS: capture motion/ground-up-032
+PASS: phase up 33
+PASS: subphase up 33
+PASS: capture motion/ground-up-033
+PASS: phase up 34
+PASS: subphase up 34
+PASS: capture motion/ground-up-034
+PASS: phase up 35
+PASS: subphase up 35
+PASS: capture motion/ground-up-035
+PASS: phase up 36
+PASS: subphase up 36
+PASS: capture motion/ground-up-036
+PASS: phase up 37
+PASS: subphase up 37
+PASS: capture motion/ground-up-037
+PASS: phase up 38
+PASS: subphase up 38
+PASS: capture motion/ground-up-038
+PASS: phase up 39
+PASS: subphase up 39
+PASS: capture motion/ground-up-039
+PASS: phase up 40
+PASS: subphase up 40
+PASS: capture motion/ground-up-040
+PASS: phase up 41
+PASS: subphase up 41
+PASS: capture motion/ground-up-041
+PASS: phase up 42
+PASS: subphase up 42
+PASS: capture motion/ground-up-042
+PASS: phase up 43
+PASS: subphase up 43
+PASS: capture motion/ground-up-043
+PASS: phase up 44
+PASS: subphase up 44
+PASS: capture motion/ground-up-044
+PASS: phase up 45
+PASS: subphase up 45
+PASS: capture motion/ground-up-045
+PASS: phase up 46
+PASS: subphase up 46
+PASS: capture motion/ground-up-046
+PASS: phase up 47
+PASS: subphase up 47
+PASS: capture motion/ground-up-047
+PASS: phase up 48
+PASS: subphase up 48
+PASS: capture motion/ground-up-048
+PASS: phase up 49
+PASS: subphase up 49
+PASS: capture motion/ground-up-049
+PASS: phase up 50
+PASS: subphase up 50
+PASS: capture motion/ground-up-050
+PASS: phase up 51
+PASS: subphase up 51
+PASS: capture motion/ground-up-051
+PASS: phase up 52
+PASS: subphase up 52
+PASS: capture motion/ground-up-052
+PASS: phase up 53
+PASS: subphase up 53
+PASS: capture motion/ground-up-053
+PASS: phase up 54
+PASS: subphase up 54
+PASS: capture motion/ground-up-054
+PASS: phase up 55
+PASS: subphase up 55
+PASS: capture motion/ground-up-055
+PASS: phase up 56
+PASS: subphase up 56
+PASS: capture motion/ground-up-056
+PASS: phase up 57
+PASS: subphase up 57
+PASS: capture motion/ground-up-057
+PASS: phase up 58
+PASS: subphase up 58
+PASS: capture motion/ground-up-058
+PASS: phase up 59
+PASS: subphase up 59
+PASS: capture motion/ground-up-059
+PASS: phase up 60
+PASS: subphase up 60
+PASS: capture motion/ground-up-060
+PASS: phase up 61
+PASS: subphase up 61
+PASS: capture motion/ground-up-061
+PASS: phase up 62
+PASS: subphase up 62
+PASS: capture motion/ground-up-062
+PASS: phase up 63
+PASS: subphase up 63
+PASS: capture motion/ground-up-063
+PASS: phase up 64
+PASS: subphase up 64
+PASS: capture motion/ground-up-064
+PASS: unobstructed up
+PASS: phase right 0
+PASS: subphase right 0
+PASS: capture motion/ground-right-000
+PASS: phase right 1
+PASS: subphase right 1
+PASS: capture motion/ground-right-001
+PASS: phase right 2
+PASS: subphase right 2
+PASS: capture motion/ground-right-002
+PASS: phase right 3
+PASS: subphase right 3
+PASS: capture motion/ground-right-003
+PASS: phase right 4
+PASS: subphase right 4
+PASS: capture motion/ground-right-004
+PASS: phase right 5
+PASS: subphase right 5
+PASS: capture motion/ground-right-005
+PASS: phase right 6
+PASS: subphase right 6
+PASS: capture motion/ground-right-006
+PASS: phase right 7
+PASS: subphase right 7
+PASS: capture motion/ground-right-007
+PASS: phase right 8
+PASS: subphase right 8
+PASS: capture motion/ground-right-008
+PASS: phase right 9
+PASS: subphase right 9
+PASS: capture motion/ground-right-009
+PASS: phase right 10
+PASS: subphase right 10
+PASS: capture motion/ground-right-010
+PASS: phase right 11
+PASS: subphase right 11
+PASS: capture motion/ground-right-011
+PASS: phase right 12
+PASS: subphase right 12
+PASS: capture motion/ground-right-012
+PASS: phase right 13
+PASS: subphase right 13
+PASS: capture motion/ground-right-013
+PASS: phase right 14
+PASS: subphase right 14
+PASS: capture motion/ground-right-014
+PASS: phase right 15
+PASS: subphase right 15
+PASS: capture motion/ground-right-015
+PASS: phase right 16
+PASS: subphase right 16
+PASS: capture motion/ground-right-016
+PASS: phase right 17
+PASS: subphase right 17
+PASS: capture motion/ground-right-017
+PASS: phase right 18
+PASS: subphase right 18
+PASS: capture motion/ground-right-018
+PASS: phase right 19
+PASS: subphase right 19
+PASS: capture motion/ground-right-019
+PASS: phase right 20
+PASS: subphase right 20
+PASS: capture motion/ground-right-020
+PASS: phase right 21
+PASS: subphase right 21
+PASS: capture motion/ground-right-021
+PASS: phase right 22
+PASS: subphase right 22
+PASS: capture motion/ground-right-022
+PASS: phase right 23
+PASS: subphase right 23
+PASS: capture motion/ground-right-023
+PASS: phase right 24
+PASS: subphase right 24
+PASS: capture motion/ground-right-024
+PASS: phase right 25
+PASS: subphase right 25
+PASS: capture motion/ground-right-025
+PASS: phase right 26
+PASS: subphase right 26
+PASS: capture motion/ground-right-026
+PASS: phase right 27
+PASS: subphase right 27
+PASS: capture motion/ground-right-027
+PASS: phase right 28
+PASS: subphase right 28
+PASS: capture motion/ground-right-028
+PASS: phase right 29
+PASS: subphase right 29
+PASS: capture motion/ground-right-029
+PASS: phase right 30
+PASS: subphase right 30
+PASS: capture motion/ground-right-030
+PASS: phase right 31
+PASS: subphase right 31
+PASS: capture motion/ground-right-031
+PASS: phase right 32
+PASS: subphase right 32
+PASS: capture motion/ground-right-032
+PASS: phase right 33
+PASS: subphase right 33
+PASS: capture motion/ground-right-033
+PASS: phase right 34
+PASS: subphase right 34
+PASS: capture motion/ground-right-034
+PASS: phase right 35
+PASS: subphase right 35
+PASS: capture motion/ground-right-035
+PASS: phase right 36
+PASS: subphase right 36
+PASS: capture motion/ground-right-036
+PASS: phase right 37
+PASS: subphase right 37
+PASS: capture motion/ground-right-037
+PASS: phase right 38
+PASS: subphase right 38
+PASS: capture motion/ground-right-038
+PASS: phase right 39
+PASS: subphase right 39
+PASS: capture motion/ground-right-039
+PASS: phase right 40
+PASS: subphase right 40
+PASS: capture motion/ground-right-040
+PASS: phase right 41
+PASS: subphase right 41
+PASS: capture motion/ground-right-041
+PASS: phase right 42
+PASS: subphase right 42
+PASS: capture motion/ground-right-042
+PASS: phase right 43
+PASS: subphase right 43
+PASS: capture motion/ground-right-043
+PASS: phase right 44
+PASS: subphase right 44
+PASS: capture motion/ground-right-044
+PASS: phase right 45
+PASS: subphase right 45
+PASS: capture motion/ground-right-045
+PASS: phase right 46
+PASS: subphase right 46
+PASS: capture motion/ground-right-046
+PASS: phase right 47
+PASS: subphase right 47
+PASS: capture motion/ground-right-047
+PASS: phase right 48
+PASS: subphase right 48
+PASS: capture motion/ground-right-048
+PASS: phase right 49
+PASS: subphase right 49
+PASS: capture motion/ground-right-049
+PASS: phase right 50
+PASS: subphase right 50
+PASS: capture motion/ground-right-050
+PASS: phase right 51
+PASS: subphase right 51
+PASS: capture motion/ground-right-051
+PASS: phase right 52
+PASS: subphase right 52
+PASS: capture motion/ground-right-052
+PASS: phase right 53
+PASS: subphase right 53
+PASS: capture motion/ground-right-053
+PASS: phase right 54
+PASS: subphase right 54
+PASS: capture motion/ground-right-054
+PASS: phase right 55
+PASS: subphase right 55
+PASS: capture motion/ground-right-055
+PASS: phase right 56
+PASS: subphase right 56
+PASS: capture motion/ground-right-056
+PASS: phase right 57
+PASS: subphase right 57
+PASS: capture motion/ground-right-057
+PASS: phase right 58
+PASS: subphase right 58
+PASS: capture motion/ground-right-058
+PASS: phase right 59
+PASS: subphase right 59
+PASS: capture motion/ground-right-059
+PASS: phase right 60
+PASS: subphase right 60
+PASS: capture motion/ground-right-060
+PASS: phase right 61
+PASS: subphase right 61
+PASS: capture motion/ground-right-061
+PASS: phase right 62
+PASS: subphase right 62
+PASS: capture motion/ground-right-062
+PASS: phase right 63
+PASS: subphase right 63
+PASS: capture motion/ground-right-063
+PASS: phase right 64
+PASS: subphase right 64
+PASS: capture motion/ground-right-064
+PASS: unobstructed right
+PASS: turn 0
+PASS: turn phase 0
+PASS: capture motion/turn-00
+PASS: turn 1
+PASS: turn phase 1
+PASS: capture motion/turn-01
+PASS: turn 2
+PASS: turn phase 2
+PASS: capture motion/turn-02
+PASS: turn 3
+PASS: turn phase 3
+PASS: capture motion/turn-03
+PASS: turn 4
+PASS: turn phase 4
+PASS: capture motion/turn-04
+PASS: turn 5
+PASS: turn phase 5
+PASS: capture motion/turn-05
+PASS: turn 6
+PASS: turn phase 6
+PASS: capture motion/turn-06
+PASS: turn 7
+PASS: turn phase 7
+PASS: capture motion/turn-07
+PASS: turn 8
+PASS: turn phase 8
+PASS: capture motion/turn-08
+PASS: capture village-walking
+PASS: turn 9
+PASS: turn phase 9
+PASS: capture motion/turn-09
+PASS: turn 10
+PASS: turn phase 10
+PASS: capture motion/turn-10
+PASS: turn 11
+PASS: turn phase 11
+PASS: capture motion/turn-11
+PASS: turn 12
+PASS: turn phase 12
+PASS: capture motion/turn-12
+PASS: turn 13
+PASS: turn phase 13
+PASS: capture motion/turn-13
+PASS: turn 14
+PASS: turn phase 14
+PASS: capture motion/turn-14
+PASS: turn 15
+PASS: turn phase 15
+PASS: capture motion/turn-15
+PASS: turn 16
+PASS: turn phase 16
+PASS: capture motion/turn-16
+PASS: turn 17
+PASS: turn phase 17
+PASS: capture motion/turn-17
+PASS: turn 18
+PASS: turn phase 18
+PASS: capture motion/turn-18
+PASS: turn 19
+PASS: turn phase 19
+PASS: capture motion/turn-19
+PASS: turn 20
+PASS: turn phase 20
+PASS: capture motion/turn-20
+PASS: turn 21
+PASS: turn phase 21
+PASS: capture motion/turn-21
+PASS: turn 22
+PASS: turn phase 22
+PASS: capture motion/turn-22
+PASS: turn 23
+PASS: turn phase 23
+PASS: capture motion/turn-23
+PASS: turn 24
+PASS: turn phase 24
+PASS: capture motion/turn-24
+PASS: turn 25
+PASS: turn phase 25
+PASS: capture motion/turn-25
+PASS: turn 26
+PASS: turn phase 26
+PASS: capture motion/turn-26
+PASS: turn 27
+PASS: turn phase 27
+PASS: capture motion/turn-27
+PASS: turn 28
+PASS: turn phase 28
+PASS: capture motion/turn-28
+PASS: turn 29
+PASS: turn phase 29
+PASS: capture motion/turn-29
+PASS: turn 30
+PASS: turn phase 30
+PASS: capture motion/turn-30
+PASS: turn 31
+PASS: turn phase 31
+PASS: capture motion/turn-31
+PASS: turn 32
+PASS: turn phase 32
+PASS: capture motion/turn-32
+PASS: turn 33
+PASS: turn phase 33
+PASS: capture motion/turn-33
+PASS: turn 34
+PASS: turn phase 34
+PASS: capture motion/turn-34
+PASS: turn 35
+PASS: turn phase 35
+PASS: capture motion/turn-35
+PASS: turn 36
+PASS: turn phase 36
+PASS: capture motion/turn-36
+PASS: turn 37
+PASS: turn phase 37
+PASS: capture motion/turn-37
+PASS: turn 38
+PASS: turn phase 38
+PASS: capture motion/turn-38
+PASS: turn 39
+PASS: turn phase 39
+PASS: capture motion/turn-39
+PASS: turn 40
+PASS: turn phase 40
+PASS: capture motion/turn-40
+PASS: turn 41
+PASS: turn phase 41
+PASS: capture motion/turn-41
+PASS: turn 42
+PASS: turn phase 42
+PASS: capture motion/turn-42
+PASS: turn 43
+PASS: turn phase 43
+PASS: capture motion/turn-43
+PASS: turn 44
+PASS: turn phase 44
+PASS: capture motion/turn-44
+PASS: turn 45
+PASS: turn phase 45
+PASS: capture motion/turn-45
+PASS: turn 46
+PASS: turn phase 46
+PASS: capture motion/turn-46
+PASS: turn 47
+PASS: turn phase 47
+PASS: capture motion/turn-47
+PASS: turn 48
+PASS: turn phase 48
+PASS: capture motion/turn-48
+PASS: turn 49
+PASS: turn phase 49
+PASS: capture motion/turn-49
+PASS: turn 50
+PASS: turn phase 50
+PASS: capture motion/turn-50
+PASS: turn 51
+PASS: turn phase 51
+PASS: capture motion/turn-51
+PASS: turn 52
+PASS: turn phase 52
+PASS: capture motion/turn-52
+PASS: turn 53
+PASS: turn phase 53
+PASS: capture motion/turn-53
+PASS: turn 54
+PASS: turn phase 54
+PASS: capture motion/turn-54
+PASS: turn 55
+PASS: turn phase 55
+PASS: capture motion/turn-55
+PASS: turn 56
+PASS: turn phase 56
+PASS: capture motion/turn-56
+PASS: turn 57
+PASS: turn phase 57
+PASS: capture motion/turn-57
+PASS: turn 58
+PASS: turn phase 58
+PASS: capture motion/turn-58
+PASS: turn 59
+PASS: turn phase 59
+PASS: capture motion/turn-59
+PASS: turn 60
+PASS: turn phase 60
+PASS: capture motion/turn-60
+PASS: turn 61
+PASS: turn phase 61
+PASS: capture motion/turn-61
+PASS: turn 62
+PASS: turn phase 62
+PASS: capture motion/turn-62
+PASS: turn 63
+PASS: turn phase 63
+PASS: capture motion/turn-63
+PASS: turn 64
+PASS: turn phase 64
+PASS: capture motion/turn-64
+PASS: turn 65
+PASS: turn phase 65
+PASS: capture motion/turn-65
+PASS: turn 66
+PASS: turn phase 66
+PASS: capture motion/turn-66
+PASS: turn 67
+PASS: turn phase 67
+PASS: capture motion/turn-67
+PASS: capture motion/turn-68
+PASS: capture motion/turn-69
+PASS: capture motion/turn-70
+PASS: capture motion/turn-71
+PASS: capture motion/turn-72
+PASS: capture motion/turn-73
+PASS: capture motion/turn-74
+PASS: capture motion/turn-75
+PASS: capture motion/turn-76
+PASS: capture motion/turn-77
+PASS: capture motion/turn-78
+PASS: capture motion/turn-79
+PASS: settled after turn
+CAPTURE_FAILURES: 0

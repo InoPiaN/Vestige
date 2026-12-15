@@ -1,0 +1,16 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: ENet Chapter I other player's story redacted
+PASS: ENet Chapter I authorized player received own E05/E07
+PASS: ENet Chapter I server accepted only owned I03
+PASS: ENet Chapter I client walked into Sera dialogue range
+TRACE: arrived near Sera x=11.9581432342529 y=4.81391620635986
+PASS: ENet Chapter I server chose nearby Sera
+PASS: ENet Chapter I forged dialogue token did not mutate state
+PASS: ENet Chapter I Sera source-scoped rumor and inference persisted
+PASS: ENet Chapter I old-life dialogue cannot create E08
+PASS: ENet Chapter I authenticated Kael session records E08
+PASS: ENet Chapter I repeated statement has no duplicate event
+PASS: ENet Chapter I old-life combination rejected
+PASS: ENet Chapter I all three existing combinations recorded
+PASS: ENet Chapter I primary evidence reconstruction, server-only NPC session, forged token rejection

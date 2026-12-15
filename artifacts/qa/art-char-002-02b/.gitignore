@@ -1,0 +1,6 @@
+# Keep both lossless transition pairs. Other intermediate PNGs are regenerated.
+/rendered/motion/*.png
+!/rendered/motion/transition-19.png
+!/rendered/motion/transition-20.png
+!/rendered/motion/transition-39.png
+!/rendered/motion/transition-40.png

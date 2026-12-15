@@ -1,0 +1,158 @@
+{
+  "idle2_walk0": {
+    "down": {
+      "previous": 366,
+      "candidate": 389,
+      "stop_previous": 304,
+      "stop_candidate": 683,
+      "stop_bands_previous": [
+        8,
+        126,
+        170
+      ],
+      "stop_bands_candidate": [
+        97,
+        376,
+        210
+      ]
+    },
+    "left": {
+      "previous": 510,
+      "candidate": 538,
+      "stop_previous": 468,
+      "stop_candidate": 553,
+      "stop_bands_previous": [
+        0,
+        274,
+        194
+      ],
+      "stop_bands_candidate": [
+        90,
+        276,
+        187
+      ]
+    },
+    "up": {
+      "previous": 371,
+      "candidate": 393,
+      "stop_previous": 332,
+      "stop_candidate": 660,
+      "stop_bands_previous": [
+        0,
+        125,
+        207
+      ],
+      "stop_bands_candidate": [
+        79,
+        358,
+        223
+      ]
+    },
+    "right": {
+      "previous": 510,
+      "candidate": 540,
+      "stop_previous": 472,
+      "stop_candidate": 547,
+      "stop_bands_previous": [
+        0,
+        277,
+        195
+      ],
+      "stop_bands_candidate": [
+        86,
+        271,
+        190
+      ]
+    }
+  },
+  "support": {
+    "down": [
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      }
+    ],
+    "left": [
+      {
+        "net": 1.0,
+        "path": 5.0
+      },
+      {
+        "net": 1.0,
+        "path": 6.0
+      },
+      {
+        "net": 1.0,
+        "path": 6.0
+      },
+      {
+        "net": 1.0,
+        "path": 5.0
+      }
+    ],
+    "up": [
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      },
+      {
+        "net": 5.0,
+        "path": 8.0
+      }
+    ],
+    "right": [
+      {
+        "net": 1.0,
+        "path": 5.0
+      },
+      {
+        "net": 1.0,
+        "path": 6.0
+      },
+      {
+        "net": 1.0,
+        "path": 6.0
+      },
+      {
+        "net": 1.0,
+        "path": 5.0
+      }
+    ]
+  },
+  "unchanged_rgb": [
+    "idle",
+    "run",
+    "melee",
+    "ranged",
+    "guard",
+    "dodge",
+    "hit",
+    "death"
+  ],
+  "targets": {
+    "down": true,
+    "left": true,
+    "up": true,
+    "right": true
+  }
+}

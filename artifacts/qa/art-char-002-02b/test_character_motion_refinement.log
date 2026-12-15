@@ -1,0 +1,49 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: walk/run share distance phase down0.0
+PASS: walk/run share distance phase down0.1
+PASS: walk/run share distance phase down0.5
+PASS: walk/run share distance phase down1.75
+PASS: walk/run share distance phase down10.0
+PASS: walk/run share distance phase down1000.0
+PASS: stop returns neutral stance down
+PASS: first melee frame contains existing hit effect down
+PASS: release starts with projectile down
+PASS: release progresses before projectile expires down
+PASS: projectile expiry never rewinds release down
+PASS: walk/run share distance phase left0.0
+PASS: walk/run share distance phase left0.1
+PASS: walk/run share distance phase left0.5
+PASS: walk/run share distance phase left1.75
+PASS: walk/run share distance phase left10.0
+PASS: walk/run share distance phase left1000.0
+PASS: stop returns neutral stance left
+PASS: first melee frame contains existing hit effect left
+PASS: release starts with projectile left
+PASS: release progresses before projectile expires left
+PASS: projectile expiry never rewinds release left
+PASS: walk/run share distance phase up0.0
+PASS: walk/run share distance phase up0.1
+PASS: walk/run share distance phase up0.5
+PASS: walk/run share distance phase up1.75
+PASS: walk/run share distance phase up10.0
+PASS: walk/run share distance phase up1000.0
+PASS: stop returns neutral stance up
+PASS: first melee frame contains existing hit effect up
+PASS: release starts with projectile up
+PASS: release progresses before projectile expires up
+PASS: projectile expiry never rewinds release up
+PASS: walk/run share distance phase right0.0
+PASS: walk/run share distance phase right0.1
+PASS: walk/run share distance phase right0.5
+PASS: walk/run share distance phase right1.75
+PASS: walk/run share distance phase right10.0
+PASS: walk/run share distance phase right1000.0
+PASS: stop returns neutral stance right
+PASS: first melee frame contains existing hit effect right
+PASS: release starts with projectile right
+PASS: release progresses before projectile expires right
+PASS: projectile expiry never rewinds release right
+PASS: unchanged speed keeps walking by default
+PASS: every preserved slot has a sword attachment
+PASS: weapon attachment coordinates remain in source cells

@@ -79,6 +79,9 @@ func village_motion() -> void:
 	game.set_physics_process(false)
 	game.save_path = Paths.path("walk-validation.json")
 	game.start_single()
+	# This temporary instance only samples movement. Keep shortcut-driven
+	# dialogs out of the capture, without bypassing input polling or physics.
+	game.set_process_unhandled_key_input(false)
 	live_view = game.view
 	game.view.set_process(false)
 	var p: Dictionary = game.world.people.local
@@ -119,6 +122,7 @@ func village_motion() -> void:
 			game.view.clock = clock
 			var pose: Dictionary = game.view.visual_motion.observe(p,clock)
 			check(pose.direction==d and pose.state=="walk" and absf(p.steps-steps-0.25)<0.0001,"turn %d" % i)
+			check(4*pose.frame+pose.walk_subframe==posmod(floori(p.steps*8.0),32),"turn phase %d" % i)
 			await save_view(game.view.get_viewport(),"motion/turn-%02d" % i)
 			if i==8: await save_view(root,"village-walking")
 			i += 1

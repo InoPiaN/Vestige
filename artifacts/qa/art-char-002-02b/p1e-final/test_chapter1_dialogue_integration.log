@@ -1,0 +1,21 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS: QA game started
+PASS: E near Sera opens dialogue
+PASS: choices rendered
+PASS: first Sera meeting recorded
+PASS: rumor marked as source-limited
+PASS: rumor event idempotent
+PASS: talk cannot complete chapter
+PASS: closing dialogue clears UI
+PASS: other region cannot reach Chapter I NPC
+PASS: Kael dialogue opens in Ash Village
+PASS: talk without metal token cannot create E08
+PASS: Bran E does not steal nearby forge
+PASS: forge opens using E in the overlapping interaction area
+PASS: T alternate key route opens Bran dialogue
+PASS: v23 save accepts story and dialogue state
+PASS: visits persist after reload
+PASS: rumor persists after reload
+PASS: story stays unresolved after reload
+CHAPTER1_DIALOGUE_INTEGRATION: PASS failures=0

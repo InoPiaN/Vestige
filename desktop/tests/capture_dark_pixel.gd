@@ -65,6 +65,10 @@ func run() -> void:
 	p.x=9.0
 	p.y=9.0
 	game.view.set_process(false)
+	# Capture movement via the normal physical-key poll. Unrelated window
+	# shortcuts can open a modal and pause the single-player physics loop.
+	var hotkeys_enabled: bool = game.is_processing_unhandled_key_input()
+	game.set_process_unhandled_key_input(false)
 	var movement_key:=InputEventKey.new()
 	movement_key.physical_keycode=KEY_D
 	movement_key.pressed=true
@@ -76,6 +80,7 @@ func run() -> void:
 		Input.parse_input_event(movement_key)
 		Input.flush_buffered_events()
 		game._physics_process(0.05)
+		check(not game.requests.visible and is_equal_approx(p.x,9.0+0.16*(i+1)) and is_equal_approx(p.y,9.0),"uninterrupted village step %d" % i)
 		game.view.clock=i*0.05
 		game.view.queue_redraw()
 		await save_view(root,"motion/world-walk-%02d" % i)
@@ -87,6 +92,7 @@ func run() -> void:
 	await process_frame
 	game._physics_process(0.2)
 	check(p.motion==0,"real input release returns to idle")
+	game.set_process_unhandled_key_input(hotkeys_enabled)
 	var start:=Vector2(p.x,p.y)
 	game.perform("dodge")
 	for i in range(8):

@@ -28,8 +28,12 @@ func _initialize() -> void:
 			for frame in range(span.y):
 				var region: Rect2=Motion.region(state,direction,frame)
 				for key in Art.LAYERS:
-					# Walk now has its own explicit routing contract. Every other original slot stays untouched.
-					var expected: Texture2D=Art.WALK_LAYERS.get(key,Art.LAYERS[key]) if state=="walk" else Art.LAYERS[key]
+					# Later candidate routes are explicit; all other original slots remain unchanged.
+					var expected: Texture2D=Art.LAYERS[key]
+					if state=="walk":
+						expected=Art.WALK_LAYERS.get(key,expected)
+					elif state=="melee":
+						expected=Art.MELEE_LAYERS.get(key,expected)
 					if Art.texture_for(key,region)!=expected:
 						failures.append("non-idle route "+String(state)+" "+String(key))
 	print("ART-CHAR-002 idle routing failures: ",failures)

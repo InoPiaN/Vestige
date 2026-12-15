@@ -17,7 +17,8 @@ func _initialize() -> void:
 		check(Motion.choose(stopped,0).state=="idle","stop returns neutral stance "+direction)
 		var melee: Dictionary=Motion.choose({"attack":0.5,"direction":direction},0)
 		var rect: Rect2=Motion.region(melee.state,direction,melee.frame)
-		check(not Art.LAYERS.effect.get_image().get_region(Rect2i(rect)).get_used_rect().size==Vector2i.ZERO,"first melee frame contains existing hit effect "+direction)
+		check(not Art.LAYERS.effect.get_image().get_region(Rect2i(rect)).get_used_rect().size==Vector2i.ZERO,"legacy first melee frame contains hit effect "+direction)
+		check(not Art.texture_for("effect",rect).get_image().get_region(Rect2i(rect)).get_used_rect().size==Vector2i.ZERO,"active first melee frame contains hit effect "+direction)
 		var bow: Dictionary={"attack":0.7,"shot_time":0.2,"equipment":{"weapon":"shortbow"}}
 		check(Motion.choose(bow,0).frame==5,"release starts with projectile "+direction)
 		bow.shot_time=0.01

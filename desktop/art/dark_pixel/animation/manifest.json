@@ -159,5 +159,12 @@
     "manifest": "walk_refinement/manifest.json",
     "status": "integrated; engine and quality validation pending",
     "note": "32 legacy walk slots, 128 rendered subposes. New visual subframe only, old walk_remaster assets preserved. No movement or authoritative timing change."
+  },
+  "meleeRemaster": {
+    "decision": "ART-CHAR-002",
+    "stage": "03 / melee candidate",
+    "manifest": "melee_remaster/manifest.json",
+    "status": "integrated; engine and quality validation pending",
+    "note": "32 melee source slots, 24 reachable runtime directional slots; 8 preview-only windup/approach slots. Existing immediate contact frame 2 and schedule unchanged. Idle0 body, sword and socket exact in recovery slot 7."
   }
 }

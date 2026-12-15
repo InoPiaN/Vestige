@@ -40,6 +40,12 @@ def draw_idle(direction,frame,gait=None):
             # Keep head position; blend pelvis motion through torso, hands and wearables.
             px,py=gait['pelvis']; t=max(0.0,min(1.0,(y-20)/15))
             x+=round(px*t);y+=round(py*t)
+            if 'upper' in gait:
+                # Projected shoulder turn and forward lean, shared by every overlay.
+                lean, scale, dip = gait['upper']
+                weight=max(0.0,min(1.0,(36-y)/16))
+                x+=round(lean*weight+(x-36)*(scale-1)*weight)
+                y+=round(dip*weight)
         return (71-x if mirror else x,y)
     def poly(k,pts,c):d[k].polygon([pt(x,y) for x,y in pts],fill=c)
     def line(k,pts,c,w=1):d[k].line([pt(x,y) for x,y in pts],fill=c,width=w)
@@ -106,6 +112,25 @@ def draw_idle(direction,frame,gait=None):
             dx,dy=gait['arms'][0 if sign<0 else 1]
             handx+=dx; handy+=dy
             elbowx+=round(dx*.45); elbowy+=round(dy*.45)
+        if gait is not None and 'joints' in gait:
+            # Combat-specific articulated elbow and wrist; previous paths unchanged.
+            (elbowx,elbowy),(handx,handy)=gait['joints'][0 if sign<0 else 1]
+            # Draw each sleeve segment along its own axis, ending at the wrist.
+            vx,vy=handx-elbowx,handy-elbowy
+            length=max(1.0,math.hypot(vx,vy))
+            wx,wy=round(handx-vx/length*2),round(handy-vy/length*2)
+            def sleeve(a,b,r0,r1,shade):
+                dx,dy=b[0]-a[0],b[1]-a[1]; norm=max(1.0,math.hypot(dx,dy)); nx,ny=-dy/norm,dx/norm
+                def corners(r,s):
+                    return [(round(a[0]+nx*r),round(a[1]+ny*r)),(round(b[0]+nx*s),round(b[1]+ny*s)),(round(b[0]-nx*s),round(b[1]-ny*s)),(round(a[0]-nx*r),round(a[1]-ny*r))]
+                gpoly('cloth',corners(r0,r1),30);gpoly('cloth',corners(max(1,r0-1),max(1,r1-1)),shade)
+                gl('cloth',[(round(a[0]+nx),round(a[1]+ny)),(round(b[0]+nx),round(b[1]+ny))],198)
+            sleeve((sx,sy),(elbowx,elbowy),3,3,118 if side and sign<0 else 165)
+            sleeve((elbowx,elbowy),(wx,wy),3,2,128 if side and sign<0 else 175)
+            gpoly('skin',[(handx-2,handy-1),(handx+1,handy-1),(handx+2,handy+1),(handx+1,handy+2),(handx-1,handy+2),(handx-2,handy+1)],70)
+            gr('skin',handx-1,handy-1,handx,handy+1,195);gd('skin',handx-1,handy,238);gd('skin',handx+1,handy,134)
+            hands.append(pt(handx,handy))
+            continue
         # Side far arm is partially occluded; retain grip for near arm.
         pts=[(sx-3,sy-2),(sx+2,sy-3),(elbowx+3,elbowy),(handx+2,handy-2),(handx-2,handy-2),(elbowx-3,elbowy+1)]
         gpoly('cloth',pts,30)

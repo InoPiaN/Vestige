@@ -47,6 +47,22 @@ const WALK_LAYERS := {
 	"skin": preload("res://art/dark_pixel/animation/walk_refinement/skin.png"),
 	"sword": preload("res://art/dark_pixel/animation/walk_refinement/sword.png")
 }
+## ART-CHAR-002-03: melee-only override, original global rows 20..27.
+const MeleeSockets = preload("res://art/dark_pixel/animation/melee_remaster/melee_sockets.gd")
+const MELEE_LAYERS := {
+	"base": preload("res://art/dark_pixel/animation/melee_remaster/base.png"),
+	"cloak": preload("res://art/dark_pixel/animation/melee_remaster/cloak.png"),
+	"cloth": preload("res://art/dark_pixel/animation/melee_remaster/cloth.png"),
+	"effect": preload("res://art/dark_pixel/animation/melee_remaster/effect.png"),
+	"hair0": preload("res://art/dark_pixel/animation/melee_remaster/hair0.png"),
+	"hair1": preload("res://art/dark_pixel/animation/melee_remaster/hair1.png"),
+	"hair2": preload("res://art/dark_pixel/animation/melee_remaster/hair2.png"),
+	"hood": preload("res://art/dark_pixel/animation/melee_remaster/hood.png"),
+	"iron": preload("res://art/dark_pixel/animation/melee_remaster/iron.png"),
+	"leather": preload("res://art/dark_pixel/animation/melee_remaster/leather.png"),
+	"skin": preload("res://art/dark_pixel/animation/melee_remaster/skin.png"),
+	"sword": preload("res://art/dark_pixel/animation/melee_remaster/sword.png")
+}
 const SKINS := [Color("e0b78a"),Color("b88963"),Color("805c49")]
 const HAIRS := [Color("927348"),Color("c3a56c"),Color("b27060"),Color("c4c8c0")]
 const CLOTHS := [Color("a36c52"),Color("637e9b"),Color("63877b"),Color("967fa0")]
@@ -58,6 +74,8 @@ static func texture_for(key: String, src: Rect2) -> Texture2D:
 		return IDLE_LAYERS[key]
 	if src.position.y>=288.0 and src.end.y<=864.0 and WALK_LAYERS.has(key):
 		return WALK_LAYERS[key]
+	if src.position.y>=1440.0 and src.end.y<=2016.0 and MELEE_LAYERS.has(key):
+		return MELEE_LAYERS[key]
 	return LAYERS.get(key)
 
 static func render_source(visual: Dictionary) -> Rect2:
@@ -73,6 +91,8 @@ static func sword_socket_for(src: Rect2) -> Vector2:
 		var subframe: int = int(src.position.x/288)
 		var frame: int = int(src.position.y/72)-4
 		return WalkSockets.SWORD[(frame*4+subframe)*4+col]
+	if src.position.y>=1440.0 and src.end.y<=2016.0:
+		return MeleeSockets.SWORD[index-80]
 	var socket: Array = Sockets.SWORD[index]
 	return Vector2(socket[0],socket[1])
 

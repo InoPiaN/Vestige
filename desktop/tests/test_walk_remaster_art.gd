@@ -3,6 +3,7 @@ extends SceneTree
 const Art = preload("res://art/dark_pixel/animation/character_art.gd")
 const Motion = preload("res://art/dark_pixel/animation/visual_state.gd")
 const LegacySockets = preload("res://art/dark_pixel/animation/weapon_sockets.gd")
+const MeleeSockets = preload("res://art/dark_pixel/animation/melee_remaster/melee_sockets.gd")
 const META := "res://art/dark_pixel/animation/walk_refinement/audit.json"
 var failed:=0
 func check(ok: bool,label: String) -> void:
@@ -75,5 +76,8 @@ func _initialize() -> void:
 				var src: Rect2=Motion.region(state,dir,frame)
 				var index:=int(src.position.y/72)*4+int(src.position.x/72)
 				var socket: Array=LegacySockets.SWORD[index]
-				check(Art.sword_socket_for(src)==Vector2(socket[0],socket[1]),"non-walk socket preserved "+String(state)+String(dir)+str(frame))
+				var expected:=Vector2(socket[0],socket[1])
+				if state=="melee":
+					expected=MeleeSockets.SWORD[index-80]
+				check(Art.sword_socket_for(src)==expected,"non-walk socket contract "+String(state)+String(dir)+str(frame))
 	quit(1 if failed else 0)

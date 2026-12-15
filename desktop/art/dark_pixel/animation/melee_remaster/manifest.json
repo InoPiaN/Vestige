@@ -1,0 +1,91 @@
+{
+  "decision": "DEC-ART-001",
+  "work": "ART-CHAR-002-03",
+  "status": "runtime candidate; not final art approval",
+  "baseCommit": "60e32b1554b527b3cada54c06e2a90de932f88fa",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    288,
+    2016
+  ],
+  "display": [
+    36,
+    36
+  ],
+  "bodyAnchor": [
+    36,
+    41
+  ],
+  "rows": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "reservedBlankRows": [
+    0,
+    19
+  ],
+  "reservedBlankRowsMeaning": "inclusive range 0..19",
+  "directions": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "layers": [
+    "base",
+    "cloak",
+    "cloth",
+    "effect",
+    "hair0",
+    "hair1",
+    "hair2",
+    "hood",
+    "iron",
+    "leather",
+    "skin",
+    "sword"
+  ],
+  "sharedLayers": [
+    "bow"
+  ],
+  "sourceSlots": 32,
+  "runtimeReachableSlots": 24,
+  "previewOnlyFrames": [
+    0,
+    1
+  ],
+  "runtimeFrameSequence": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    7
+  ],
+  "source": "scripts/build_melee_remaster.py; shared idle model with projected torso and articulated elbow/wrist option; original idle sword pixels in frame 7",
+  "metadata": "audit.json",
+  "weaponSockets": "melee_sockets.gd",
+  "verification": {
+    "sourcePNGDecoded": true,
+    "binaryAlpha": true,
+    "minCellMargin": 2,
+    "sourceGripChecks": 32,
+    "footAlphaChecks": 64,
+    "socketChecks": 32,
+    "previousIdleAndWalkRefinementRegenerationPixelIdentical": true,
+    "frame7Idle0BodyAndSwordExact": true,
+    "engine": "NOT_RUN",
+    "actualArtApproval": "PENDING"
+  }
+}

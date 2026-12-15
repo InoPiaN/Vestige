@@ -27,10 +27,19 @@ def draw_idle(direction,frame,gait=None):
     leg_warp=None
     def pt(x,y):
         if leg_warp is not None:
-            dx,dy,knee=leg_warp
+            dx,dy,knee=leg_warp[:3]
             t=max(0.0,min(1.0,(y-36)/13))
-            x+=round(dx*t+knee*max(0.0,1.0-abs(y-44)/5))
-            y+=round(dy*t)
+            if len(leg_warp)==5:
+                hipx,hipy=leg_warp[3:]
+                x+=round(dx*t+hipx*(1-t)+knee*max(0.0,1.0-abs(y-44)/5))
+                y+=round(dy*t+hipy*(1-t))
+            else:
+                x+=round(dx*t+knee*max(0.0,1.0-abs(y-44)/5))
+                y+=round(dy*t)
+        elif gait is not None and 'pelvis' in gait:
+            # Keep head position; blend pelvis motion through torso, hands and wearables.
+            px,py=gait['pelvis']; t=max(0.0,min(1.0,(y-20)/15))
+            x+=round(px*t);y+=round(py*t)
         return (71-x if mirror else x,y)
     def poly(k,pts,c):d[k].polygon([pt(x,y) for x,y in pts],fill=c)
     def line(k,pts,c,w=1):d[k].line([pt(x,y) for x,y in pts],fill=c,width=w)
@@ -42,10 +51,13 @@ def draw_idle(direction,frame,gait=None):
     def gr(k,x0,y0,x1,y1,n):rect(k,x0,y0,x1,y1,gray(n))
     y=lambda v:v+bob
     # Pants and boots, two tapered legs; feet stay planted on y54.
-    for i,cx in enumerate(([33,39] if side else [31,41])):
+    centers=[33,39] if side else [31,41]
+    for i in (gait.get('leg_order',[0,1]) if gait is not None else [0,1]):
+        cx=centers[i]
         near=(i==1) if side else (i==0)
         if gait is not None:
             leg_warp=gait['legs'][i]
+            if 'hip_offsets' in gait: leg_warp=(*leg_warp,*gait['hip_offsets'][i])
         poly('base',[(cx-4,36),(cx+4,36),(cx+3,44),(cx+3,49),(cx+4,52),(cx+5 if side else cx+3,54),(cx-4,54),(cx-4,50),(cx-3,45)],'#191b1d')
         poly('base',[(cx-3,37),(cx+3,37),(cx+2,43),(cx+2,47),(cx-2,48),(cx-3,44)],'#484843' if near else '#363a38')
         poly('base',[(cx-2,38),(cx,38),(cx+1,41),(cx-1,45),(cx-2,45)],'#626159' if near else '#50524b')

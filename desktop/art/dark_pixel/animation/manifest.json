@@ -152,5 +152,12 @@
     "manifest": "walk_remaster/manifest.json",
     "status": "integrated; engine and visual approval pending",
     "note": "12 aligned PNGs override 32 walk slots; effect shared. Idle 16 slots and remaining 176 original slots unchanged. Existing movement phase, combat rules, and automatic run-disabled policy unchanged."
+  },
+  "walkRefinement": {
+    "decision": "ART-CHAR-002",
+    "stage": "02B",
+    "manifest": "walk_refinement/manifest.json",
+    "status": "integrated; engine and quality validation pending",
+    "note": "32 legacy walk slots, 128 rendered subposes. New visual subframe only, old walk_remaster assets preserved. No movement or authoritative timing change."
   }
 }

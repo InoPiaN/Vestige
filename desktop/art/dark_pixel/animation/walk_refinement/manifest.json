@@ -1,0 +1,75 @@
+{
+  "work": "ART-CHAR-002-02B",
+  "decision": "DEC-ART-001",
+  "baseCommit": "59ee8bba7cd3db20fd7e530ba79e9e1d7beb3f9e",
+  "status": "runtime candidate; not final art approval",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    1152,
+    864
+  ],
+  "display": [
+    36,
+    36
+  ],
+  "bodyAnchor": [
+    36,
+    41
+  ],
+  "rows": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "columnsPerGroup": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "groups": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "logicalWalkSlots": 32,
+  "renderedSubposes": 128,
+  "newIntermediatePoses": 96,
+  "layerKeys": [
+    "base",
+    "bow",
+    "cloak",
+    "cloth",
+    "hair0",
+    "hair1",
+    "hair2",
+    "hood",
+    "iron",
+    "leather",
+    "skin",
+    "sword"
+  ],
+  "source": "scripts/build_walk_refinement.py using shared idle drawing and previous walk weapons",
+  "phase": "existing floor(steps*2)%8; presentation subframe floor(frac(steps*2)*4). Explicit authored state without subframe uses key pose 0.",
+  "previousCandidate": "../walk_remaster",
+  "metadata": "audit.json",
+  "verification": {
+    "sourcePNGDecoded": true,
+    "binaryAlpha": true,
+    "minCellMargin": 2,
+    "sourceGripChecks": 256,
+    "footAlphaChecks": 256,
+    "previousIdleAndWalkRegenerationPixelIdentical": true,
+    "engine": "NOT_RUN",
+    "actualContact": "PENDING"
+  }
+}

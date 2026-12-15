@@ -31,21 +31,21 @@ const IDLE_LAYERS := {
 	"leather": preload("res://art/dark_pixel/animation/idle_remaster/leather.png"),
 	"iron": preload("res://art/dark_pixel/animation/idle_remaster/iron.png")
 }
-## ART-CHAR-002 stage 2: walk-only replacement, rows 4..11 use the original global source rectangle.
-const WalkSockets = preload("res://art/dark_pixel/animation/walk_remaster/walk_sockets.gd")
+## ART-CHAR-002-02B: four presentation subposes per legacy walk slot, x groups 0..3.
+const WalkSockets = preload("res://art/dark_pixel/animation/walk_refinement/walk_sockets.gd")
 const WALK_LAYERS := {
-	"base": preload("res://art/dark_pixel/animation/walk_remaster/base.png"),
-	"bow": preload("res://art/dark_pixel/animation/walk_remaster/bow.png"),
-	"cloak": preload("res://art/dark_pixel/animation/walk_remaster/cloak.png"),
-	"cloth": preload("res://art/dark_pixel/animation/walk_remaster/cloth.png"),
-	"hair0": preload("res://art/dark_pixel/animation/walk_remaster/hair0.png"),
-	"hair1": preload("res://art/dark_pixel/animation/walk_remaster/hair1.png"),
-	"hair2": preload("res://art/dark_pixel/animation/walk_remaster/hair2.png"),
-	"hood": preload("res://art/dark_pixel/animation/walk_remaster/hood.png"),
-	"iron": preload("res://art/dark_pixel/animation/walk_remaster/iron.png"),
-	"leather": preload("res://art/dark_pixel/animation/walk_remaster/leather.png"),
-	"skin": preload("res://art/dark_pixel/animation/walk_remaster/skin.png"),
-	"sword": preload("res://art/dark_pixel/animation/walk_remaster/sword.png")
+	"base": preload("res://art/dark_pixel/animation/walk_refinement/base.png"),
+	"bow": preload("res://art/dark_pixel/animation/walk_refinement/bow.png"),
+	"cloak": preload("res://art/dark_pixel/animation/walk_refinement/cloak.png"),
+	"cloth": preload("res://art/dark_pixel/animation/walk_refinement/cloth.png"),
+	"hair0": preload("res://art/dark_pixel/animation/walk_refinement/hair0.png"),
+	"hair1": preload("res://art/dark_pixel/animation/walk_refinement/hair1.png"),
+	"hair2": preload("res://art/dark_pixel/animation/walk_refinement/hair2.png"),
+	"hood": preload("res://art/dark_pixel/animation/walk_refinement/hood.png"),
+	"iron": preload("res://art/dark_pixel/animation/walk_refinement/iron.png"),
+	"leather": preload("res://art/dark_pixel/animation/walk_refinement/leather.png"),
+	"skin": preload("res://art/dark_pixel/animation/walk_refinement/skin.png"),
+	"sword": preload("res://art/dark_pixel/animation/walk_refinement/sword.png")
 }
 const SKINS := [Color("e0b78a"),Color("b88963"),Color("805c49")]
 const HAIRS := [Color("927348"),Color("c3a56c"),Color("b27060"),Color("c4c8c0")]
@@ -60,10 +60,19 @@ static func texture_for(key: String, src: Rect2) -> Texture2D:
 		return WALK_LAYERS[key]
 	return LAYERS.get(key)
 
+static func render_source(visual: Dictionary) -> Rect2:
+	var src: Rect2 = Motion.region(String(visual.state),String(visual.direction),int(visual.frame))
+	if visual.state=="walk":
+		src.position.x+=288*clampi(int(visual.get("walk_subframe",0)),0,3)
+	return src
+
 static func sword_socket_for(src: Rect2) -> Vector2:
 	var index: int = int(src.position.y/72)*4+int(src.position.x/72)
 	if src.position.y>=288.0 and src.end.y<=864.0:
-		return WalkSockets.SWORD[index-16]
+		var col: int = posmod(int(src.position.x/72),4)
+		var subframe: int = int(src.position.x/288)
+		var frame: int = int(src.position.y/72)-4
+		return WalkSockets.SWORD[(frame*4+subframe)*4+col]
 	var socket: Array = Sockets.SWORD[index]
 	return Vector2(socket[0],socket[1])
 
@@ -94,7 +103,7 @@ static func draw_person(canvas: CanvasItem, p: Dictionary, visual: Dictionary, c
 		return
 	var state: String = visual.state
 	var direction: String = visual.direction
-	var src: Rect2 = Motion.region(state,direction,int(visual.frame))
+	var src: Rect2 = render_source(visual)
 	var dst := Rect2(Vector2(roundf(x)-18.0,roundf(y)-20.5),Vector2(36,36))
 	var look: Dictionary = Rules.clean_look(p.get("look",{}))
 	var gear: Dictionary = p.get("equipment",{})

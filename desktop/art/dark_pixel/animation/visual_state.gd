@@ -58,7 +58,11 @@ static func choose(p: Dictionary, clock: float, run_hint: bool=false, death_elap
 	elif float(p.get("motion",0.0))>0.0:
 		state="run" if run_hint else "walk"
 		frame=posmod(floori(float(p.get("steps",0.0))*DISTANCE_PHASE),8)
-	return {"state":state,"direction":direction,"frame":frame,"visible":visible}
+	var visual := {"state":state,"direction":direction,"frame":frame,"visible":visible}
+	if state=="walk":
+		# Four raster samples per existing distance slot, no change to logical frame or rules.
+		visual["walk_subframe"]=clampi(floori(fposmod(float(p.get("steps",0.0))*DISTANCE_PHASE,1.0)*4.0),0,3)
+	return visual
 
 func observe(p: Dictionary, clock: float) -> Dictionary:
 	# Presentation-only: no new saved or replicated timers. Fixed decorative

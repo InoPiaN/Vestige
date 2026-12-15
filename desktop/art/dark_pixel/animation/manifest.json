@@ -145,5 +145,12 @@
     "manifest": "idle_remaster/manifest.json",
     "status": "integrated; engine and visual approval pending",
     "note": "10 aligned 288x288 PNGs override 16 idle slots. Original sword/bow and all non-idle frames unchanged. QA-002 still applies only to original verified art."
+  },
+  "walkRemaster": {
+    "decision": "ART-CHAR-002",
+    "stage": "02 / walk-only candidate",
+    "manifest": "walk_remaster/manifest.json",
+    "status": "integrated; engine and visual approval pending",
+    "note": "12 aligned PNGs override 32 walk slots; effect shared. Idle 16 slots and remaining 176 original slots unchanged. Existing movement phase, combat rules, and automatic run-disabled policy unchanged."
   }
 }

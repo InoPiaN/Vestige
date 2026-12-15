@@ -31,16 +31,41 @@ const IDLE_LAYERS := {
 	"leather": preload("res://art/dark_pixel/animation/idle_remaster/leather.png"),
 	"iron": preload("res://art/dark_pixel/animation/idle_remaster/iron.png")
 }
+## ART-CHAR-002 stage 2: walk-only replacement, rows 4..11 use the original global source rectangle.
+const WalkSockets = preload("res://art/dark_pixel/animation/walk_remaster/walk_sockets.gd")
+const WALK_LAYERS := {
+	"base": preload("res://art/dark_pixel/animation/walk_remaster/base.png"),
+	"bow": preload("res://art/dark_pixel/animation/walk_remaster/bow.png"),
+	"cloak": preload("res://art/dark_pixel/animation/walk_remaster/cloak.png"),
+	"cloth": preload("res://art/dark_pixel/animation/walk_remaster/cloth.png"),
+	"hair0": preload("res://art/dark_pixel/animation/walk_remaster/hair0.png"),
+	"hair1": preload("res://art/dark_pixel/animation/walk_remaster/hair1.png"),
+	"hair2": preload("res://art/dark_pixel/animation/walk_remaster/hair2.png"),
+	"hood": preload("res://art/dark_pixel/animation/walk_remaster/hood.png"),
+	"iron": preload("res://art/dark_pixel/animation/walk_remaster/iron.png"),
+	"leather": preload("res://art/dark_pixel/animation/walk_remaster/leather.png"),
+	"skin": preload("res://art/dark_pixel/animation/walk_remaster/skin.png"),
+	"sword": preload("res://art/dark_pixel/animation/walk_remaster/sword.png")
+}
 const SKINS := [Color("e0b78a"),Color("b88963"),Color("805c49")]
 const HAIRS := [Color("927348"),Color("c3a56c"),Color("b27060"),Color("c4c8c0")]
 const CLOTHS := [Color("a36c52"),Color("637e9b"),Color("63877b"),Color("967fa0")]
 
 static func texture_for(key: String, src: Rect2) -> Texture2D:
 	# Idle rows are exactly 0..3, and keep the same region and body anchor.
-	# Weapon and effect textures intentionally remain the previous validated assets.
+	# Idle retains its validated weapon textures; walk has its own grips and weapon images.
 	if src.position.y>=0.0 and src.end.y<=288.0 and IDLE_LAYERS.has(key):
 		return IDLE_LAYERS[key]
+	if src.position.y>=288.0 and src.end.y<=864.0 and WALK_LAYERS.has(key):
+		return WALK_LAYERS[key]
 	return LAYERS.get(key)
+
+static func sword_socket_for(src: Rect2) -> Vector2:
+	var index: int = int(src.position.y/72)*4+int(src.position.x/72)
+	if src.position.y>=288.0 and src.end.y<=864.0:
+		return WalkSockets.SWORD[index-16]
+	var socket: Array = Sockets.SWORD[index]
+	return Vector2(socket[0],socket[1])
 
 static func layer(canvas: CanvasItem, key: String, dst: Rect2, src: Rect2, tint: Color=Color.WHITE) -> void:
 	var tex: Texture2D = texture_for(key,src)
@@ -110,9 +135,7 @@ static func draw_person(canvas: CanvasItem, p: Dictionary, visual: Dictionary, c
 		if armor_grade==3 and not (back and cloak):
 			spark(canvas,Vector2(x-2,y-5),clock,0.6,Color("b7dedb"))
 		if sword_grade==3:
-			var index: int = int(src.position.y/72)*4+int(src.position.x/72)
-			var socket: Array = Sockets.SWORD[index]
-			spark(canvas,dst.position+Vector2(socket[0],socket[1])*0.5,clock,1.0,Color("b4e4eb"))
+			spark(canvas,dst.position+sword_socket_for(src)*0.5,clock,1.0,Color("b4e4eb"))
 
 static func spark(canvas: CanvasItem, center: Vector2, clock: float, rate: float, color: Color) -> void:
 	# Complete the 3-column / 4-row path before repeating (LCM = 12).

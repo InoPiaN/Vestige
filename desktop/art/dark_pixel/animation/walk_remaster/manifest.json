@@ -1,0 +1,78 @@
+{
+  "decision": "DEC-ART-001",
+  "work": "ART-CHAR-002-02",
+  "status": "runtime candidate; not final art approval",
+  "baseCommit": "1868a81b033fb898bf51c1b7782ec73097d688a4",
+  "source": "Original shared idle pixel art generator with articulated leg/arm pose inputs; new walk-specific sword and bow grip coordinates.",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    288,
+    864
+  ],
+  "directions": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "rows": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "reservedBlankRows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "display": [
+    36,
+    36
+  ],
+  "bodyAnchor": [
+    36,
+    41
+  ],
+  "layers": [
+    "base",
+    "bow",
+    "cloak",
+    "cloth",
+    "hair0",
+    "hair1",
+    "hair2",
+    "hood",
+    "iron",
+    "leather",
+    "skin",
+    "sword"
+  ],
+  "sharedLayers": [
+    "effect"
+  ],
+  "slots": 32,
+  "metadata": "audit.json",
+  "weaponSockets": "walk_sockets.gd",
+  "phase": "unchanged floor(steps*2)%8",
+  "scope": "Walk only; generic hero and ordinary moving NPCs. Named Chapter I NPCs remain unchanged. No new run or combat behavior.",
+  "verification": {
+    "decoded": true,
+    "alpha": true,
+    "distinctBodyFramesPerDirection": 8,
+    "minCellMargin": 2,
+    "sourceGripChecks": 64,
+    "sourceFootAlphaChecks": 64,
+    "originalIdleRegenerationPixelIdentical": true,
+    "engine": "NOT_RUN",
+    "visualApproval": "PENDING"
+  }
+}

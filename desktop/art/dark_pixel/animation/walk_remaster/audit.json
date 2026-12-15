@@ -1,0 +1,2181 @@
+{
+  "stage": "ART-CHAR-002-02",
+  "cell": [
+    72,
+    72
+  ],
+  "atlas": [
+    288,
+    864
+  ],
+  "slots": [
+    {
+      "direction": "down",
+      "frame": 0,
+      "cell": [
+        0,
+        4
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            60
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            48
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        39
+      ],
+      "right_hand": [
+        46,
+        35
+      ],
+      "grip": [
+        46,
+        35
+      ],
+      "sword_tip": [
+        45,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        58,
+        27
+      ],
+      "bow_lower_tip": [
+        34,
+        27
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        61
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 0,
+      "cell": [
+        1,
+        4
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            28,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            42,
+            54
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        36,
+        35
+      ],
+      "right_hand": [
+        32,
+        35
+      ],
+      "grip": [
+        32,
+        35
+      ],
+      "sword_tip": [
+        28,
+        17
+      ],
+      "effect_socket": [
+        29,
+        22
+      ],
+      "bow_upper_tip": [
+        40,
+        23
+      ],
+      "bow_lower_tip": [
+        40,
+        47
+      ],
+      "body_bbox": [
+        23,
+        4,
+        47,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 0,
+      "cell": [
+        2,
+        4
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            48
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            60
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        39
+      ],
+      "right_hand": [
+        46,
+        35
+      ],
+      "grip": [
+        46,
+        35
+      ],
+      "sword_tip": [
+        45,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        34,
+        43
+      ],
+      "bow_lower_tip": [
+        58,
+        43
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        61
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 0,
+      "cell": [
+        3,
+        4
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            43,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            29,
+            54
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        35,
+        35
+      ],
+      "right_hand": [
+        39,
+        35
+      ],
+      "grip": [
+        39,
+        35
+      ],
+      "sword_tip": [
+        43,
+        17
+      ],
+      "effect_socket": [
+        42,
+        22
+      ],
+      "bow_upper_tip": [
+        31,
+        23
+      ],
+      "bow_lower_tip": [
+        31,
+        47
+      ],
+      "body_bbox": [
+        25,
+        4,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 1,
+      "cell": [
+        0,
+        5
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            57
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        }
+      ],
+      "left_hand": [
+        26,
+        40
+      ],
+      "right_hand": [
+        46,
+        36
+      ],
+      "grip": [
+        46,
+        36
+      ],
+      "sword_tip": [
+        45,
+        18
+      ],
+      "effect_socket": [
+        46,
+        23
+      ],
+      "bow_upper_tip": [
+        58,
+        28
+      ],
+      "bow_lower_tip": [
+        34,
+        28
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        58
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 1,
+      "cell": [
+        1,
+        5
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            34,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            38,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        36,
+        36
+      ],
+      "right_hand": [
+        32,
+        36
+      ],
+      "grip": [
+        32,
+        36
+      ],
+      "sword_tip": [
+        28,
+        18
+      ],
+      "effect_socket": [
+        29,
+        23
+      ],
+      "bow_upper_tip": [
+        40,
+        24
+      ],
+      "bow_lower_tip": [
+        40,
+        48
+      ],
+      "body_bbox": [
+        27,
+        5,
+        44,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 1,
+      "cell": [
+        2,
+        5
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            51
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            55
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        }
+      ],
+      "left_hand": [
+        26,
+        40
+      ],
+      "right_hand": [
+        46,
+        36
+      ],
+      "grip": [
+        46,
+        36
+      ],
+      "sword_tip": [
+        45,
+        18
+      ],
+      "effect_socket": [
+        46,
+        23
+      ],
+      "bow_upper_tip": [
+        34,
+        44
+      ],
+      "bow_lower_tip": [
+        58,
+        44
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        56
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 1,
+      "cell": [
+        3,
+        5
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            37,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            33,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        35,
+        36
+      ],
+      "right_hand": [
+        39,
+        36
+      ],
+      "grip": [
+        39,
+        36
+      ],
+      "sword_tip": [
+        43,
+        18
+      ],
+      "effect_socket": [
+        42,
+        23
+      ],
+      "bow_upper_tip": [
+        31,
+        24
+      ],
+      "bow_lower_tip": [
+        31,
+        48
+      ],
+      "body_bbox": [
+        28,
+        5,
+        45,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 2,
+      "cell": [
+        0,
+        6
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        26,
+        37
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        58,
+        29
+      ],
+      "bow_lower_tip": [
+        34,
+        29
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 2,
+      "cell": [
+        1,
+        6
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            40,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            30,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 5
+        }
+      ],
+      "left_hand": [
+        40,
+        37
+      ],
+      "right_hand": [
+        30,
+        37
+      ],
+      "grip": [
+        30,
+        37
+      ],
+      "sword_tip": [
+        26,
+        19
+      ],
+      "effect_socket": [
+        27,
+        24
+      ],
+      "bow_upper_tip": [
+        38,
+        25
+      ],
+      "bow_lower_tip": [
+        38,
+        49
+      ],
+      "body_bbox": [
+        25,
+        5,
+        45,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 2,
+      "cell": [
+        2,
+        6
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        26,
+        37
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        34,
+        45
+      ],
+      "bow_lower_tip": [
+        58,
+        45
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 2,
+      "cell": [
+        3,
+        6
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 5
+        }
+      ],
+      "left_hand": [
+        31,
+        37
+      ],
+      "right_hand": [
+        41,
+        37
+      ],
+      "grip": [
+        41,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        44,
+        24
+      ],
+      "bow_upper_tip": [
+        33,
+        25
+      ],
+      "bow_lower_tip": [
+        33,
+        49
+      ],
+      "body_bbox": [
+        27,
+        5,
+        47,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 3,
+      "cell": [
+        0,
+        7
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            51
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            56
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        }
+      ],
+      "left_hand": [
+        26,
+        33
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        58,
+        29
+      ],
+      "bow_lower_tip": [
+        34,
+        29
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        57
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 3,
+      "cell": [
+        1,
+        7
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            46,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            25,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        44,
+        35
+      ],
+      "right_hand": [
+        28,
+        35
+      ],
+      "grip": [
+        28,
+        35
+      ],
+      "sword_tip": [
+        24,
+        17
+      ],
+      "effect_socket": [
+        25,
+        22
+      ],
+      "bow_upper_tip": [
+        36,
+        23
+      ],
+      "bow_lower_tip": [
+        36,
+        47
+      ],
+      "body_bbox": [
+        20,
+        4,
+        51,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 3,
+      "cell": [
+        2,
+        7
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            57
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            48
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        }
+      ],
+      "left_hand": [
+        26,
+        33
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        34,
+        45
+      ],
+      "bow_lower_tip": [
+        58,
+        45
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        58
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 3,
+      "cell": [
+        3,
+        7
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            25,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            46,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        }
+      ],
+      "left_hand": [
+        27,
+        35
+      ],
+      "right_hand": [
+        43,
+        35
+      ],
+      "grip": [
+        43,
+        35
+      ],
+      "sword_tip": [
+        47,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        35,
+        23
+      ],
+      "bow_lower_tip": [
+        35,
+        47
+      ],
+      "body_bbox": [
+        21,
+        4,
+        52,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 4,
+      "cell": [
+        0,
+        8
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            48
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            60
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        33
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        58,
+        29
+      ],
+      "bow_lower_tip": [
+        34,
+        29
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        61
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 4,
+      "cell": [
+        1,
+        8
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            48,
+            54
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            22,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        44,
+        35
+      ],
+      "right_hand": [
+        28,
+        35
+      ],
+      "grip": [
+        28,
+        35
+      ],
+      "sword_tip": [
+        24,
+        17
+      ],
+      "effect_socket": [
+        25,
+        22
+      ],
+      "bow_upper_tip": [
+        36,
+        23
+      ],
+      "bow_lower_tip": [
+        36,
+        47
+      ],
+      "body_bbox": [
+        17,
+        4,
+        53,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 4,
+      "cell": [
+        2,
+        8
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            60
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            41,
+            48
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        33
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        34,
+        45
+      ],
+      "bow_lower_tip": [
+        58,
+        45
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        61
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 4,
+      "cell": [
+        3,
+        8
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            23,
+            54
+          ],
+          "planted": true,
+          "primary_support": false,
+          "lift_source_px": 0
+        },
+        {
+          "point": [
+            49,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        27,
+        35
+      ],
+      "right_hand": [
+        43,
+        35
+      ],
+      "grip": [
+        43,
+        35
+      ],
+      "sword_tip": [
+        47,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        35,
+        23
+      ],
+      "bow_lower_tip": [
+        35,
+        47
+      ],
+      "body_bbox": [
+        19,
+        4,
+        55,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 5,
+      "cell": [
+        0,
+        9
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        },
+        {
+          "point": [
+            41,
+            57
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        34
+      ],
+      "right_hand": [
+        46,
+        38
+      ],
+      "grip": [
+        46,
+        38
+      ],
+      "sword_tip": [
+        45,
+        20
+      ],
+      "effect_socket": [
+        46,
+        25
+      ],
+      "bow_upper_tip": [
+        58,
+        30
+      ],
+      "bow_lower_tip": [
+        34,
+        30
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        58
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 5,
+      "cell": [
+        1,
+        9
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            44,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            28,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        44,
+        36
+      ],
+      "right_hand": [
+        28,
+        36
+      ],
+      "grip": [
+        28,
+        36
+      ],
+      "sword_tip": [
+        24,
+        18
+      ],
+      "effect_socket": [
+        25,
+        23
+      ],
+      "bow_upper_tip": [
+        36,
+        24
+      ],
+      "bow_lower_tip": [
+        36,
+        48
+      ],
+      "body_bbox": [
+        23,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 5,
+      "cell": [
+        2,
+        9
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            55
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        },
+        {
+          "point": [
+            41,
+            51
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        34
+      ],
+      "right_hand": [
+        46,
+        38
+      ],
+      "grip": [
+        46,
+        38
+      ],
+      "sword_tip": [
+        45,
+        20
+      ],
+      "effect_socket": [
+        46,
+        25
+      ],
+      "bow_upper_tip": [
+        34,
+        46
+      ],
+      "bow_lower_tip": [
+        58,
+        46
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        56
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 5,
+      "cell": [
+        3,
+        9
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            27,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            43,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        27,
+        36
+      ],
+      "right_hand": [
+        43,
+        36
+      ],
+      "grip": [
+        43,
+        36
+      ],
+      "sword_tip": [
+        47,
+        18
+      ],
+      "effect_socket": [
+        46,
+        23
+      ],
+      "bow_upper_tip": [
+        35,
+        24
+      ],
+      "bow_lower_tip": [
+        35,
+        48
+      ],
+      "body_bbox": [
+        23,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 6,
+      "cell": [
+        0,
+        10
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            41,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        37
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        58,
+        29
+      ],
+      "bow_lower_tip": [
+        34,
+        29
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 6,
+      "cell": [
+        1,
+        10
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            36,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 5
+        },
+        {
+          "point": [
+            34,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        40,
+        37
+      ],
+      "right_hand": [
+        30,
+        37
+      ],
+      "grip": [
+        30,
+        37
+      ],
+      "sword_tip": [
+        26,
+        19
+      ],
+      "effect_socket": [
+        27,
+        24
+      ],
+      "bow_upper_tip": [
+        38,
+        25
+      ],
+      "bow_lower_tip": [
+        38,
+        49
+      ],
+      "body_bbox": [
+        26,
+        5,
+        44,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 6,
+      "cell": [
+        2,
+        10
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            41,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        37
+      ],
+      "right_hand": [
+        46,
+        37
+      ],
+      "grip": [
+        46,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        46,
+        24
+      ],
+      "bow_upper_tip": [
+        34,
+        45
+      ],
+      "bow_lower_tip": [
+        58,
+        45
+      ],
+      "body_bbox": [
+        24,
+        5,
+        49,
+        55
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 6,
+      "cell": [
+        3,
+        10
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            35,
+            49
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 5
+        },
+        {
+          "point": [
+            37,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        31,
+        37
+      ],
+      "right_hand": [
+        41,
+        37
+      ],
+      "grip": [
+        41,
+        37
+      ],
+      "sword_tip": [
+        45,
+        19
+      ],
+      "effect_socket": [
+        44,
+        24
+      ],
+      "bow_upper_tip": [
+        33,
+        25
+      ],
+      "bow_lower_tip": [
+        33,
+        49
+      ],
+      "body_bbox": [
+        28,
+        5,
+        46,
+        55
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 7,
+      "cell": [
+        0,
+        11
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            56
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        },
+        {
+          "point": [
+            41,
+            51
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        39
+      ],
+      "right_hand": [
+        46,
+        35
+      ],
+      "grip": [
+        46,
+        35
+      ],
+      "sword_tip": [
+        45,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        58,
+        27
+      ],
+      "bow_lower_tip": [
+        34,
+        27
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        57
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 7,
+      "cell": [
+        1,
+        11
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            40,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        36,
+        35
+      ],
+      "right_hand": [
+        32,
+        35
+      ],
+      "grip": [
+        32,
+        35
+      ],
+      "sword_tip": [
+        28,
+        17
+      ],
+      "effect_socket": [
+        29,
+        22
+      ],
+      "bow_upper_tip": [
+        40,
+        23
+      ],
+      "bow_lower_tip": [
+        40,
+        47
+      ],
+      "body_bbox": [
+        26,
+        4,
+        45,
+        55
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 7,
+      "cell": [
+        2,
+        11
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            31,
+            48
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 2
+        },
+        {
+          "point": [
+            41,
+            57
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        26,
+        39
+      ],
+      "right_hand": [
+        46,
+        35
+      ],
+      "grip": [
+        46,
+        35
+      ],
+      "sword_tip": [
+        45,
+        17
+      ],
+      "effect_socket": [
+        46,
+        22
+      ],
+      "bow_upper_tip": [
+        34,
+        43
+      ],
+      "bow_lower_tip": [
+        58,
+        43
+      ],
+      "body_bbox": [
+        24,
+        4,
+        49,
+        58
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 7,
+      "cell": [
+        3,
+        11
+      ],
+      "world_anchor": [
+        36,
+        41
+      ],
+      "feet": [
+        {
+          "point": [
+            40,
+            51
+          ],
+          "planted": false,
+          "primary_support": false,
+          "lift_source_px": 3
+        },
+        {
+          "point": [
+            31,
+            54
+          ],
+          "planted": true,
+          "primary_support": true,
+          "lift_source_px": 0
+        }
+      ],
+      "left_hand": [
+        35,
+        35
+      ],
+      "right_hand": [
+        39,
+        35
+      ],
+      "grip": [
+        39,
+        35
+      ],
+      "sword_tip": [
+        43,
+        17
+      ],
+      "effect_socket": [
+        42,
+        22
+      ],
+      "bow_upper_tip": [
+        31,
+        23
+      ],
+      "bow_lower_tip": [
+        31,
+        47
+      ],
+      "body_bbox": [
+        27,
+        4,
+        46,
+        55
+      ]
+    }
+  ],
+  "layers": [
+    "base",
+    "cloth",
+    "skin",
+    "hair0",
+    "hair1",
+    "hair2",
+    "cloak",
+    "hood",
+    "leather",
+    "iron",
+    "sword",
+    "bow"
+  ],
+  "distinct_body_frames": {
+    "down": 8,
+    "left": 8,
+    "up": 8,
+    "right": 8
+  },
+  "idle2_to_walk0_changed_RGBA_pixels_no_weapon": {
+    "down": 369,
+    "left": 457,
+    "up": 369,
+    "right": 457
+  },
+  "grip_checks": 64,
+  "max_grip_error_source_px": 0,
+  "support_alpha_checks": 64,
+  "min_cell_margin": 2,
+  "support_model": {
+    "phase_distance_world_px": 3.2,
+    "half_cycle_world_px": 12.8,
+    "side_support_travel_source_px": 20,
+    "vertical_support_travel_source_px": 12,
+    "estimated_residual_world_px": {
+      "side": 2.8,
+      "vertical": 6.8
+    },
+    "note": "Analytic authored support point travel, not measured Godot foot slip. Sample at next contact, primary support swaps. No speed/phase change."
+  },
+  "godot": "NOT_RUN",
+  "sha256": {
+    "base": "c0b275d35ba4e7d0092ad649b12f9647ac8ed97cbcf30d40aa11f8bff64e4fb2",
+    "cloth": "b1b13a916d1fd0d787470d8b36a0a24053b1f0b29f4c8da89b0fd7cda3837f6a",
+    "skin": "c116abae523f6aadcf4b7f4b2940d22be1e7b339bc886bc842e9712484107c3f",
+    "hair0": "19daf39671f922b401f03b61d2f24c2282188c566cd7db6311f635f4d675942a",
+    "hair1": "f9df1d431c1f2128d2c160376d2dde5b0b3185d2b3d3fec05e51a706029b9d8e",
+    "hair2": "f9ea91b416df4d171fec4ed093c04fec84b0d550f4fdadd253a7fc49547bfe9c",
+    "cloak": "0fa53b0bb3315972d8011538a88e5a9269b5cb621c3936bd875d0c90d0a6d94d",
+    "hood": "088b4f00f2de8b6bae54ab1cc7d181dd3640259e5090de92ac2bd3f758257052",
+    "leather": "10de9b31bdbaae2a68070f15dd9a2e01918be0c4d48dc43f6107f6c0db934616",
+    "iron": "b06f65075bcb80b2b9f5a514f04b6e2108d86c803f4b87de9f6c61c70374198b",
+    "sword": "18f7a32a5a7675e8e04d05421ec6f613a3c24a3057cc1f0f6f1bf500a64e1040",
+    "bow": "6756ee0b9216da770e413b101f499c6c210f3d799cf47d2702b317803cef3aae"
+  }
+}

@@ -9,8 +9,6 @@ import argparse, hashlib, json, math, random
 CELL=72; DIRS=['down','left','up','right']
 LAYERS=['base','cloth','skin','hair0','hair1','hair2','cloak','hood','leather','iron']
 ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'desktop/art/dark_pixel/animation/idle_remaster');args=parser.parse_args()
-OUT=args.output; OUT.mkdir(parents=True,exist_ok=True)
 # Neutral gray masks preserve existing tint options. Stable grain sits inside material areas only.
 def gray(n): return (n,n,n,255)
 def texture(im, seed, amplitude=6):
@@ -22,11 +20,18 @@ def texture(im, seed, amplitude=6):
                 delta=rng.choice([-amplitude,-amplitude//2,amplitude//2,amplitude])
                 p[x,y]=(max(0,min(255,r+delta)),max(0,min(255,g+delta)),max(0,min(255,b+delta)),255)
 
-def draw_idle(direction,frame):
+def draw_idle(direction,frame,gait=None):
     side=direction in ('left','right'); back=direction=='up'; mirror=direction=='left'; bob=(0,-1,-1,0)[frame]
     images={k:Image.new('RGBA',(72,72)) for k in LAYERS}; d={k:ImageDraw.Draw(v) for k,v in images.items()}
     # Coordinate authored right-facing, then mirrored on the existing x'=71-x contract.
-    def pt(x,y): return (71-x if mirror else x,y)
+    leg_warp=None
+    def pt(x,y):
+        if leg_warp is not None:
+            dx,dy,knee=leg_warp
+            t=max(0.0,min(1.0,(y-36)/13))
+            x+=round(dx*t+knee*max(0.0,1.0-abs(y-44)/5))
+            y+=round(dy*t)
+        return (71-x if mirror else x,y)
     def poly(k,pts,c):d[k].polygon([pt(x,y) for x,y in pts],fill=c)
     def line(k,pts,c,w=1):d[k].line([pt(x,y) for x,y in pts],fill=c,width=w)
     def dot(k,x,y,c):d[k].point(pt(x,y),fill=c)
@@ -39,6 +44,8 @@ def draw_idle(direction,frame):
     # Pants and boots, two tapered legs; feet stay planted on y54.
     for i,cx in enumerate(([33,39] if side else [31,41])):
         near=(i==1) if side else (i==0)
+        if gait is not None:
+            leg_warp=gait['legs'][i]
         poly('base',[(cx-4,36),(cx+4,36),(cx+3,44),(cx+3,49),(cx+4,52),(cx+5 if side else cx+3,54),(cx-4,54),(cx-4,50),(cx-3,45)],'#191b1d')
         poly('base',[(cx-3,37),(cx+3,37),(cx+2,43),(cx+2,47),(cx-2,48),(cx-3,44)],'#484843' if near else '#363a38')
         poly('base',[(cx-2,38),(cx,38),(cx+1,41),(cx-1,45),(cx-2,45)],'#626159' if near else '#50524b')
@@ -47,6 +54,7 @@ def draw_idle(direction,frame):
         poly('base',[(cx-3,47),(cx+2,47),(cx+3,51),(cx+4 if side else cx+2,53),(cx-3,53)],'#4b3b31' if near else '#39322c')
         line('base',[(cx-2,47),(cx+1,47)],'#8d7457');line('base',[(cx-2,49),(cx,50)],'#705943')
         line('base',[(cx-3,53),(cx+3,53)],'#736451');dot('base',cx-1,52,'#a28b67')
+    leg_warp=None
     # Torso, tuned to a compact adult head (9–10px) over a 49–50px silhouette.
     w=6 if side else 9; hx=37 if side else 36
     sh=y(18); waist=y(34); hem=y(40)
@@ -82,6 +90,10 @@ def draw_idle(direction,frame):
         sx=36+(5 if side else 8)*sign; sy=y(24)
         handx=sx+(0 if side else 2*sign); handy=y(37)
         elbowx=sx+(1 if side else sign); elbowy=y(30)
+        if gait is not None:
+            dx,dy=gait['arms'][0 if sign<0 else 1]
+            handx+=dx; handy+=dy
+            elbowx+=round(dx*.45); elbowy+=round(dy*.45)
         # Side far arm is partially occluded; retain grip for near arm.
         pts=[(sx-3,sy-2),(sx+2,sy-3),(elbowx+3,elbowy),(handx+2,handy-2),(handx-2,handy-2),(elbowx-3,elbowy+1)]
         gpoly('cloth',pts,30)
@@ -167,19 +179,25 @@ def draw_idle(direction,frame):
     for k,im in images.items(): texture(im,1000+DIRS.index(direction)*37+LAYERS.index(k)*11,7 if k in ('cloth','cloak','leather','iron','base') else 4)
     return images, hands
 
-atlases={k:Image.new('RGBA',(288,288)) for k in LAYERS}; meta=[]
-for f in range(4):
-    for j,d in enumerate(DIRS):
-        ims,hands=draw_idle(d,f)
-        for k,im in ims.items():
-            b=im.getchannel('A').getbbox(); assert b and b[0]>=2 and b[1]>=2 and b[2]<=70 and b[3]<=70,(k,d,f,b)
-            atlases[k].paste(im,(j*72,f*72))
-        b=Image.new('RGBA',(72,72))
-        for k in ('base','cloth','skin','hair0'):b.alpha_composite(ims[k])
-        box=b.getchannel('A').getbbox(); height=box[3]-box[1];assert 48<=height<=52,(d,f,box)
-        meta.append({'direction':d,'frame':f,'cell':[j,f],'body_bbox':list(box),'height_px':height,'world_anchor':[36,41],'left_hand':list(hands[0]),'right_hand':list(hands[1]),'weapon_grip':list(hands[1]),'feet_y':54,'note':'Legacy sword/bow idle grip preserved; left/right labels describe authored slots, not anatomical handedness.'})
-for k,im in atlases.items():
-    p=OUT/(k+'.png');im.save(p,optimize=True);q=Image.open(p).convert('RGBA');assert q.tobytes()==im.tobytes();assert set(q.getchannel('A').getdata())=={0,255}
-report={'stage':'ART-CHAR-002/idle','cell':[72,72],'atlas':[288,288],'source_slots':16,'layers':LAYERS,'slots':meta,'checks':{'all_layer_cells_nonempty':True,'binary_alpha':True,'min_cell_margin':2,'body_height_48_52':True,'legacy_grip_coordinates_preserved':True,'godot':'NOT_RUN'},'sha256':{k:hashlib.sha256((OUT/(k+'.png')).read_bytes()).hexdigest() for k in LAYERS}}
-(OUT/'audit.json').write_text(json.dumps(report,indent=2)+'\n')
-print('PASS',len(meta),'cells',len(LAYERS),'layers', min(m['height_px'] for m in meta),max(m['height_px'] for m in meta))
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=ROOT/'desktop/art/dark_pixel/animation/idle_remaster');args=parser.parse_args()
+    OUT=args.output; OUT.mkdir(parents=True,exist_ok=True)
+    atlases={k:Image.new('RGBA',(288,288)) for k in LAYERS}; meta=[]
+    for f in range(4):
+        for j,d in enumerate(DIRS):
+            ims,hands=draw_idle(d,f)
+            for k,im in ims.items():
+                b=im.getchannel('A').getbbox(); assert b and b[0]>=2 and b[1]>=2 and b[2]<=70 and b[3]<=70,(k,d,f,b)
+                atlases[k].paste(im,(j*72,f*72))
+            b=Image.new('RGBA',(72,72))
+            for k in ('base','cloth','skin','hair0'):b.alpha_composite(ims[k])
+            box=b.getchannel('A').getbbox(); height=box[3]-box[1];assert 48<=height<=52,(d,f,box)
+            meta.append({'direction':d,'frame':f,'cell':[j,f],'body_bbox':list(box),'height_px':height,'world_anchor':[36,41],'left_hand':list(hands[0]),'right_hand':list(hands[1]),'weapon_grip':list(hands[1]),'feet_y':54,'note':'Legacy sword/bow idle grip preserved; left/right labels describe authored slots, not anatomical handedness.'})
+    for k,im in atlases.items():
+        p=OUT/(k+'.png');im.save(p,optimize=True);q=Image.open(p).convert('RGBA');assert q.tobytes()==im.tobytes();assert set(q.getchannel('A').getdata())=={0,255}
+    report={'stage':'ART-CHAR-002/idle','cell':[72,72],'atlas':[288,288],'source_slots':16,'layers':LAYERS,'slots':meta,'checks':{'all_layer_cells_nonempty':True,'binary_alpha':True,'min_cell_margin':2,'body_height_48_52':True,'legacy_grip_coordinates_preserved':True,'godot':'NOT_RUN'},'sha256':{k:hashlib.sha256((OUT/(k+'.png')).read_bytes()).hexdigest() for k in LAYERS}}
+    (OUT/'audit.json').write_text(json.dumps(report,indent=2)+'\n')
+    print('PASS',len(meta),'cells',len(LAYERS),'layers', min(m['height_px'] for m in meta),max(m['height_px'] for m in meta))
+
+if __name__ == "__main__":
+    main()

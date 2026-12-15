@@ -1,0 +1,6 @@
+# Reproducible intermediate viewport dumps. Keep the lossless transition pairs.
+/rendered/motion/*.png
+!/rendered/motion/transition-19.png
+!/rendered/motion/transition-20.png
+!/rendered/motion/transition-39.png
+!/rendered/motion/transition-40.png

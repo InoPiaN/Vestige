@@ -8,6 +8,7 @@ import time
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--godot', required=True)
+parser.add_argument('--walk-remaster', action='store_true', help='Include walk candidate tests and real village motion capture')
 parser.add_argument('--idle-remaster', action='store_true', help='Include idle candidate routing and comparison capture')
 parser.add_argument('--output', type=Path, help='Separate evidence directory for a new QA iteration')
 parser.add_argument('--only', nargs='+', default=[], help='Rerun named checks and retain the other measured results')
@@ -60,10 +61,14 @@ if parse:
     print('PARSE', len(parse), 'FAIL', sum(x['status'] != 'PASS' for x in parse), flush=True)
 for name in ['test_dark_pixel_animation', 'test_chapter1_placeholder_character_art']:
     run(name, base + ['--headless', '--script', 'res://tests/' + name + '.gd'])
-if args.idle_remaster:
+if args.idle_remaster or args.walk_remaster:
     run('test_idle_remaster_art', base + ['--headless', '--script', 'res://tests/test_idle_remaster_art.gd'])
+if args.walk_remaster:
+    for name in ['test_walk_remaster_art', 'test_character_motion_refinement']:
+        run(name, base + ['--headless', '--script', 'res://tests/' + name + '.gd'])
 run('visual_character', base + ['--script', 'res://tests/visual_character.gd'])
-run('capture', base + ['--script', 'res://tests/capture_idle_remaster.gd' if args.idle_remaster else 'res://tests/capture_dark_pixel.gd'])
+capture = 'capture_walk_remaster' if args.walk_remaster else 'capture_idle_remaster' if args.idle_remaster else 'capture_dark_pixel'
+run('capture', base + ['--script', 'res://tests/' + capture + '.gd'])
 run('p1e', ['python3', 'scripts/run_p1e_qa.py', '--godot', args.godot,
             '--logs', str(out / 'p1e-final'), '--timeout', '300'], 400)
 run('p1f', ['python3', 'scripts/run_p1f_enet.py', '--godot', args.godot,

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "tests": {
+    "existing_game_rules": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 39.9,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/existing_game_rules.log",
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "scripts/verify_rules.py"
+      ]
+    },
+    "test_chapter1_port_contract": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.4,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_port_contract.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_port_contract.gd"
+      ]
+    },
+    "test_chapter1_input_integration": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.8,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_input_integration.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_input_integration.gd"
+      ]
+    },
+    "test_chapter1_dialogue_integration": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.8,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_dialogue_integration.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_dialogue_integration.gd"
+      ]
+    },
+    "test_chapter1_board_integration": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.99,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_board_integration.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_board_integration.gd"
+      ]
+    },
+    "test_chapter1_reconstruct_rules": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.41,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_reconstruct_rules.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_reconstruct_rules.gd"
+      ]
+    },
+    "test_chapter1_reconstruct_replay": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.8,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_reconstruct_replay.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_reconstruct_replay.gd"
+      ]
+    },
+    "test_chapter1_save_compatibility": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.41,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_save_compatibility.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_save_compatibility.gd"
+      ]
+    },
+    "test_chapter1_navigation_regression": {
+      "status": "PASS",
+      "returncode": 0,
+      "elapsed_seconds": 0.8,
+      "log": "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/artifacts/qa/art-char-002-02/p1e-final/test_chapter1_navigation_regression.log",
+      "command": [
+        "/Users/junheejang/Documents/Vestige/.tools/godot/Godot.app/Contents/MacOS/Godot",
+        "--headless",
+        "--path",
+        "/Users/junheejang/.codex/worktrees/dark-pixel-validation/Vestige/desktop",
+        "--script",
+        "res://tests/test_chapter1_navigation_regression.gd"
+      ]
+    }
+  },
+  "results": {
+    "pass": 9,
+    "fail": 0
+  },
+  "note": "Runtime process checks only; does not substitute two-client ENet or manual play QA."
+}
